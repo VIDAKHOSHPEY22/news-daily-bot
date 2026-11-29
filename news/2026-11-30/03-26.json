@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-30T03:26:13+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude and I Found a Dwarf Planet Candidate",
+            "description": "<p>Article URL: <a href=\"https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate\">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693649\">https://news.ycombinator.com/item?id=50693649</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
+            "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+            "published": "Sun, 29 Nov 2026 23:39:37 +0000",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cyanobacterium can adapt to simulated Martian conditions",
+            "description": "<p>Article URL: <a href=\"https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/\">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693623\">https://news.ycombinator.com/item?id=50693623</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
+            "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+            "published": "Sun, 29 Nov 2026 23:36:54 +0000",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Self-hosted software development factory",
+            "description": "<p>Article URL: <a href=\"https://kudmitry.com/articles/self-hosted-software-development-factory/\">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693617\">https://news.ycombinator.com/item?id=50693617</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+            "published": "Sun, 29 Nov 2026 23:36:19 +0000",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "DWP deploys extra staff with services still offline after cyber attack",
+            "description": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+            "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 22:13:56 GMT",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+            "description": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+            "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 20:01:22 GMT",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man charged with 16-year-old girl's murder",
+            "description": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+            "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 16:20:02 GMT",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Spain’s conservative People’s Party celebrates election victory",
+            "description": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 23:19:13 +0000",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+            "description": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 23:08:20 +0000",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+            "description": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 22:59:53 +0000",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-30T03:26:13+03:30"
+        }
+    ]
+}

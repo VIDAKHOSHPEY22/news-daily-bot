@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 00:13:55
+**Last Update:** 2026-11-30 03:26:13
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. How the US Economy Works – an interactive map
+### 1. Claude and I Found a Dwarf Planet Candidate
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://economy.fogpier.com/">https://economy.fogpier.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50691676">https://news.ycombinator.com/item?id=50691676</a></p>
-<p>Points: 5</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693649">https://news.ycombinator.com/item?id=50693649</a></p>
+<p>Points: 3</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://economy.fogpier.com/](https://economy.fogpier.com/)
+🔗 **Read more:** [https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
 
 ---
 
-### 2. Anthropic has made a major breakthrough in theoretical cryptanalysis
+### 2. Cyanobacterium can adapt to simulated Martian conditions
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/AndrewCurran_/status/2127127873802911864">https://twitter.com/AndrewCurran_/status/2127127873802911864</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50691466">https://news.ycombinator.com/item?id=50691466</a></p>
-<p>Points: 36</p>
-<p># Comments: 22</p>
+<p>Article URL: <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693623">https://news.ycombinator.com/item?id=50693623</a></p>
+<p>Points: 8</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://twitter.com/AndrewCurran_/status/2127127873802911864](https://twitter.com/AndrewCurran_/status/2127127873802911864)
+🔗 **Read more:** [https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
 
 ---
 
-### 3. A curated selection of Arc-inspired browsers
+### 3. Self-hosted software development factory
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arclikes.com">https://arclikes.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50690694">https://news.ycombinator.com/item?id=50690694</a></p>
-<p>Points: 22</p>
-<p># Comments: 14</p>
+<p>Article URL: <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693617">https://news.ycombinator.com/item?id=50693617</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://arclikes.com](https://arclikes.com)
+🔗 **Read more:** [https://kudmitry.com/articles/self-hosted-software-development-factory/](https://kudmitry.com/articles/self-hosted-software-development-factory/)
 
 ---
 
@@ -97,81 +97,81 @@ Milon Matubber is due before magistrates over the death of the teenager at a hou
 
 ---
 
-### 7. Gunmen kill 11 coal miners in southwestern Pakistan
+### 7. Spain’s conservative People’s Party celebrates election victory
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.
+Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss)
 
 ---
 
-### 8. Eisenkot plays down prospect of forming unity government with Netanyahu
+### 8. Formula 1 fans say it’s ‘worthwhile spending the money’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Two hold a &#039;businesslike&#039; meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.
+Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss)
 
 ---
 
-### 9. Is AIPAC losing power in the US?
+### 9. Trump hails Spanish PM Sanchez’s election defeat as ‘great news’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Marc Lamont Hill speaks to Eli Clifton about AIPAC&#039;s diminishing power in US elections.
+US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss](https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss)
 
 ---
 
-### 10. Iceberg A76C
+### 10. Wildfire Little Ridge, Highland, Virginia
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661)
 
 ---
 
-### 11. Iceberg D32
+### 11. Wildfire White Oak Flat, Alleghany, Virginia
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662)
 
 ---
 
-### 12. Iceberg A81
+### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Sea and Lake Ice
+Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568)
 
 ---
 
