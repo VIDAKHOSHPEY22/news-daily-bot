@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 12:04:48
+**Last Update:** 2026-11-29 15:44:06
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have
+### 1. Google Antigravity ACP using "custom-agent" consumes 4x quota per token
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2609.37693">https://arxiv.org/abs/2609.37693</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685643">https://news.ycombinator.com/item?id=50685643</a></p>
+<p>Article URL: <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">https://github.com/google-antigravity/antigravity-cli/issues/1890</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50686688">https://news.ycombinator.com/item?id=50686688</a></p>
 <p>Points: 26</p>
-<p># Comments: 3</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2609.37693](https://arxiv.org/abs/2609.37693)
+🔗 **Read more:** [https://github.com/google-antigravity/antigravity-cli/issues/1890](https://github.com/google-antigravity/antigravity-cli/issues/1890)
 
 ---
 
-### 2. Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]
+### 2. Domes
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685334">https://news.ycombinator.com/item?id=50685334</a></p>
-<p>Points: 41</p>
-<p># Comments: 8</p>
-
-🔗 **Read more:** [http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
-
----
-
-### 3. An Update from Lapham's Quarterly
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685172">https://news.ycombinator.com/item?id=50685172</a></p>
-<p>Points: 37</p>
+<p>Article URL: <a href="https://www.shelterpub.com/domes">https://www.shelterpub.com/domes</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50686603">https://news.ycombinator.com/item?id=50686603</a></p>
+<p>Points: 3</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
+🔗 **Read more:** [https://www.shelterpub.com/domes](https://www.shelterpub.com/domes)
 
 ---
 
-### 4. Israeli leadership rivals to hold critical talks to break election deadlock
+### 3. 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail">https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50686093">https://news.ycombinator.com/item?id=50686093</a></p>
+<p>Points: 129</p>
+<p># Comments: 79</p>
+
+🔗 **Read more:** [https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
+
+---
+
+### 4. Israeli leadership rivals hold talks to break election deadlock
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.
+Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. DWP confirms cyber attack forced it to take pension and benefits systems offline
+### 5. Education secretary says curriculum changes will widen routes to success
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.
+The revamp means teenagers can choose creative or technical options and drop some humanities subjects.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Spaniards vote in general election with PM Sanchez in tight race
+### 6. Murder suspect was on bail before death of 16-year-old girl in London
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.
+A candlelit vigil was held for the girl, who was found dead at a property in east London on Friday.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Spain votes in snap election dominated by housing and immigration issues
+### 7. Fireworks hit crowd in Myanmar balloon festival malfunction
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Polls open in high-stakes general election that could bring the far right into the national government.
+Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss)
 
 ---
 
-### 8. Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final
+### 8. Iranian tennis player Yazdani withdraws from match against Israeli opponent
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.
+Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss)
 
 ---
 
-### 9. Somali American Uber driver attacked in Minneapolis dies from injuries
+### 9. Reconstruction: How America rewrote the end of slavery
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mohamed Yusuf, 51, had been in a coma since the November 14 attack.
+Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss](https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss)
 
 ---
 

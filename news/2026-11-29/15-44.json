@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-29T15:44:06+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+            "description": "<p>Article URL: <a href=\"https://github.com/google-antigravity/antigravity-cli/issues/1890\">https://github.com/google-antigravity/antigravity-cli/issues/1890</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50686688\">https://news.ycombinator.com/item?id=50686688</a></p>\n<p>Points: 26</p>\n<p># Comments: 2</p>",
+            "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+            "published": "Sun, 29 Nov 2026 10:46:31 +0000",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Domes",
+            "description": "<p>Article URL: <a href=\"https://www.shelterpub.com/domes\">https://www.shelterpub.com/domes</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50686603\">https://news.ycombinator.com/item?id=50686603</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://www.shelterpub.com/domes",
+            "published": "Sun, 29 Nov 2026 10:27:46 +0000",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+            "description": "<p>Article URL: <a href=\"https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail\">https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50686093\">https://news.ycombinator.com/item?id=50686093</a></p>\n<p>Points: 129</p>\n<p># Comments: 79</p>",
+            "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+            "published": "Sun, 29 Nov 2026 08:41:43 +0000",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Israeli leadership rivals hold talks to break election deadlock",
+            "description": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+            "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 09:15:55 GMT",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Education secretary says curriculum changes will widen routes to success",
+            "description": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
+            "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 12:02:14 GMT",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Murder suspect was on bail before death of 16-year-old girl in London",
+            "description": "A candlelit vigil was held for the girl, who was found dead at a property in east London on Friday.",
+            "url": "https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 12:12:10 GMT",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
+            "description": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 11:44:09 +0000",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
+            "description": "Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.",
+            "url": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 11:37:11 +0000",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Reconstruction: How America rewrote the end of slavery",
+            "description": "Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?",
+            "url": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 11:26:00 +0000",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-29T15:44:06+03:30"
+        }
+    ]
+}
