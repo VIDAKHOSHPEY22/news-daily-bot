@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 15:44:06
+**Last Update:** 2026-11-29 21:08:20
 
 **Total News:** 12
 
@@ -10,168 +10,168 @@
 
 ## 📰 Latest News
 
-### 1. Google Antigravity ACP using "custom-agent" consumes 4x quota per token
+### 1. Claude can directly insert backdoors in VLMs using weight-space programming
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">https://github.com/google-antigravity/antigravity-cli/issues/1890</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50686688">https://news.ycombinator.com/item?id=50686688</a></p>
-<p>Points: 26</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://arxiv.org/abs/2611.27425">https://arxiv.org/abs/2611.27425</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689903">https://news.ycombinator.com/item?id=50689903</a></p>
+<p>Points: 41</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://github.com/google-antigravity/antigravity-cli/issues/1890](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+🔗 **Read more:** [https://arxiv.org/abs/2611.27425](https://arxiv.org/abs/2611.27425)
 
 ---
 
-### 2. Domes
+### 2. If you want failover to work well, use it often
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.shelterpub.com/domes">https://www.shelterpub.com/domes</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50686603">https://news.ycombinator.com/item?id=50686603</a></p>
-<p>Points: 3</p>
+<p>Article URL: <a href="https://bencane.com/posts/2026-11-25-failover-often/">https://bencane.com/posts/2026-11-25-failover-often/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689816">https://news.ycombinator.com/item?id=50689816</a></p>
+<p>Points: 11</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.shelterpub.com/domes](https://www.shelterpub.com/domes)
+🔗 **Read more:** [https://bencane.com/posts/2026-11-25-failover-often/](https://bencane.com/posts/2026-11-25-failover-often/)
 
 ---
 
-### 3. 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail
+### 3. Spectral imaging through time – Elad Orbach
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail">https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50686093">https://news.ycombinator.com/item?id=50686093</a></p>
-<p>Points: 129</p>
-<p># Comments: 79</p>
+<p>Article URL: <a href="https://eladorbach.com/writing/rolling-shutter-multispectral/">https://eladorbach.com/writing/rolling-shutter-multispectral/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689523">https://news.ycombinator.com/item?id=50689523</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
+🔗 **Read more:** [https://eladorbach.com/writing/rolling-shutter-multispectral/](https://eladorbach.com/writing/rolling-shutter-multispectral/)
 
 ---
 
-### 4. Israeli leadership rivals hold talks to break election deadlock
+### 4. Man charged with 16-year-old girl's murder
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.
+Milon Matubber is due before magistrates over the death of the teenager at a house in east London.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Education secretary says curriculum changes will widen routes to success
+### 5. Channel 4 hit with fresh criticism ahead of Huw Edwards documentary
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The revamp means teenagers can choose creative or technical options and drop some humanities subjects.
+The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Murder suspect was on bail before death of 16-year-old girl in London
+### 6. Catherine wipes away tears listening to her children's messages during mountain challenge
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A candlelit vigil was held for the girl, who was found dead at a property in east London on Friday.
+"Hello, Mummy. I love you so much", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Fireworks hit crowd in Myanmar balloon festival malfunction
+### 7. What voters in Madrid say they want from Spain’s election
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.
+Voters in Madrid are queuing to cast their ballots in Spain’s general election.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss)
 
 ---
 
-### 8. Iranian tennis player Yazdani withdraws from match against Israeli opponent
+### 8. Why the families of Mexico’s disappeared search its prisons for answers
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ali Yazdani and his doubles partner withdrew from their ITF quarterfinal in Antalya against an Israeli-Austrian pair.
+Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss](https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss)
 
 ---
 
-### 9. Reconstruction: How America rewrote the end of slavery
+### 9. Canadian FM: We’re entering this new world in a position of strength
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?
+Canada&#039;s finance minister says his country is building bridges abroad, as US trade war drags on
 
-🔗 **Read more:** [https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss](https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Little Ridge, Highland, Virginia
+### 10. Iceberg A76C
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
 
 ---
 
-### 11. Wildfire White Oak Flat, Alleghany, Virginia
+### 11. Iceberg D32
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288)
 
 ---
 
-### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
+### 12. Iceberg A81
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320)
 
 ---
 

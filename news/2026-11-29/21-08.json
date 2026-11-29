@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-29T21:08:20+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2611.27425\">https://arxiv.org/abs/2611.27425</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50689903\">https://news.ycombinator.com/item?id=50689903</a></p>\n<p>Points: 41</p>\n<p># Comments: 1</p>",
+            "url": "https://arxiv.org/abs/2611.27425",
+            "published": "Sun, 29 Nov 2026 17:12:02 +0000",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "If you want failover to work well, use it often",
+            "description": "<p>Article URL: <a href=\"https://bencane.com/posts/2026-11-25-failover-often/\">https://bencane.com/posts/2026-11-25-failover-often/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50689816\">https://news.ycombinator.com/item?id=50689816</a></p>\n<p>Points: 11</p>\n<p># Comments: 0</p>",
+            "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+            "published": "Sun, 29 Nov 2026 17:02:54 +0000",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Spectral imaging through time – Elad Orbach",
+            "description": "<p>Article URL: <a href=\"https://eladorbach.com/writing/rolling-shutter-multispectral/\">https://eladorbach.com/writing/rolling-shutter-multispectral/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50689523\">https://news.ycombinator.com/item?id=50689523</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+            "published": "Sun, 29 Nov 2026 16:37:15 +0000",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man charged with 16-year-old girl's murder",
+            "description": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+            "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 16:20:02 GMT",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
+            "description": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 16:05:05 GMT",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+            "description": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+            "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 12:45:33 GMT",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What voters in Madrid say they want from Spain’s election",
+            "description": "Voters in Madrid are queuing to cast their ballots in Spain’s general election.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 16:51:23 +0000",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why the families of Mexico’s disappeared search its prisons for answers",
+            "description": "Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?",
+            "url": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 16:45:48 +0000",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Canadian FM: We’re entering this new world in a position of strength",
+            "description": "Canada&#039;s finance minister says his country is building bridges abroad, as US trade war drags on",
+            "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 16:04:53 +0000",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg A76C",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359",
+            "published": "2021-05-28T00:00:00Z",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg D32",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288",
+            "published": "2022-10-21T00:00:00Z",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg A81",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320",
+            "published": "2023-01-27T00:00:00Z",
+            "fetched": "2026-11-29T21:08:20+03:30"
+        }
+    ]
+}
