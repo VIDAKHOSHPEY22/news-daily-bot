@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-30T00:13:55+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "How the US Economy Works – an interactive map",
+            "description": "<p>Article URL: <a href=\"https://economy.fogpier.com/\">https://economy.fogpier.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50691676\">https://news.ycombinator.com/item?id=50691676</a></p>\n<p>Points: 5</p>\n<p># Comments: 2</p>",
+            "url": "https://economy.fogpier.com/",
+            "published": "Sun, 29 Nov 2026 20:16:21 +0000",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/AndrewCurran_/status/2127127873802911864\">https://twitter.com/AndrewCurran_/status/2127127873802911864</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50691466\">https://news.ycombinator.com/item?id=50691466</a></p>\n<p>Points: 36</p>\n<p># Comments: 22</p>",
+            "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+            "published": "Sun, 29 Nov 2026 19:54:02 +0000",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A curated selection of Arc-inspired browsers",
+            "description": "<p>Article URL: <a href=\"https://arclikes.com\">https://arclikes.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50690694\">https://news.ycombinator.com/item?id=50690694</a></p>\n<p>Points: 22</p>\n<p># Comments: 14</p>",
+            "url": "https://arclikes.com",
+            "published": "Sun, 29 Nov 2026 18:35:45 +0000",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "DWP deploys extra staff with services still offline after cyber attack",
+            "description": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+            "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 19:20:36 GMT",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+            "description": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+            "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 20:01:22 GMT",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man charged with 16-year-old girl's murder",
+            "description": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+            "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 16:20:02 GMT",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+            "description": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+            "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 20:17:47 +0000",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+            "description": "Two hold a &#039;businesslike&#039; meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+            "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 20:16:24 +0000",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Is AIPAC losing power in the US?",
+            "description": "Marc Lamont Hill speaks to Eli Clifton about AIPAC&#039;s diminishing power in US elections.",
+            "url": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 20:00:00 +0000",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg A76C",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359",
+            "published": "2021-05-28T00:00:00Z",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg D32",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288",
+            "published": "2022-10-21T00:00:00Z",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg A81",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320",
+            "published": "2023-01-27T00:00:00Z",
+            "fetched": "2026-11-30T00:13:55+03:30"
+        }
+    ]
+}

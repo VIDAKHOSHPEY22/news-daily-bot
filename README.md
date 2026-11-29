@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 21:08:20
+**Last Update:** 2026-11-30 00:13:55
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Claude can directly insert backdoors in VLMs using weight-space programming
+### 1. How the US Economy Works – an interactive map
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2611.27425">https://arxiv.org/abs/2611.27425</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689903">https://news.ycombinator.com/item?id=50689903</a></p>
-<p>Points: 41</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://arxiv.org/abs/2611.27425](https://arxiv.org/abs/2611.27425)
-
----
-
-### 2. If you want failover to work well, use it often
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://bencane.com/posts/2026-11-25-failover-often/">https://bencane.com/posts/2026-11-25-failover-often/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689816">https://news.ycombinator.com/item?id=50689816</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://bencane.com/posts/2026-11-25-failover-often/](https://bencane.com/posts/2026-11-25-failover-often/)
-
----
-
-### 3. Spectral imaging through time – Elad Orbach
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://eladorbach.com/writing/rolling-shutter-multispectral/">https://eladorbach.com/writing/rolling-shutter-multispectral/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50689523">https://news.ycombinator.com/item?id=50689523</a></p>
+<p>Article URL: <a href="https://economy.fogpier.com/">https://economy.fogpier.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50691676">https://news.ycombinator.com/item?id=50691676</a></p>
 <p>Points: 5</p>
-<p># Comments: 0</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://eladorbach.com/writing/rolling-shutter-multispectral/](https://eladorbach.com/writing/rolling-shutter-multispectral/)
+🔗 **Read more:** [https://economy.fogpier.com/](https://economy.fogpier.com/)
 
 ---
 
-### 4. Man charged with 16-year-old girl's murder
+### 2. Anthropic has made a major breakthrough in theoretical cryptanalysis
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://twitter.com/AndrewCurran_/status/2127127873802911864">https://twitter.com/AndrewCurran_/status/2127127873802911864</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50691466">https://news.ycombinator.com/item?id=50691466</a></p>
+<p>Points: 36</p>
+<p># Comments: 22</p>
+
+🔗 **Read more:** [https://twitter.com/AndrewCurran_/status/2127127873802911864](https://twitter.com/AndrewCurran_/status/2127127873802911864)
+
+---
+
+### 3. A curated selection of Arc-inspired browsers
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://arclikes.com">https://arclikes.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50690694">https://news.ycombinator.com/item?id=50690694</a></p>
+<p>Points: 22</p>
+<p># Comments: 14</p>
+
+🔗 **Read more:** [https://arclikes.com](https://arclikes.com)
+
+---
+
+### 4. DWP deploys extra staff with services still offline after cyber attack
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Claimants should call the government helpline if their payments are late or they are concerned about the attack.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Huw Edwards documentary does him few favours - and leaves questions for Channel 4
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Man charged with 16-year-old girl's murder
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ Milon Matubber is due before magistrates over the death of the teenager at a hou
 
 ---
 
-### 5. Channel 4 hit with fresh criticism ahead of Huw Edwards documentary
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Catherine wipes away tears listening to her children's messages during mountain challenge
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-"Hello, Mummy. I love you so much", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. What voters in Madrid say they want from Spain’s election
+### 7. Gunmen kill 11 coal miners in southwestern Pakistan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Voters in Madrid are queuing to cast their ballots in Spain’s general election.
+The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss)
 
 ---
 
-### 8. Why the families of Mexico’s disappeared search its prisons for answers
+### 8. Eisenkot plays down prospect of forming unity government with Netanyahu
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?
+Two hold a &#039;businesslike&#039; meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss](https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss)
 
 ---
 
-### 9. Canadian FM: We’re entering this new world in a position of strength
+### 9. Is AIPAC losing power in the US?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Canada&#039;s finance minister says his country is building bridges abroad, as US trade war drags on
+Marc Lamont Hill speaks to Eli Clifton about AIPAC&#039;s diminishing power in US elections.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss](https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss)
 
 ---
 
