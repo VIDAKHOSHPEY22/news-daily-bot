@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-29T03:54:18+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+            "description": "<p>Article URL: <a href=\"https://github.com/Zabaca/peat\">https://github.com/Zabaca/peat</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682897\">https://news.ycombinator.com/item?id=50682897</a></p>\n<p>Points: 10</p>\n<p># Comments: 1</p>",
+            "url": "https://github.com/Zabaca/peat",
+            "published": "Sat, 28 Nov 2026 22:39:20 +0000",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Leaked Rosstat data reveals 500k Russian war dead",
+            "description": "<p>Article URL: <a href=\"https://en.zona.media/article/2026/11/23/rosstat_leaked\">https://en.zona.media/article/2026/11/23/rosstat_leaked</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682862\">https://news.ycombinator.com/item?id=50682862</a></p>\n<p>Points: 47</p>\n<p># Comments: 11</p>",
+            "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+            "published": "Sat, 28 Nov 2026 22:36:06 +0000",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "PocketBase has moved off GitHub",
+            "description": "<p>Article URL: <a href=\"https://github.com/pocketbase/pocketbase/issues/7872\">https://github.com/pocketbase/pocketbase/issues/7872</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682659\">https://news.ycombinator.com/item?id=50682659</a></p>\n<p>Points: 86</p>\n<p># Comments: 39</p>",
+            "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+            "published": "Sat, 28 Nov 2026 22:12:15 +0000",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+            "description": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 21:22:56 GMT",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+            "description": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+            "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 00:00:53 GMT",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+            "description": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+            "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 22:03:14 GMT",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+            "description": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 00:00:47 +0000",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+            "description": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+            "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+            "published": "Sat, 28 Nov 2026 23:57:47 +0000",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Miraculous rescue of boy from borehole in Indonesia",
+            "description": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+            "published": "Sat, 28 Nov 2026 23:53:41 +0000",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-29T03:54:18+03:30"
+        }
+    ]
+}
