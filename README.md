@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 06:36:52
+**Last Update:** 2026-11-29 12:04:48
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Attention Kmart shoppers – music played over the store PA
+### 1. FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.attentionshoppers.net/">https://www.attentionshoppers.net/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50684400">https://news.ycombinator.com/item?id=50684400</a></p>
-<p>Points: 2</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://arxiv.org/abs/2609.37693">https://arxiv.org/abs/2609.37693</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685643">https://news.ycombinator.com/item?id=50685643</a></p>
+<p>Points: 26</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.attentionshoppers.net/](https://www.attentionshoppers.net/)
+🔗 **Read more:** [https://arxiv.org/abs/2609.37693](https://arxiv.org/abs/2609.37693)
 
 ---
 
-### 2. Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter
+### 2. Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797">https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683882">https://news.ycombinator.com/item?id=50683882</a></p>
+<p>Article URL: <a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685334">https://news.ycombinator.com/item?id=50685334</a></p>
+<p>Points: 41</p>
+<p># Comments: 8</p>
+
+🔗 **Read more:** [http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+
+---
+
+### 3. An Update from Lapham's Quarterly
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50685172">https://news.ycombinator.com/item?id=50685172</a></p>
 <p>Points: 37</p>
-<p># Comments: 13</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
+🔗 **Read more:** [https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
 
 ---
 
-### 3. Lua as a Query Language
+### 4. Israeli leadership rivals to hold critical talks to break election deadlock
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://remy.wang/blog/lua-ql.html">https://remy.wang/blog/lua-ql.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683565">https://news.ycombinator.com/item?id=50683565</a></p>
-<p>Points: 30</p>
-<p># Comments: 7</p>
+Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.
 
-🔗 **Read more:** [https://remy.wang/blog/lua-ql.html](https://remy.wang/blog/lua-ql.html)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. DWP confirms cyber attack forced it to take pension and benefits systems offline
+### 5. DWP confirms cyber attack forced it to take pension and benefits systems offline
 
 **Source:** BBC
 
@@ -71,68 +84,55 @@ Work and Pensions Secretary Pat McFadden says services would be restored as soon
 
 ---
 
-### 5. Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first
+### 6. Spaniards vote in general election with PM Sanchez in tight race
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Eisenkot has responded by inviting Netanyahu to "genuine and accelerated negotiations" at his hotel.
+Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. 'No present quite like a book,' says Queen Camilla in open letter to nation
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Queen shares an open letter warning that children are "missing out on the joy and magic" of reading.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Australia’s Labor suffers landslide defeat in Victoria state election
+### 7. Spain votes in snap election dominated by housing and immigration issues
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.
+Polls open in high-stakes general election that could bring the far right into the national government.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss)
 
 ---
 
-### 8. Police officer set on fire during Albania protests
+### 8. Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.
+Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss)
 
 ---
 
-### 9. Electric scooter interrupts Polish football match
+### 9. Somali American Uber driver attacked in Minneapolis dies from injuries
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.
+Mohamed Yusuf, 51, had been in a coma since the November 14 attack.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss)
 
 ---
 

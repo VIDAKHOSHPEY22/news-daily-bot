@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-29T12:04:48+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2609.37693\">https://arxiv.org/abs/2609.37693</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685643\">https://news.ycombinator.com/item?id=50685643</a></p>\n<p>Points: 26</p>\n<p># Comments: 3</p>",
+            "url": "https://arxiv.org/abs/2609.37693",
+            "published": "Sun, 29 Nov 2026 06:58:25 +0000",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+            "description": "<p>Article URL: <a href=\"http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf\">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685334\">https://news.ycombinator.com/item?id=50685334</a></p>\n<p>Points: 41</p>\n<p># Comments: 8</p>",
+            "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+            "published": "Sun, 29 Nov 2026 05:43:28 +0000",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "An Update from Lapham's Quarterly",
+            "description": "<p>Article URL: <a href=\"https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next\">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685172\">https://news.ycombinator.com/item?id=50685172</a></p>\n<p>Points: 37</p>\n<p># Comments: 0</p>",
+            "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+            "published": "Sun, 29 Nov 2026 05:08:56 +0000",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+            "description": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+            "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 07:19:21 GMT",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+            "description": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 21:22:56 GMT",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Spaniards vote in general election with PM Sanchez in tight race",
+            "description": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
+            "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 08:04:28 GMT",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Spain votes in snap election dominated by housing and immigration issues",
+            "description": "Polls open in high-stakes general election that could bring the far right into the national government.",
+            "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 08:01:46 +0000",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
+            "description": "Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 07:58:03 +0000",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+            "description": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
+            "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 07:13:32 +0000",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-29T12:04:48+03:30"
+        }
+    ]
+}
