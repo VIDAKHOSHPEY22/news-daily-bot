@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-29T06:36:52+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Attention Kmart shoppers – music played over the store PA",
+            "description": "<p>Article URL: <a href=\"https://www.attentionshoppers.net/\">https://www.attentionshoppers.net/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50684400\">https://news.ycombinator.com/item?id=50684400</a></p>\n<p>Points: 2</p>\n<p># Comments: 1</p>",
+            "url": "https://www.attentionshoppers.net/",
+            "published": "Sun, 29 Nov 2026 02:24:23 +0000",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+            "description": "<p>Article URL: <a href=\"https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797\">https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50683882\">https://news.ycombinator.com/item?id=50683882</a></p>\n<p>Points: 37</p>\n<p># Comments: 13</p>",
+            "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+            "published": "Sun, 29 Nov 2026 00:57:07 +0000",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Lua as a Query Language",
+            "description": "<p>Article URL: <a href=\"https://remy.wang/blog/lua-ql.html\">https://remy.wang/blog/lua-ql.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50683565\">https://news.ycombinator.com/item?id=50683565</a></p>\n<p>Points: 30</p>\n<p># Comments: 7</p>",
+            "url": "https://remy.wang/blog/lua-ql.html",
+            "published": "Sun, 29 Nov 2026 00:09:06 +0000",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+            "description": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 21:22:56 GMT",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+            "description": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+            "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 29 Nov 2026 00:00:53 GMT",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+            "description": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+            "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 28 Nov 2026 22:03:14 GMT",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+            "description": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
+            "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 01:53:50 +0000",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Police officer set on fire during Albania protests",
+            "description": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 01:47:57 +0000",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Electric scooter interrupts Polish football match",
+            "description": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+            "published": "Sun, 29 Nov 2026 01:32:06 +0000",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-29T06:36:52+03:30"
+        }
+    ]
+}

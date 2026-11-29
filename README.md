@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-29 03:54:18
+**Last Update:** 2026-11-29 06:36:52
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
+### 1. Attention Kmart shoppers – music played over the store PA
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/Zabaca/peat">https://github.com/Zabaca/peat</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682897">https://news.ycombinator.com/item?id=50682897</a></p>
-<p>Points: 10</p>
+<p>Article URL: <a href="https://www.attentionshoppers.net/">https://www.attentionshoppers.net/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50684400">https://news.ycombinator.com/item?id=50684400</a></p>
+<p>Points: 2</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://github.com/Zabaca/peat](https://github.com/Zabaca/peat)
+🔗 **Read more:** [https://www.attentionshoppers.net/](https://www.attentionshoppers.net/)
 
 ---
 
-### 2. Leaked Rosstat data reveals 500k Russian war dead
+### 2. Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://en.zona.media/article/2026/11/23/rosstat_leaked">https://en.zona.media/article/2026/11/23/rosstat_leaked</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682862">https://news.ycombinator.com/item?id=50682862</a></p>
-<p>Points: 47</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797">https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683882">https://news.ycombinator.com/item?id=50683882</a></p>
+<p>Points: 37</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://en.zona.media/article/2026/11/23/rosstat_leaked](https://en.zona.media/article/2026/11/23/rosstat_leaked)
+🔗 **Read more:** [https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
 
 ---
 
-### 3. PocketBase has moved off GitHub
+### 3. Lua as a Query Language
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/pocketbase/pocketbase/issues/7872">https://github.com/pocketbase/pocketbase/issues/7872</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682659">https://news.ycombinator.com/item?id=50682659</a></p>
-<p>Points: 86</p>
-<p># Comments: 39</p>
+<p>Article URL: <a href="https://remy.wang/blog/lua-ql.html">https://remy.wang/blog/lua-ql.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683565">https://news.ycombinator.com/item?id=50683565</a></p>
+<p>Points: 30</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://github.com/pocketbase/pocketbase/issues/7872](https://github.com/pocketbase/pocketbase/issues/7872)
+🔗 **Read more:** [https://remy.wang/blog/lua-ql.html](https://remy.wang/blog/lua-ql.html)
 
 ---
 
@@ -97,42 +97,42 @@ The Queen shares an open letter warning that children are "missing out on the jo
 
 ---
 
-### 7. Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues
+### 7. Australia’s Labor suffers landslide defeat in Victoria state election
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.
+The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss](https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss)
 
 ---
 
-### 8. Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown
+### 8. Police officer set on fire during Albania protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.
+Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss](https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss)
 
 ---
 
-### 9. Miraculous rescue of boy from borehole in Indonesia
+### 9. Electric scooter interrupts Polish football match
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.
+A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss)
 
 ---
 
