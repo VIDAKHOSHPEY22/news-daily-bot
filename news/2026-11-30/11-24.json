@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-30T11:24:10+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Emulator for Symbolics XL-1200 Lisp machine",
+            "description": "<p>Article URL: <a href=\"https://unya.github.io/xl1200-emu/\">https://unya.github.io/xl1200-emu/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50695689\">https://news.ycombinator.com/item?id=50695689</a></p>\n<p>Points: 20</p>\n<p># Comments: 1</p>",
+            "url": "https://unya.github.io/xl1200-emu/",
+            "published": "Mon, 30 Nov 2026 04:17:15 +0000",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Sudoku's Hidden Rule",
+            "description": "<p>Article URL: <a href=\"https://cyrusjavan.com/posts/solving-with-uniqueness/\">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50695539\">https://news.ycombinator.com/item?id=50695539</a></p>\n<p>Points: 131</p>\n<p># Comments: 62</p>",
+            "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+            "published": "Mon, 30 Nov 2026 03:49:48 +0000",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+            "description": "<p>Article URL: <a href=\"https://www.umr.io/blog/charlie-munger-harvard-speech\">https://www.umr.io/blog/charlie-munger-harvard-speech</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50694650\">https://news.ycombinator.com/item?id=50694650</a></p>\n<p>Points: 62</p>\n<p># Comments: 10</p>",
+            "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+            "published": "Mon, 30 Nov 2026 01:40:11 +0000",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
+            "description": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+            "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 06:03:19 GMT",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hospital whistleblowers say babies ‘still at risk’ after 79 potentially preventable deaths",
+            "description": "One describes seeing unborn babies dying while their mothers waited for care at the hospitals in Leeds.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 06:02:51 GMT",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
+            "description": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 07:20:59 GMT",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+            "description": "Musetti won his opening singles before partnering with Vavassori to take down Alcaraz and Granollers.",
+            "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 07:25:09 +0000",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+            "description": "The president&#039;s accusations come as his government faces criticism over handling of economy and massive wildfires.",
+            "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 07:19:10 +0000",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bangladesh must not let political violence take over",
+            "description": "As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.",
+            "url": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 06:21:23 +0000",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-30T11:24:10+03:30"
+        }
+    ]
+}
