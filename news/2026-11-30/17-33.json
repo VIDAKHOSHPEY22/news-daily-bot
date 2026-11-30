@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-11-30T17:33:14+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "We Must Pace the Frontier, Part 2",
+            "description": "<p>Article URL: <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">https://darioamodei.com/post/we-must-pace-the-frontier-part-2</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50699609\">https://news.ycombinator.com/item?id=50699609</a></p>\n<p>Points: 25</p>\n<p># Comments: 15</p>",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+            "published": "Mon, 30 Nov 2026 13:35:52 +0000",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Valve's Proton 11.0-3 Brings 15 More Games to Linux",
+            "description": "<p>Article URL: <a href=\"https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support\">https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50699328\">https://news.ycombinator.com/item?id=50699328</a></p>\n<p>Points: 19</p>\n<p># Comments: 3</p>",
+            "url": "https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support",
+            "published": "Mon, 30 Nov 2026 13:10:07 +0000",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
+            "description": "<p>Article URL: <a href=\"https://gh-stats.com/\">https://gh-stats.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50699285\">https://news.ycombinator.com/item?id=50699285</a></p>\n<p>Points: 8</p>\n<p># Comments: 3</p>",
+            "url": "https://gh-stats.com/",
+            "published": "Mon, 30 Nov 2026 13:05:36 +0000",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Spain's far right eyeing role in power for first time in 51 years",
+            "description": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+            "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 06:03:19 GMT",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+            "description": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 13:59:47 GMT",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "I saved my own grandchild from dying at scandal-hit maternity unit",
+            "description": "Eight current and former staff have also spoken out, with one warning women and babies are 'still at risk'.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 06:02:51 GMT",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final",
+            "description": "Sindarov enters the sixth game 3-2 ahead of defending champion Gukesh in a meeting between two 20-year-old grandmasters.",
+            "url": "https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 13:44:06 +0000",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+            "description": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.",
+            "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 13:33:30 +0000",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "French court rejects Sarkozy’s appeal in Libya financing case",
+            "description": "This is a breaking news story.",
+            "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
+            "published": "Mon, 30 Nov 2026 13:32:07 +0000",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Little Ridge, Highland, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26661",
+            "published": "2026-11-21T23:15:00Z",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
+            "published": "2026-11-20T13:16:00Z",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26568",
+            "published": "2026-11-18T14:11:00Z",
+            "fetched": "2026-11-30T17:33:14+03:30"
+        }
+    ]
+}

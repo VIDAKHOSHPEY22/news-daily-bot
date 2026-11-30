@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 11:24:10
+**Last Update:** 2026-11-30 17:33:14
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Emulator for Symbolics XL-1200 Lisp machine
+### 1. We Must Pace the Frontier, Part 2
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://unya.github.io/xl1200-emu/">https://unya.github.io/xl1200-emu/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695689">https://news.ycombinator.com/item?id=50695689</a></p>
-<p>Points: 20</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">https://darioamodei.com/post/we-must-pace-the-frontier-part-2</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50699609">https://news.ycombinator.com/item?id=50699609</a></p>
+<p>Points: 25</p>
+<p># Comments: 15</p>
 
-🔗 **Read more:** [https://unya.github.io/xl1200-emu/](https://unya.github.io/xl1200-emu/)
+🔗 **Read more:** [https://darioamodei.com/post/we-must-pace-the-frontier-part-2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 
 ---
 
-### 2. Sudoku's Hidden Rule
+### 2. Valve's Proton 11.0-3 Brings 15 More Games to Linux
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50695539">https://news.ycombinator.com/item?id=50695539</a></p>
-<p>Points: 131</p>
-<p># Comments: 62</p>
+<p>Article URL: <a href="https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support">https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50699328">https://news.ycombinator.com/item?id=50699328</a></p>
+<p>Points: 19</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://cyrusjavan.com/posts/solving-with-uniqueness/](https://cyrusjavan.com/posts/solving-with-uniqueness/)
+🔗 **Read more:** [https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support](https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support)
 
 ---
 
-### 3. Lessons from Charlie Munger's Harvard School Commencement Speech
+### 3. Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.umr.io/blog/charlie-munger-harvard-speech">https://www.umr.io/blog/charlie-munger-harvard-speech</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50694650">https://news.ycombinator.com/item?id=50694650</a></p>
-<p>Points: 62</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://gh-stats.com/">https://gh-stats.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50699285">https://news.ycombinator.com/item?id=50699285</a></p>
+<p>Points: 8</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.umr.io/blog/charlie-munger-harvard-speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
+🔗 **Read more:** [https://gh-stats.com/](https://gh-stats.com/)
 
 ---
 
@@ -71,68 +71,68 @@ Spain's People's Party and the far-right Vox party are on track to hold a majori
 
 ---
 
-### 5. Hospital whistleblowers say babies ‘still at risk’ after 79 potentially preventable deaths
+### 5. PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-One describes seeing unborn babies dying while their mothers waited for care at the hospitals in Leeds.
+Andy Burnham says hearing from perpetrators risks "drowning out the voices of victims".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. I saved my own grandchild from dying at scandal-hit maternity unit
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Eight current and former staff have also spoken out, with one warning women and babies are 'still at risk'.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Government to unveil 'once-in-a-generation' curriculum overhaul in England
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Prime Minister Andy Burnham says the current education system in England is "built for some but not all".
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win
+### 7. Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Musetti won his opening singles before partnering with Vavassori to take down Alcaraz and Granollers.
+Sindarov enters the sixth game 3-2 ahead of defending champion Gukesh in a meeting between two 20-year-old grandmasters.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss](https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss)
 
 ---
 
-### 8. Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him
+### 8. Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The president&#039;s accusations come as his government faces criticism over handling of economy and massive wildfires.
+The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss)
 
 ---
 
-### 9. Bangladesh must not let political violence take over
+### 9. French court rejects Sarkozy’s appeal in Libya financing case
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.
+This is a breaking news story.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss](https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss)
 
 ---
 
