@@ -1,77 +1,42 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-11-30 03:26:13
+**Last Update:** 2026-11-30 06:16:48
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Claude and I Found a Dwarf Planet Candidate
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693649">https://news.ycombinator.com/item?id=50693649</a></p>
-<p>Points: 3</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-
----
-
-### 2. Cyanobacterium can adapt to simulated Martian conditions
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693623">https://news.ycombinator.com/item?id=50693623</a></p>
-<p>Points: 8</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
-
----
-
-### 3. Self-hosted software development factory
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50693617">https://news.ycombinator.com/item?id=50693617</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://kudmitry.com/articles/self-hosted-software-development-factory/](https://kudmitry.com/articles/self-hosted-software-development-factory/)
-
----
-
-### 4. DWP deploys extra staff with services still offline after cyber attack
+### 1. Watch: Questions remain as People's Party claims victory in Spain's election
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Claimants should call the government helpline if their payments are late or they are concerned about the attack.
+Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Huw Edwards documentary does him few favours - and leaves questions for Channel 4
+### 2. Government to unveil 'once-in-a-generation' curriculum overhaul in England
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Prime Minister Andy Burnham says the current education system in England is "built for some but not all".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 3. Huw Edwards documentary does him few favours - and leaves questions for Channel 4
 
 **Source:** BBC
 
@@ -84,59 +49,46 @@ The BBC's media editor Katie Razzall questions the public interest in the docume
 
 ---
 
-### 6. Man charged with 16-year-old girl's murder
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Milon Matubber is due before magistrates over the death of the teenager at a house in east London.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Spain’s conservative People’s Party celebrates election victory
+### 4. Israel to seek death penalty for Palestinian in first case under new law
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory.
+Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss)
 
 ---
 
-### 8. Formula 1 fans say it’s ‘worthwhile spending the money’
+### 5. ICE agent drags man out of shop, sprays people trying to intervene
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable.
+A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss)
 
 ---
 
-### 9. Trump hails Spanish PM Sanchez’s election defeat as ‘great news’
+### 6. Spain’s Feijoo claims election victory, calls for ‘decisive change’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.
+Spain’s conservative People’s Party leader Alberto Nunez Feijoo declared victory.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Little Ridge, Highland, Virginia
+### 7. Wildfire Little Ridge, Highland, Virginia
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Wildfire White Oak Flat, Alleghany, Virginia
+### 8. Wildfire White Oak Flat, Alleghany, Virginia
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
+### 9. Wildfire Greene - Caney Creek Lane, Greene, Tennessee
 
 **Source:** NASA
 
