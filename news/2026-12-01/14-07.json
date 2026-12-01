@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-01T14:07:46+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Hetzner Inference API",
+            "description": "<p>Article URL: <a href=\"https://www.hetzner.com/ai/inference-api/\">https://www.hetzner.com/ai/inference-api/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50712416\">https://news.ycombinator.com/item?id=50712416</a></p>\n<p>Points: 129</p>\n<p># Comments: 40</p>",
+            "url": "https://www.hetzner.com/ai/inference-api/",
+            "published": "Tue, 01 Dec 2026 08:51:47 +0000",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Bob's Company",
+            "description": "<p>Article URL: <a href=\"https://lucumr.pocoo.org/2026/11/28/bob/\">https://lucumr.pocoo.org/2026/11/28/bob/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50712373\">https://news.ycombinator.com/item?id=50712373</a></p>\n<p>Points: 37</p>\n<p># Comments: 9</p>",
+            "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+            "published": "Tue, 01 Dec 2026 08:46:34 +0000",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "C++ Needs to Catch Up, and Fast",
+            "description": "<p>Article URL: <a href=\"https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast\">https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50712143\">https://news.ycombinator.com/item?id=50712143</a></p>\n<p>Points: 97</p>\n<p># Comments: 71</p>",
+            "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+            "published": "Tue, 01 Dec 2026 08:18:00 +0000",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
+            "description": "Solicitor Craig Ward used forms the women say they never signed to try to control their money.",
+            "url": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 06:00:15 GMT",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances",
+            "description": "Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.",
+            "url": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 06:00:29 GMT",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK",
+            "description": "Heavy rain is expected to bring flooding and travel disruption across the UK on Tuesday and Wednesday. An amber weather warning has been issued for parts of South Wales.",
+            "url": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 00:13:15 GMT",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why is Estonia closing all border crossings with Russia?",
+            "description": "The decision is &#039;a protective measure and an asymmetric response&#039; following Moscow&#039;s &#039;sabotage&#039; attempts on Tallinn.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 10:03:04 +0000",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Palestine solidarity on display in Turkish football",
+            "description": "Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 09:54:24 +0000",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli settlers target churches in attacks on Palestinian villages",
+            "description": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 09:43:10 +0000",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-01T14:07:46+03:30"
+        }
+    ]
+}

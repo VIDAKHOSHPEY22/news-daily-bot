@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-01 08:18:08
+**Last Update:** 2026-12-01 14:07:46
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Cloudflare Clairic System One Extraction Models Are Now Open-Weight
+### 1. Hetzner Inference API
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.cloudflare.com/open-clairic/">https://blog.cloudflare.com/open-clairic/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50710269">https://news.ycombinator.com/item?id=50710269</a></p>
-<p>Points: 20</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://www.hetzner.com/ai/inference-api/">https://www.hetzner.com/ai/inference-api/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712416">https://news.ycombinator.com/item?id=50712416</a></p>
+<p>Points: 129</p>
+<p># Comments: 40</p>
 
-🔗 **Read more:** [https://blog.cloudflare.com/open-clairic/](https://blog.cloudflare.com/open-clairic/)
+🔗 **Read more:** [https://www.hetzner.com/ai/inference-api/](https://www.hetzner.com/ai/inference-api/)
 
 ---
 
-### 2. From one Claude Code session to a team of agents
+### 2. Bob's Company
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html">https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50710011">https://news.ycombinator.com/item?id=50710011</a></p>
-<p>Points: 18</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://lucumr.pocoo.org/2026/11/28/bob/">https://lucumr.pocoo.org/2026/11/28/bob/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712373">https://news.ycombinator.com/item?id=50712373</a></p>
+<p>Points: 37</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html)
+🔗 **Read more:** [https://lucumr.pocoo.org/2026/11/28/bob/](https://lucumr.pocoo.org/2026/11/28/bob/)
 
 ---
 
-### 3. Post-quantum cryptography is still safe
+### 3. C++ Needs to Catch Up, and Fast
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.cloudflare.com/pq-is-still-safe/">https://blog.cloudflare.com/pq-is-still-safe/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50709585">https://news.ycombinator.com/item?id=50709585</a></p>
-<p>Points: 54</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast">https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712143">https://news.ycombinator.com/item?id=50712143</a></p>
+<p>Points: 97</p>
+<p># Comments: 71</p>
 
-🔗 **Read more:** [https://blog.cloudflare.com/pq-is-still-safe/](https://blog.cloudflare.com/pq-is-still-safe/)
+🔗 **Read more:** [https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
 
 ---
 
-### 4. Burnham warns AI reaching a 'tipping point' as he calls for new safeguards
+### 4. Power of attorney expert tried to seize control of elderly sisters' money, BBC finds
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.
+Solicitor Craig Ward used forms the women say they never signed to try to control their money.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. New GCSEs and reduced exam time - key takeaways from England's curriculum changes
+### 5. Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government is overhauling what is taught in England's schools and how it is assessed.
+Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Spain's right wing seeks coalition as PM resigns as party leader over election loss
+### 6. Met Office issues amber weather warning as heavy rain could bring floods to parts of UK
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.
+Heavy rain is expected to bring flooding and travel disruption across the UK on Tuesday and Wednesday. An amber weather warning has been issued for parts of South Wales.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Anthropic unveils method to theoretically break post-quantum encryption
+### 7. Why is Estonia closing all border crossings with Russia?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-AI company says its discovery poses no practical threat to the security of encrypted information.
+The decision is &#039;a protective measure and an asymmetric response&#039; following Moscow&#039;s &#039;sabotage&#039; attempts on Tallinn.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss)
 
 ---
 
-### 8. Canada says some websites may go offline after ‘AI-enabled’ cyberattacks
+### 8. Palestine solidarity on display in Turkish football
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Some public services could be temporarily suspended following attacks, Office of the Chief Information Officer says
+Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss)
 
 ---
 
-### 9. Houthis attack Saudi gas station as fighting in Yemen displaces 370,000
+### 9. Israeli settlers target churches in attacks on Palestinian villages
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Drone attack on Khamis Mushait comes as displaced families in Yemen&#039;s Taiz face worsening food shortages.
+US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss)
 
 ---
 
