@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-01 00:39:54
+**Last Update:** 2026-12-01 08:18:08
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Behringer shuts down its German development center after 37 Years
+### 1. Cloudflare Clairic System One Extraction Models Are Now Open-Weight
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html">https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50705876">https://news.ycombinator.com/item?id=50705876</a></p>
-<p>Points: 4</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://blog.cloudflare.com/open-clairic/">https://blog.cloudflare.com/open-clairic/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50710269">https://news.ycombinator.com/item?id=50710269</a></p>
+<p>Points: 20</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html](https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html)
+🔗 **Read more:** [https://blog.cloudflare.com/open-clairic/](https://blog.cloudflare.com/open-clairic/)
 
 ---
 
-### 2. CrowdGPT – A Collaboratively Trained AI
+### 2. From one Claude Code session to a team of agents
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.crowdgpt.net/">https://www.crowdgpt.net/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50705136">https://news.ycombinator.com/item?id=50705136</a></p>
-<p>Points: 28</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html">https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50710011">https://news.ycombinator.com/item?id=50710011</a></p>
+<p>Points: 18</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://www.crowdgpt.net/](https://www.crowdgpt.net/)
+🔗 **Read more:** [https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html)
 
 ---
 
-### 3. Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal
+### 3. Post-quantum cryptography is still safe
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal">https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50704996">https://news.ycombinator.com/item?id=50704996</a></p>
-<p>Points: 49</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://blog.cloudflare.com/pq-is-still-safe/">https://blog.cloudflare.com/pq-is-still-safe/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50709585">https://news.ycombinator.com/item?id=50709585</a></p>
+<p>Points: 54</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
+🔗 **Read more:** [https://blog.cloudflare.com/pq-is-still-safe/](https://blog.cloudflare.com/pq-is-still-safe/)
 
 ---
 
@@ -97,42 +97,42 @@ Alberto Núñez Feijóo's People's Party can command a majority in Spain if it w
 
 ---
 
-### 7. Poland’s president blocks bid to ease restrictions on abortion
+### 7. Anthropic unveils method to theoretically break post-quantum encryption
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The bills would have allowed abortions in ⁠cases of foetal ⁠abnormalities and decriminalised assistance in obtaining one
+AI company says its discovery poses no practical threat to the security of encrypted information.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss)
 
 ---
 
-### 8. US judge rules pro-Palestinian scholar Badar Khan Suri can be deported
+### 8. Canada says some websites may go offline after ‘AI-enabled’ cyberattacks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Georgetown academic is subject of several legal challenges, as the Trump administration seeks to deport him.
+Some public services could be temporarily suspended following attacks, Office of the Chief Information Officer says
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss)
 
 ---
 
-### 9. Kenyan conservationist arrested after search reveals guns, tusks and skins
+### 9. Houthis attack Saudi gas station as fighting in Yemen displaces 370,000
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ol Pejeta conservancy says CEO Justin Heath will step down from his role as investigation continues.
+Drone attack on Khamis Mushait comes as displaced families in Yemen&#039;s Taiz face worsening food shortages.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss](https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss)
 
 ---
 

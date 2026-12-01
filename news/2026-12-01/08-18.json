@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-01T08:18:08+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+            "description": "<p>Article URL: <a href=\"https://blog.cloudflare.com/open-clairic/\">https://blog.cloudflare.com/open-clairic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50710269\">https://news.ycombinator.com/item?id=50710269</a></p>\n<p>Points: 20</p>\n<p># Comments: 6</p>",
+            "url": "https://blog.cloudflare.com/open-clairic/",
+            "published": "Tue, 01 Dec 2026 03:08:58 +0000",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "From one Claude Code session to a team of agents",
+            "description": "<p>Article URL: <a href=\"https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html\">https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50710011\">https://news.ycombinator.com/item?id=50710011</a></p>\n<p>Points: 18</p>\n<p># Comments: 8</p>",
+            "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+            "published": "Tue, 01 Dec 2026 02:30:07 +0000",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Post-quantum cryptography is still safe",
+            "description": "<p>Article URL: <a href=\"https://blog.cloudflare.com/pq-is-still-safe/\">https://blog.cloudflare.com/pq-is-still-safe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50709585\">https://news.ycombinator.com/item?id=50709585</a></p>\n<p>Points: 54</p>\n<p># Comments: 3</p>",
+            "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+            "published": "Tue, 01 Dec 2026 01:34:31 +0000",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+            "description": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 01:21:27 GMT",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
+            "description": "The government is overhauling what is taught in England's schools and how it is assessed.",
+            "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 18:02:15 GMT",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+            "description": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+            "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 30 Nov 2026 15:46:43 GMT",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+            "description": "AI company says its discovery poses no practical threat to the security of encrypted information.",
+            "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 04:02:53 +0000",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+            "description": "Some public services could be temporarily suspended following attacks, Office of the Chief Information Officer says",
+            "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 04:01:01 +0000",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+            "description": "Drone attack on Khamis Mushait comes as displaced families in Yemen&#039;s Taiz face worsening food shortages.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 03:47:08 +0000",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-01T08:18:08+03:30"
+        }
+    ]
+}
