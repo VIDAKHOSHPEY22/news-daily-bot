@@ -1,29 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-02 03:32:18
+**Last Update:** 2026-12-02 12:12:51
 
 **Total News:** 9
 
-**Sources:** BBC, NASA, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Channel 4 drops Huw Edwards documentary after backlash
+### 1. Minimal dark mode styles for Hacker News
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://antonz.org/hn-dark-mode/">https://antonz.org/hn-dark-mode/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50726147">https://news.ycombinator.com/item?id=50726147</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://antonz.org/hn-dark-mode/](https://antonz.org/hn-dark-mode/)
+
+---
+
+### 2. Cognitive Surrender – Addyosmani.com
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://addyosmani.com/blog/cognitive-surrender/">https://addyosmani.com/blog/cognitive-surrender/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50724820">https://news.ycombinator.com/item?id=50724820</a></p>
+<p>Points: 91</p>
+<p># Comments: 66</p>
+
+🔗 **Read more:** [https://addyosmani.com/blog/cognitive-surrender/](https://addyosmani.com/blog/cognitive-surrender/)
+
+---
+
+### 3. TinyGo 0.45.0 Released
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50724771">https://news.ycombinator.com/item?id=50724771</a></p>
+<p>Points: 134</p>
+<p># Comments: 14</p>
+
+🔗 **Read more:** [https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
+
+---
+
+### 4. Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The broadcaster makes a late U-turn after "unprecedented levels of concern raised by victims' groups".
+The broadcaster dropped its programme at the last minute after "unprecedented levels of concern" from victims' groups.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Why did Channel 4 pull the Huw Edwards doc at the last minute?
+### 5. Why did Channel 4 pull the Huw Edwards doc at the last minute?
 
 **Source:** BBC
 
@@ -36,94 +84,55 @@ BBC special correspondent Lucy Manning analyses what led to the broadcaster stop
 
 ---
 
-### 3. Suspicious package investigated at RAF Molesworth
+### 6. Katie Razzall: U-turn by Channel 4 leaves fate of Edwards documentary in doubt
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US Air Force says it is investigating after a package was spotted at the base's post office.
+The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Two Texas mosques hit by fires in suspected arson
+### 7. Jerusalem bishop fears ‘religious war’ after church attacks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Fires at two mosques in Texas are under investigation by authorities after mosque officials raised suspicions of arson.
+A bishop in Jerusalem is warning that Israeli settlers are threatening ‘religious war’ against Christians.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss)
 
 ---
 
-### 5. Warren Buffett, US investor who built Berkshire Hathaway, dies at 96
+### 8. US lawmakers hit out at Jensen Huang over alleged spy links
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The legendary businessman beat the market for decades with his slow-and-steady philosophy.
+US lawmakers said Huang showed &#039;wilful blindness&#039; to the risks regarding chip technology and national security.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss)
 
 ---
 
-### 6. Yemeni government forces attack Houthi-held territory as battles spread
+### 9. Gaza storm live: Enclave facing worsening humanitarian situation
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds.
+A winter storm deepens Gaza&#039;s crisis, leaving displaced families struggling with tents amid relentless war impacts.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss)
-
----
-
-### 7. Wildfire Dugger, Cleburne, Alabama
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791)
-
----
-
-### 8. Wildfire Bagley, Lafayette, Mississippi
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792)
-
----
-
-### 9. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss)
 
 ---
 

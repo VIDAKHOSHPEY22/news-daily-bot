@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-02T12:12:51+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Minimal dark mode styles for Hacker News",
+            "description": "<p>Article URL: <a href=\"https://antonz.org/hn-dark-mode/\">https://antonz.org/hn-dark-mode/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50726147\">https://news.ycombinator.com/item?id=50726147</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://antonz.org/hn-dark-mode/",
+            "published": "Wed, 02 Dec 2026 07:16:12 +0000",
+            "fetched": "2026-12-02T12:12:51+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cognitive Surrender – Addyosmani.com",
+            "description": "<p>Article URL: <a href=\"https://addyosmani.com/blog/cognitive-surrender/\">https://addyosmani.com/blog/cognitive-surrender/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50724820\">https://news.ycombinator.com/item?id=50724820</a></p>\n<p>Points: 91</p>\n<p># Comments: 66</p>",
+            "url": "https://addyosmani.com/blog/cognitive-surrender/",
+            "published": "Wed, 02 Dec 2026 03:58:22 +0000",
+            "fetched": "2026-12-02T12:12:51+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "TinyGo 0.45.0 Released",
+            "description": "<p>Article URL: <a href=\"https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0\">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50724771\">https://news.ycombinator.com/item?id=50724771</a></p>\n<p>Points: 134</p>\n<p># Comments: 14</p>",
+            "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+            "published": "Wed, 02 Dec 2026 03:49:59 +0000",
+            "fetched": "2026-12-02T12:12:51+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
+            "description": "The broadcaster dropped its programme at the last minute after \"unprecedented levels of concern\" from victims' groups.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 08:13:24 GMT",
+            "fetched": "2026-12-02T12:12:51+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+            "description": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+            "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 21:40:26 GMT",
+            "fetched": "2026-12-02T12:12:51+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Katie Razzall: U-turn by Channel 4 leaves fate of Edwards documentary in doubt",
+            "description": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+            "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 03:24:20 GMT",
+            "fetched": "2026-12-02T12:12:51+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
+            "description": "A bishop in Jerusalem is warning that Israeli settlers are threatening ‘religious war’ against Christians.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 08:33:54 +0000",
+            "fetched": "2026-12-02T12:12:51+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
+            "description": "US lawmakers said Huang showed &#039;wilful blindness&#039; to the risks regarding chip technology and national security.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 08:10:37 +0000",
+            "fetched": "2026-12-02T12:12:51+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
+            "description": "A winter storm deepens Gaza&#039;s crisis, leaving displaced families struggling with tents amid relentless war impacts.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 07:42:12 +0000",
+            "fetched": "2026-12-02T12:12:51+03:30"
+        }
+    ]
+}
