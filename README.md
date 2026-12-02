@@ -1,142 +1,94 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-01 14:07:46
+**Last Update:** 2026-12-02 03:32:18
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Hetzner Inference API
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.hetzner.com/ai/inference-api/">https://www.hetzner.com/ai/inference-api/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712416">https://news.ycombinator.com/item?id=50712416</a></p>
-<p>Points: 129</p>
-<p># Comments: 40</p>
-
-🔗 **Read more:** [https://www.hetzner.com/ai/inference-api/](https://www.hetzner.com/ai/inference-api/)
-
----
-
-### 2. Bob's Company
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://lucumr.pocoo.org/2026/11/28/bob/">https://lucumr.pocoo.org/2026/11/28/bob/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712373">https://news.ycombinator.com/item?id=50712373</a></p>
-<p>Points: 37</p>
-<p># Comments: 9</p>
-
-🔗 **Read more:** [https://lucumr.pocoo.org/2026/11/28/bob/](https://lucumr.pocoo.org/2026/11/28/bob/)
-
----
-
-### 3. C++ Needs to Catch Up, and Fast
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast">https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50712143">https://news.ycombinator.com/item?id=50712143</a></p>
-<p>Points: 97</p>
-<p># Comments: 71</p>
-
-🔗 **Read more:** [https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
-
----
-
-### 4. Power of attorney expert tried to seize control of elderly sisters' money, BBC finds
+### 1. Channel 4 drops Huw Edwards documentary after backlash
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Solicitor Craig Ward used forms the women say they never signed to try to control their money.
+The broadcaster makes a late U-turn after "unprecedented levels of concern raised by victims' groups".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances
+### 2. Why did Channel 4 pull the Huw Edwards doc at the last minute?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.
+BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Met Office issues amber weather warning as heavy rain could bring floods to parts of UK
+### 3. Suspicious package investigated at RAF Molesworth
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Heavy rain is expected to bring flooding and travel disruption across the UK on Tuesday and Wednesday. An amber weather warning has been issued for parts of South Wales.
+The US Air Force says it is investigating after a package was spotted at the base's post office.
 
-🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Why is Estonia closing all border crossings with Russia?
+### 4. Two Texas mosques hit by fires in suspected arson
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The decision is &#039;a protective measure and an asymmetric response&#039; following Moscow&#039;s &#039;sabotage&#039; attempts on Tallinn.
+Fires at two mosques in Texas are under investigation by authorities after mosque officials raised suspicions of arson.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires?traffic_source=rss)
 
 ---
 
-### 8. Palestine solidarity on display in Turkish football
+### 5. Warren Buffett, US investor who built Berkshire Hathaway, dies at 96
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Galatasaray players wore pro-Palestinian jerseys ahead of their match against Besiktas in Istanbul.
+The legendary businessman beat the market for decades with his slow-and-steady philosophy.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/1/palestine-solidarity-on-display-in-turkish-football?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss)
 
 ---
 
-### 9. Israeli settlers target churches in attacks on Palestinian villages
+### 6. Yemeni government forces attack Houthi-held territory as battles spread
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.
+Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss](https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Dugger, Cleburne, Alabama
+### 7. Wildfire Dugger, Cleburne, Alabama
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Wildfire Bagley, Lafayette, Mississippi
+### 8. Wildfire Bagley, Lafayette, Mississippi
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
+### 9. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
 
 **Source:** NASA
 

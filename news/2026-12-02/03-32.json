@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-02T03:32:18+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Channel 4 drops Huw Edwards documentary after backlash",
+            "description": "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 22:56:51 GMT",
+            "fetched": "2026-12-02T03:32:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+            "description": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+            "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 21:40:26 GMT",
+            "fetched": "2026-12-02T03:32:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Suspicious package investigated at RAF Molesworth",
+            "description": "The US Air Force says it is investigating after a package was spotted at the base's post office.",
+            "url": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 01 Dec 2026 22:16:09 GMT",
+            "fetched": "2026-12-02T03:32:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Two Texas mosques hit by fires in suspected arson",
+            "description": "Fires at two mosques in Texas are under investigation by authorities after mosque officials raised suspicions of arson.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/1-12-sv-texas-mosques-suspected-arson-fires?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 23:34:20 +0000",
+            "fetched": "2026-12-02T03:32:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
+            "description": "The legendary businessman beat the market for decades with his slow-and-steady philosophy.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 23:17:07 +0000",
+            "fetched": "2026-12-02T03:32:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Yemeni government forces attack Houthi-held territory as battles spread",
+            "description": "Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds.",
+            "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
+            "published": "Tue, 01 Dec 2026 22:58:14 +0000",
+            "fetched": "2026-12-02T03:32:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-02T03:32:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-02T03:32:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-02T03:32:18+03:30"
+        }
+    ]
+}
