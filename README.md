@@ -1,138 +1,177 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-02 12:12:51
+**Last Update:** 2026-12-03 01:15:31
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Minimal dark mode styles for Hacker News
+### 1. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://antonz.org/hn-dark-mode/">https://antonz.org/hn-dark-mode/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50726147">https://news.ycombinator.com/item?id=50726147</a></p>
-<p>Points: 7</p>
+<p>Article URL: <a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50736464">https://news.ycombinator.com/item?id=50736464</a></p>
+<p>Points: 36</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://antonz.org/hn-dark-mode/](https://antonz.org/hn-dark-mode/)
+🔗 **Read more:** [https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 
 ---
 
-### 2. Cognitive Surrender – Addyosmani.com
+### 2. The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://addyosmani.com/blog/cognitive-surrender/">https://addyosmani.com/blog/cognitive-surrender/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50724820">https://news.ycombinator.com/item?id=50724820</a></p>
-<p>Points: 91</p>
-<p># Comments: 66</p>
+<p>Article URL: <a href="https://therightsmonster.org/">https://therightsmonster.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50736019">https://news.ycombinator.com/item?id=50736019</a></p>
+<p>Points: 10</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://addyosmani.com/blog/cognitive-surrender/](https://addyosmani.com/blog/cognitive-surrender/)
+🔗 **Read more:** [https://therightsmonster.org/](https://therightsmonster.org/)
 
 ---
 
-### 3. TinyGo 0.45.0 Released
+### 3. Show HN: Open-source guitar practice studio with stem extraction and NAM rigs
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0">https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50724771">https://news.ycombinator.com/item?id=50724771</a></p>
-<p>Points: 134</p>
-<p># Comments: 14</p>
+<p>Article URL: <a href="https://guitarist.tools">https://guitarist.tools</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50735795">https://news.ycombinator.com/item?id=50735795</a></p>
+<p>Points: 13</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
+🔗 **Read more:** [https://guitarist.tools](https://guitarist.tools)
 
 ---
 
-### 4. Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash
+### 4. Decision on Rosebank oil field likely to be pushed into next year
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The broadcaster dropped its programme at the last minute after "unprecedented levels of concern" from victims' groups.
+The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Why did Channel 4 pull the Huw Edwards doc at the last minute?
+### 5. Rubio warns Ukraine war risks spreading into other countries
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.
+The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Katie Razzall: U-turn by Channel 4 leaves fate of Edwards documentary in doubt
+### 6. Open second bank account in case of cyber shutdown, AI minister advises
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.
+The AI minister tells the BBC people should consider having two bank accounts as a precaution.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Jerusalem bishop fears ‘religious war’ after church attacks
+### 7. Lebanon extradites Syrian general to France over 2013 chemical attacks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A bishop in Jerusalem is warning that Israeli settlers are threatening ‘religious war’ against Christians.
+Lebanon extradited Bassam al-Hassan over alleged complicity in sarin attacks that killed 1,400 people in August 2013.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss)
 
 ---
 
-### 8. US lawmakers hit out at Jensen Huang over alleged spy links
+### 8. Hezbollah’s unprecedented legal challenge fuelling supporter protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US lawmakers said Huang showed &#039;wilful blindness&#039; to the risks regarding chip technology and national security.
+Hezbollah supporters took to Beirut&#039;s streets for a second consecutive day
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss)
 
 ---
 
-### 9. Gaza storm live: Enclave facing worsening humanitarian situation
+### 9. US parents sue Google demanding removal of Gemini AI from schools
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A winter storm deepens Gaza&#039;s crisis, leaving displaced families struggling with tents amid relentless war impacts.
+Parents allege Gemini AI harms students&#039; critical thinking as company says it would consider claims.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss)
+
+---
+
+### 10. Wildfire Dugger, Cleburne, Alabama
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791)
+
+---
+
+### 11. Wildfire Bagley, Lafayette, Mississippi
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792)
+
+---
+
+### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793)
 
 ---
 

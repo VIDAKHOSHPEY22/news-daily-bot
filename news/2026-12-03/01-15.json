@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-03T01:15:31+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+            "description": "<p>Article URL: <a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50736464\">https://news.ycombinator.com/item?id=50736464</a></p>\n<p>Points: 36</p>\n<p># Comments: 0</p>",
+            "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+            "published": "Wed, 02 Dec 2026 21:26:00 +0000",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+            "description": "<p>Article URL: <a href=\"https://therightsmonster.org/\">https://therightsmonster.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50736019\">https://news.ycombinator.com/item?id=50736019</a></p>\n<p>Points: 10</p>\n<p># Comments: 3</p>",
+            "url": "https://therightsmonster.org/",
+            "published": "Wed, 02 Dec 2026 20:55:39 +0000",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+            "description": "<p>Article URL: <a href=\"https://guitarist.tools\">https://guitarist.tools</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50735795\">https://news.ycombinator.com/item?id=50735795</a></p>\n<p>Points: 13</p>\n<p># Comments: 3</p>",
+            "url": "https://guitarist.tools",
+            "published": "Wed, 02 Dec 2026 20:40:38 +0000",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Decision on Rosebank oil field likely to be pushed into next year",
+            "description": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+            "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 17:11:36 GMT",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Rubio warns Ukraine war risks spreading into other countries",
+            "description": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+            "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 17:43:20 GMT",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Open second bank account in case of cyber shutdown, AI minister advises",
+            "description": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+            "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 02 Dec 2026 14:48:03 GMT",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+            "description": "Lebanon extradited Bassam al-Hassan over alleged complicity in sarin attacks that killed 1,400 people in August 2013.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 21:24:49 +0000",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah’s unprecedented legal challenge fuelling supporter protests",
+            "description": "Hezbollah supporters took to Beirut&#039;s streets for a second consecutive day",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 21:10:57 +0000",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US parents sue Google demanding removal of Gemini AI from schools",
+            "description": "Parents allege Gemini AI harms students&#039; critical thinking as company says it would consider claims.",
+            "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss",
+            "published": "Wed, 02 Dec 2026 21:10:24 +0000",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-03T01:15:31+03:30"
+        }
+    ]
+}
