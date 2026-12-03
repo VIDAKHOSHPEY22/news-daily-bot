@@ -1,142 +1,94 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-03 14:45:23
+**Last Update:** 2026-12-04 01:07:21
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://data.yappman.com/shelf-price-index/">https://data.yappman.com/shelf-price-index/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50743564">https://news.ycombinator.com/item?id=50743564</a></p>
-<p>Points: 10</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://data.yappman.com/shelf-price-index/](https://data.yappman.com/shelf-price-index/)
-
----
-
-### 2. Anatomy of an AI Kill Chain
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://ai-killchain.airwars.org">https://ai-killchain.airwars.org</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50742477">https://news.ycombinator.com/item?id=50742477</a></p>
-<p>Points: 147</p>
-<p># Comments: 78</p>
-
-🔗 **Read more:** [https://ai-killchain.airwars.org](https://ai-killchain.airwars.org)
-
----
-
-### 3. Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main">https://github.com/welcome-to-the-sunny-side/misa77/tree/main</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50742379">https://news.ycombinator.com/item?id=50742379</a></p>
-<p>Points: 48</p>
-<p># Comments: 10</p>
-
-🔗 **Read more:** [https://github.com/welcome-to-the-sunny-side/misa77/tree/main](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
-
----
-
-### 4. Tech companies issue urgent call for advanced security over AI threat
+### 1. Watch: Key moments from Jensen Huang’s first public US Senate hearing
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.
+The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 2. David Jason says online allegations of being sexual predator are 'nasty and false'
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The Only Fools and Horses star says he wants to "put the record straight" about online rumours, which are "all lies".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 3. Tech companies issue urgent call for advanced security over AI threat
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. 'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Duke and Duchess of Sussex denied extra police protection
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-A government spokesperson said it could not comment on individual security cases, but arrangements were "rigorous and proportionate".
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Can Iran break the US economic blockade using the regional ECO group?
+### 4. Gaza hospitals face fuel crisis as patients’ lives hang in the balance
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran eyes stronger economic ties with neighbours via ECO to offset maritime trade disruptions caused by US restrictions.
+Fuel shortages threaten essential medical services across Gaza, putting patients at risk.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss)
 
 ---
 
-### 8. Liberland or Liber-dream: Inside the attempt to build a new country
+### 5. Report finds illicit groups expanding their reach across Brazilian Amazon
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera visits Liberland, the crypto ‘country’ backed by conspiracy theorists: is it a billionaire’s paradise?
+Nonprofit states that criminal groups have a presence in 423 of the region&#039;s 773 cities, doubling over last three years.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/liberland-or-liber-dream-inside-the-attempt-to-build-a-new-country?traffic_source=rss](https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/liberland-or-liber-dream-inside-the-attempt-to-build-a-new-country?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss)
 
 ---
 
-### 9. India’s electoral overhaul: Will Muslims, marginalised groups lose out?
+### 6. Masked French police attack protesters outside high school
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Modi government is expanding parliamentary seats and redrawing electoral maps. How will it impact marginalised groups?
+Masked French police officers violently dispersed student protesters and their parents outside a high school.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss](https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Dugger, Cleburne, Alabama
+### 7. Wildfire Dugger, Cleburne, Alabama
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Wildfire Bagley, Lafayette, Mississippi
+### 8. Wildfire Bagley, Lafayette, Mississippi
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
+### 9. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
 
 **Source:** NASA
 
