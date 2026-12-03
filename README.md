@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-03 01:15:31
+**Last Update:** 2026-12-03 14:45:23
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+### 1. Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50736464">https://news.ycombinator.com/item?id=50736464</a></p>
-<p>Points: 36</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-
----
-
-### 2. The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://therightsmonster.org/">https://therightsmonster.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50736019">https://news.ycombinator.com/item?id=50736019</a></p>
+<p>Article URL: <a href="https://data.yappman.com/shelf-price-index/">https://data.yappman.com/shelf-price-index/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50743564">https://news.ycombinator.com/item?id=50743564</a></p>
 <p>Points: 10</p>
-<p># Comments: 3</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://therightsmonster.org/](https://therightsmonster.org/)
+🔗 **Read more:** [https://data.yappman.com/shelf-price-index/](https://data.yappman.com/shelf-price-index/)
 
 ---
 
-### 3. Show HN: Open-source guitar practice studio with stem extraction and NAM rigs
+### 2. Anatomy of an AI Kill Chain
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://guitarist.tools">https://guitarist.tools</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50735795">https://news.ycombinator.com/item?id=50735795</a></p>
-<p>Points: 13</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://ai-killchain.airwars.org">https://ai-killchain.airwars.org</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50742477">https://news.ycombinator.com/item?id=50742477</a></p>
+<p>Points: 147</p>
+<p># Comments: 78</p>
 
-🔗 **Read more:** [https://guitarist.tools](https://guitarist.tools)
+🔗 **Read more:** [https://ai-killchain.airwars.org](https://ai-killchain.airwars.org)
 
 ---
 
-### 4. Decision on Rosebank oil field likely to be pushed into next year
+### 3. Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main">https://github.com/welcome-to-the-sunny-side/misa77/tree/main</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50742379">https://news.ycombinator.com/item?id=50742379</a></p>
+<p>Points: 48</p>
+<p># Comments: 10</p>
+
+🔗 **Read more:** [https://github.com/welcome-to-the-sunny-side/misa77/tree/main](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
+
+---
+
+### 4. Tech companies issue urgent call for advanced security over AI threat
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.
+OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Rubio warns Ukraine war risks spreading into other countries
+### 5. 'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.
+This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Open second bank account in case of cyber shutdown, AI minister advises
+### 6. Duke and Duchess of Sussex denied extra police protection
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The AI minister tells the BBC people should consider having two bank accounts as a precaution.
+A government spokesperson said it could not comment on individual security cases, but arrangements were "rigorous and proportionate".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Lebanon extradites Syrian general to France over 2013 chemical attacks
+### 7. Can Iran break the US economic blockade using the regional ECO group?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Lebanon extradited Bassam al-Hassan over alleged complicity in sarin attacks that killed 1,400 people in August 2013.
+Iran eyes stronger economic ties with neighbours via ECO to offset maritime trade disruptions caused by US restrictions.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss)
 
 ---
 
-### 8. Hezbollah’s unprecedented legal challenge fuelling supporter protests
+### 8. Liberland or Liber-dream: Inside the attempt to build a new country
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah supporters took to Beirut&#039;s streets for a second consecutive day
+Al Jazeera visits Liberland, the crypto ‘country’ backed by conspiracy theorists: is it a billionaire’s paradise?
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/liberland-or-liber-dream-inside-the-attempt-to-build-a-new-country?traffic_source=rss](https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/liberland-or-liber-dream-inside-the-attempt-to-build-a-new-country?traffic_source=rss)
 
 ---
 
-### 9. US parents sue Google demanding removal of Gemini AI from schools
+### 9. India’s electoral overhaul: Will Muslims, marginalised groups lose out?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Parents allege Gemini AI harms students&#039; critical thinking as company says it would consider claims.
+Modi government is expanding parliamentary seats and redrawing electoral maps. How will it impact marginalised groups?
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss](https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss](https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss)
 
 ---
 

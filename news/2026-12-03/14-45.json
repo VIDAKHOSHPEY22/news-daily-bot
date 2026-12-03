@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-03T14:45:23+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+            "description": "<p>Article URL: <a href=\"https://data.yappman.com/shelf-price-index/\">https://data.yappman.com/shelf-price-index/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50743564\">https://news.ycombinator.com/item?id=50743564</a></p>\n<p>Points: 10</p>\n<p># Comments: 2</p>",
+            "url": "https://data.yappman.com/shelf-price-index/",
+            "published": "Thu, 03 Dec 2026 10:23:15 +0000",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anatomy of an AI Kill Chain",
+            "description": "<p>Article URL: <a href=\"https://ai-killchain.airwars.org\">https://ai-killchain.airwars.org</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50742477\">https://news.ycombinator.com/item?id=50742477</a></p>\n<p>Points: 147</p>\n<p># Comments: 78</p>",
+            "url": "https://ai-killchain.airwars.org",
+            "published": "Thu, 03 Dec 2026 08:18:38 +0000",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+            "description": "<p>Article URL: <a href=\"https://github.com/welcome-to-the-sunny-side/misa77/tree/main\">https://github.com/welcome-to-the-sunny-side/misa77/tree/main</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50742379\">https://news.ycombinator.com/item?id=50742379</a></p>\n<p>Points: 48</p>\n<p># Comments: 10</p>",
+            "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+            "published": "Thu, 03 Dec 2026 08:07:51 +0000",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Tech companies issue urgent call for advanced security over AI threat",
+            "description": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.",
+            "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 03 Dec 2026 10:52:23 GMT",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
+            "description": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+            "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 03 Dec 2026 09:49:12 GMT",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Duke and Duchess of Sussex denied extra police protection",
+            "description": "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\".",
+            "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 03 Dec 2026 09:38:37 GMT",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Can Iran break the US economic blockade using the regional ECO group?",
+            "description": "Iran eyes stronger economic ties with neighbours via ECO to offset maritime trade disruptions caused by US restrictions.",
+            "url": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
+            "published": "Thu, 03 Dec 2026 10:46:53 +0000",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Liberland or Liber-dream: Inside the attempt to build a new country",
+            "description": "Al Jazeera visits Liberland, the crypto ‘country’ backed by conspiracy theorists: is it a billionaire’s paradise?",
+            "url": "https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/liberland-or-liber-dream-inside-the-attempt-to-build-a-new-country?traffic_source=rss",
+            "published": "Thu, 03 Dec 2026 10:37:42 +0000",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "India’s electoral overhaul: Will Muslims, marginalised groups lose out?",
+            "description": "Modi government is expanding parliamentary seats and redrawing electoral maps. How will it impact marginalised groups?",
+            "url": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss",
+            "published": "Thu, 03 Dec 2026 10:29:03 +0000",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-03T14:45:23+03:30"
+        }
+    ]
+}
