@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-04T14:37:03+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "An OS with no threads: The Actor Model",
+            "description": "<p>Article URL: <a href=\"https://www.timdbg.com/posts/dbgos-actor-model/\">https://www.timdbg.com/posts/dbgos-actor-model/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50758542\">https://news.ycombinator.com/item?id=50758542</a></p>\n<p>Points: 27</p>\n<p># Comments: 6</p>",
+            "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+            "published": "Fri, 04 Dec 2026 09:34:13 +0000",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "How I almost found the eMudhra d=4 Private Key",
+            "description": "<p>Article URL: <a href=\"https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html\">https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50758376\">https://news.ycombinator.com/item?id=50758376</a></p>\n<p>Points: 81</p>\n<p># Comments: 20</p>",
+            "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+            "published": "Fri, 04 Dec 2026 09:15:31 +0000",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Avoiding embarrassment is getting expensive",
+            "description": "<p>Article URL: <a href=\"https://tornikeo.com/avoiding-embarrassment/\">https://tornikeo.com/avoiding-embarrassment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757548\">https://news.ycombinator.com/item?id=50757548</a></p>\n<p>Points: 64</p>\n<p># Comments: 27</p>",
+            "url": "https://tornikeo.com/avoiding-embarrassment/",
+            "published": "Fri, 04 Dec 2026 07:29:18 +0000",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+            "description": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 09:21:24 GMT",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+            "description": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
+            "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 05:58:39 GMT",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Packages stolen from doorways tracked by BBC",
+            "description": "Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest.",
+            "url": "https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 05:59:48 GMT",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraq’s prime minister has authority, but he is still searching for control",
+            "description": "A fiscal crisis, judicial backing and US pressure offer al-Zaidi a rare opportunity to reassert state control.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 10:25:22 +0000",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+            "description": "UK and France say &#039;transcript&#039; of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 10:24:28 +0000",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+            "description": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 10:11:57 +0000",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Dugger, Cleburne, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791",
+            "published": "2026-11-25T10:43:00Z",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Bagley, Lafayette, Mississippi",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792",
+            "published": "2026-11-24T10:44:00Z",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
+            "published": "2026-11-24T08:15:00Z",
+            "fetched": "2026-12-04T14:37:03+03:30"
+        }
+    ]
+}

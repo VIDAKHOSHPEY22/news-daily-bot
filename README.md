@@ -1,138 +1,177 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-04 11:13:42
+**Last Update:** 2026-12-04 14:37:03
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Future of Software Is Open Source
+### 1. An OS with no threads: The Actor Model
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://bexx.io/post/future-of-software-is-open-source/">https://bexx.io/post/future-of-software-is-open-source/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50757204">https://news.ycombinator.com/item?id=50757204</a></p>
-<p>Points: 8</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://www.timdbg.com/posts/dbgos-actor-model/">https://www.timdbg.com/posts/dbgos-actor-model/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50758542">https://news.ycombinator.com/item?id=50758542</a></p>
+<p>Points: 27</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://bexx.io/post/future-of-software-is-open-source/](https://bexx.io/post/future-of-software-is-open-source/)
+🔗 **Read more:** [https://www.timdbg.com/posts/dbgos-actor-model/](https://www.timdbg.com/posts/dbgos-actor-model/)
 
 ---
 
-### 2. Keeping HTTPS Connections Safe in Chrome
+### 2. How I almost found the eMudhra d=4 Private Key
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50756729">https://news.ycombinator.com/item?id=50756729</a></p>
-<p>Points: 117</p>
-<p># Comments: 67</p>
+<p>Article URL: <a href="https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html">https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50758376">https://news.ycombinator.com/item?id=50758376</a></p>
+<p>Points: 81</p>
+<p># Comments: 20</p>
 
-🔗 **Read more:** [https://blog.google/security/keeping-https-connections-safe-in-chrome/](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+🔗 **Read more:** [https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
 
 ---
 
-### 3. Memtest86 v9.10 adds NUMA support for multi-socket servers
+### 3. Avoiding embarrassment is getting expensive
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10">https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50756380">https://news.ycombinator.com/item?id=50756380</a></p>
-<p>Points: 69</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://tornikeo.com/avoiding-embarrassment/">https://tornikeo.com/avoiding-embarrassment/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50757548">https://news.ycombinator.com/item?id=50757548</a></p>
+<p>Points: 64</p>
+<p># Comments: 27</p>
 
-🔗 **Read more:** [https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
+🔗 **Read more:** [https://tornikeo.com/avoiding-embarrassment/](https://tornikeo.com/avoiding-embarrassment/)
 
 ---
 
-### 4. US 'concerned' by reported plans to extend BBC licence fee to streaming platforms
+### 4. Five dead in serious incident at Russian nuclear centre, officials say
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.
+A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Russell Brand lodges appeal after rape and sexual assault convictions
+### 5. Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.
+Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Bitcoin hits two-year low over AI encryption fears
+### 6. Watch: Packages stolen from doorways tracked by BBC
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Some of the world's biggest tech firms have urged organisations to update their encryption systems.
+Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties
+### 7. Iraq’s prime minister has authority, but he is still searching for control
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Uzbekistan and the Taliban build pragmatic ties through trade and diplomacy, but water disputes could unravel.
+A fiscal crisis, judicial backing and US pressure offer al-Zaidi a rare opportunity to reassert state control.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss)
 
 ---
 
-### 8. Israeli settlers want to rid the Holy Land of Christians
+### 8. UK, France ambassadors summoned by Russia after ‘fake’ call: What we know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.
+UK and France say &#039;transcript&#039; of call in which leaders allegedly discussed prolonging the Ukraine war is fake.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss)
 
 ---
 
-### 9. The Gambia’s Barrow seeks re-election on a broken promise
+### 9. Indian minister, an aide to Modi, uses Islamophobic slur in Parliament
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The president is seeking a third term under the constitution he repeatedly pledged to replace.
+Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss)
+
+---
+
+### 10. Wildfire Dugger, Cleburne, Alabama
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791)
+
+---
+
+### 11. Wildfire Bagley, Lafayette, Mississippi
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792)
+
+---
+
+### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793)
 
 ---
 
