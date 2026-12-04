@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-05T03:15:48+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+            "description": "<p>Article URL: <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767789\">https://news.ycombinator.com/item?id=50767789</a></p>\n<p>Points: 34</p>\n<p># Comments: 11</p>",
+            "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+            "published": "Fri, 04 Dec 2026 22:28:51 +0000",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+            "description": "<p>Article URL: <a href=\"https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645\">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767641\">https://news.ycombinator.com/item?id=50767641</a></p>\n<p>Points: 27</p>\n<p># Comments: 6</p>",
+            "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+            "published": "Fri, 04 Dec 2026 22:12:40 +0000",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Post-Quantum GitHub SSH",
+            "description": "<p>Article URL: <a href=\"https://bauer.codes/post/2026/12/post-quantum-github-ssh/\">https://bauer.codes/post/2026/12/post-quantum-github-ssh/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767154\">https://news.ycombinator.com/item?id=50767154</a></p>\n<p>Points: 16</p>\n<p># Comments: 7</p>",
+            "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+            "published": "Fri, 04 Dec 2026 21:29:43 +0000",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+            "description": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+            "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 15:32:43 GMT",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+            "description": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
+            "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 13:27:20 GMT",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Five killed in explosion at Russian nuclear centre, officials say",
+            "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 18:19:52 GMT",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+            "description": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 23:02:12 +0000",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+            "description": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 21:50:58 +0000",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+            "description": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 21:35:44 +0000",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-05T03:15:48+03:30"
+        }
+    ]
+}

@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-04 23:17:23
+**Last Update:** 2026-12-05 03:15:48
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Darling: Steam, WebKit and the Road to Mac OS 9
+### 1. How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50764816">https://news.ycombinator.com/item?id=50764816</a></p>
-<p>Points: 30</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767789">https://news.ycombinator.com/item?id=50767789</a></p>
+<p>Points: 34</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/)
+🔗 **Read more:** [https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
 
 ---
 
-### 2. Our next chapter: Thunderbird Technologies Corporation
+### 2. Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/">https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50764602">https://news.ycombinator.com/item?id=50764602</a></p>
-<p>Points: 46</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767641">https://news.ycombinator.com/item?id=50767641</a></p>
+<p>Points: 27</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
+🔗 **Read more:** [https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 
 ---
 
-### 3. Claude still falls for old jailbreak exploits
+### 3. Post-Quantum GitHub SSH
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://spectrum.ieee.org/anthropic-ipo-security">https://spectrum.ieee.org/anthropic-ipo-security</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50764475">https://news.ycombinator.com/item?id=50764475</a></p>
-<p>Points: 110</p>
-<p># Comments: 43</p>
+<p>Article URL: <a href="https://bauer.codes/post/2026/12/post-quantum-github-ssh/">https://bauer.codes/post/2026/12/post-quantum-github-ssh/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50767154">https://news.ycombinator.com/item?id=50767154</a></p>
+<p>Points: 16</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://spectrum.ieee.org/anthropic-ipo-security](https://spectrum.ieee.org/anthropic-ipo-security)
+🔗 **Read more:** [https://bauer.codes/post/2026/12/post-quantum-github-ssh/](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
 
 ---
 
@@ -97,42 +97,42 @@ Emergency officials say there is "no threat" after the incident at the nuclear w
 
 ---
 
-### 7. Pakistani female squash star: ‘Turn your deafness into a strength’
+### 7. Four children among 23 migrants found dead after boat sinks off Tunisia
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back.
+The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss)
 
 ---
 
-### 8. Why is Jared Kushner suing over a book about his Middle East dealings?
+### 8. How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.
+How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss)
 
 ---
 
-### 9. US judge says Kennedy Center can close in bump for Trump
+### 9. Ex-Trump adviser John Bolton sentenced to six months in prison
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.
+Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss)
 
 ---
 
