@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-04 20:20:50
+**Last Update:** 2026-12-04 23:17:23
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, NASA, BBC
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Did AI rediscover a cryptographic attack NSA had known since 2015?
+### 1. Darling: Steam, WebKit and the Road to Mac OS 9
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://an.dywa.ng/ecc.html">https://an.dywa.ng/ecc.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762585">https://news.ycombinator.com/item?id=50762585</a></p>
-<p>Points: 29</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://an.dywa.ng/ecc.html](https://an.dywa.ng/ecc.html)
-
----
-
-### 2. HN Jobs Trends
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://hnjobs.mathieularose.com/">https://hnjobs.mathieularose.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762554">https://news.ycombinator.com/item?id=50762554</a></p>
-<p>Points: 4</p>
+<p>Article URL: <a href="https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50764816">https://news.ycombinator.com/item?id=50764816</a></p>
+<p>Points: 30</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://hnjobs.mathieularose.com/](https://hnjobs.mathieularose.com/)
+🔗 **Read more:** [https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/)
 
 ---
 
-### 3. CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
+### 2. Our next chapter: Thunderbird Technologies Corporation
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://cleanyour.tv">https://cleanyour.tv</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762368">https://news.ycombinator.com/item?id=50762368</a></p>
-<p>Points: 20</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/">https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50764602">https://news.ycombinator.com/item?id=50764602</a></p>
+<p>Points: 46</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://cleanyour.tv](https://cleanyour.tv)
+🔗 **Read more:** [https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)
+
+---
+
+### 3. Claude still falls for old jailbreak exploits
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://spectrum.ieee.org/anthropic-ipo-security">https://spectrum.ieee.org/anthropic-ipo-security</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50764475">https://news.ycombinator.com/item?id=50764475</a></p>
+<p>Points: 110</p>
+<p># Comments: 43</p>
+
+🔗 **Read more:** [https://spectrum.ieee.org/anthropic-ipo-security](https://spectrum.ieee.org/anthropic-ipo-security)
 
 ---
 
@@ -97,42 +97,42 @@ Emergency officials say there is "no threat" after the incident at the nuclear w
 
 ---
 
-### 7. Benjamin Netanyahu, the man who finally may be leaving power in Israel
+### 7. Pakistani female squash star: ‘Turn your deafness into a strength’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Haunted by October 7, the Gaza war and domestic division, Israel&#039;s longest-serving leader faces his toughest reckoning.
+Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss)
 
 ---
 
-### 8. Woman accused of $100m Medicare fraud extradited to US from Vietnam
+### 8. Why is Jared Kushner suing over a book about his Middle East dealings?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Emylee Thai had been on the run since 2022 and is now back in Houston to face federal healthcare fraud charges.
+Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss)
 
 ---
 
-### 9. ‘Nobody cared about him’: Trump hedges on signing new Epstein files bill
+### 9. US judge says Kennedy Center can close in bump for Trump
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.
+Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss)
 
 ---
 
