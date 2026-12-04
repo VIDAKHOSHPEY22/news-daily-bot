@@ -1,129 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-04 01:07:21
+**Last Update:** 2026-12-04 11:13:42
 
 **Total News:** 9
 
-**Sources:** Al Jazeera, BBC, NASA
+**Sources:** Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Watch: Key moments from Jensen Huang’s first public US Senate hearing
+### 1. Future of Software Is Open Source
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://bexx.io/post/future-of-software-is-open-source/">https://bexx.io/post/future-of-software-is-open-source/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50757204">https://news.ycombinator.com/item?id=50757204</a></p>
+<p>Points: 8</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://bexx.io/post/future-of-software-is-open-source/](https://bexx.io/post/future-of-software-is-open-source/)
+
+---
+
+### 2. Keeping HTTPS Connections Safe in Chrome
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50756729">https://news.ycombinator.com/item?id=50756729</a></p>
+<p>Points: 117</p>
+<p># Comments: 67</p>
+
+🔗 **Read more:** [https://blog.google/security/keeping-https-connections-safe-in-chrome/](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+
+---
+
+### 3. Memtest86 v9.10 adds NUMA support for multi-socket servers
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10">https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50756380">https://news.ycombinator.com/item?id=50756380</a></p>
+<p>Points: 69</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
+
+---
+
+### 4. US 'concerned' by reported plans to extend BBC licence fee to streaming platforms
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.
+The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. David Jason says online allegations of being sexual predator are 'nasty and false'
+### 5. Russell Brand lodges appeal after rape and sexual assault convictions
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Only Fools and Horses star says he wants to "put the record straight" about online rumours, which are "all lies".
+The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Tech companies issue urgent call for advanced security over AI threat
+### 6. Bitcoin hits two-year low over AI encryption fears
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.
+Some of the world's biggest tech firms have urged organisations to update their encryption systems.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Gaza hospitals face fuel crisis as patients’ lives hang in the balance
+### 7. Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Fuel shortages threaten essential medical services across Gaza, putting patients at risk.
+Uzbekistan and the Taliban build pragmatic ties through trade and diplomacy, but water disputes could unravel.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss)
 
 ---
 
-### 5. Report finds illicit groups expanding their reach across Brazilian Amazon
+### 8. Israeli settlers want to rid the Holy Land of Christians
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Nonprofit states that criminal groups have a presence in 423 of the region&#039;s 773 cities, doubling over last three years.
+Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss](https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss)
 
 ---
 
-### 6. Masked French police attack protesters outside high school
+### 9. The Gambia’s Barrow seeks re-election on a broken promise
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Masked French police officers violently dispersed student protesters and their parents outside a high school.
+The president is seeking a third term under the constitution he repeatedly pledged to replace.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss)
-
----
-
-### 7. Wildfire Dugger, Cleburne, Alabama
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791)
-
----
-
-### 8. Wildfire Bagley, Lafayette, Mississippi
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792)
-
----
-
-### 9. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss)
 
 ---
 

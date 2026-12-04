@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-04T11:13:42+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Future of Software Is Open Source",
+            "description": "<p>Article URL: <a href=\"https://bexx.io/post/future-of-software-is-open-source/\">https://bexx.io/post/future-of-software-is-open-source/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757204\">https://news.ycombinator.com/item?id=50757204</a></p>\n<p>Points: 8</p>\n<p># Comments: 3</p>",
+            "url": "https://bexx.io/post/future-of-software-is-open-source/",
+            "published": "Fri, 04 Dec 2026 06:34:56 +0000",
+            "fetched": "2026-12-04T11:13:42+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Keeping HTTPS Connections Safe in Chrome",
+            "description": "<p>Article URL: <a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756729\">https://news.ycombinator.com/item?id=50756729</a></p>\n<p>Points: 117</p>\n<p># Comments: 67</p>",
+            "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+            "published": "Fri, 04 Dec 2026 05:16:56 +0000",
+            "fetched": "2026-12-04T11:13:42+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+            "description": "<p>Article URL: <a href=\"https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10\">https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756380\">https://news.ycombinator.com/item?id=50756380</a></p>\n<p>Points: 69</p>\n<p># Comments: 2</p>",
+            "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+            "published": "Fri, 04 Dec 2026 04:17:06 +0000",
+            "fetched": "2026-12-04T11:13:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+            "description": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+            "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 07:12:22 GMT",
+            "fetched": "2026-12-04T11:13:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+            "description": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
+            "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 03 Dec 2026 22:10:56 GMT",
+            "fetched": "2026-12-04T11:13:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Bitcoin hits two-year low over AI encryption fears",
+            "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 05:45:05 GMT",
+            "fetched": "2026-12-04T11:13:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
+            "description": "Uzbekistan and the Taliban build pragmatic ties through trade and diplomacy, but water disputes could unravel.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 07:36:12 +0000",
+            "fetched": "2026-12-04T11:13:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli settlers want to rid the Holy Land of Christians",
+            "description": "Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 06:48:59 +0000",
+            "fetched": "2026-12-04T11:13:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "The Gambia’s Barrow seeks re-election on a broken promise",
+            "description": "The president is seeking a third term under the constitution he repeatedly pledged to replace.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 06:47:39 +0000",
+            "fetched": "2026-12-04T11:13:42+03:30"
+        }
+    ]
+}
