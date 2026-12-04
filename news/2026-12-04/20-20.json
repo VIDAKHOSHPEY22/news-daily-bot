@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-04T20:20:50+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+            "description": "<p>Article URL: <a href=\"https://an.dywa.ng/ecc.html\">https://an.dywa.ng/ecc.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762585\">https://news.ycombinator.com/item?id=50762585</a></p>\n<p>Points: 29</p>\n<p># Comments: 3</p>",
+            "url": "https://an.dywa.ng/ecc.html",
+            "published": "Fri, 04 Dec 2026 16:00:11 +0000",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "HN Jobs Trends",
+            "description": "<p>Article URL: <a href=\"https://hnjobs.mathieularose.com/\">https://hnjobs.mathieularose.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762554\">https://news.ycombinator.com/item?id=50762554</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://hnjobs.mathieularose.com/",
+            "published": "Fri, 04 Dec 2026 15:57:57 +0000",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+            "description": "<p>Article URL: <a href=\"https://cleanyour.tv\">https://cleanyour.tv</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762368\">https://news.ycombinator.com/item?id=50762368</a></p>\n<p>Points: 20</p>\n<p># Comments: 6</p>",
+            "url": "https://cleanyour.tv",
+            "published": "Fri, 04 Dec 2026 15:44:29 +0000",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+            "description": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+            "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 15:32:43 GMT",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+            "description": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
+            "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 13:27:20 GMT",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Five killed in explosion at Russian nuclear centre, officials say",
+            "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 15:41:38 GMT",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+            "description": "Haunted by October 7, the Gaza war and domestic division, Israel&#039;s longest-serving leader faces his toughest reckoning.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 16:16:53 +0000",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
+            "description": "Emylee Thai had been on the run since 2022 and is now back in Houston to face federal healthcare fraud charges.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 16:15:28 +0000",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
+            "description": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 16:13:27 +0000",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-04T20:20:50+03:30"
+        }
+    ]
+}

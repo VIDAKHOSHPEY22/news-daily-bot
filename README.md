@@ -1,142 +1,168 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-04 14:37:03
+**Last Update:** 2026-12-04 20:20:50
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. An OS with no threads: The Actor Model
+### 1. Did AI rediscover a cryptographic attack NSA had known since 2015?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.timdbg.com/posts/dbgos-actor-model/">https://www.timdbg.com/posts/dbgos-actor-model/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50758542">https://news.ycombinator.com/item?id=50758542</a></p>
-<p>Points: 27</p>
+<p>Article URL: <a href="https://an.dywa.ng/ecc.html">https://an.dywa.ng/ecc.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762585">https://news.ycombinator.com/item?id=50762585</a></p>
+<p>Points: 29</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://an.dywa.ng/ecc.html](https://an.dywa.ng/ecc.html)
+
+---
+
+### 2. HN Jobs Trends
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://hnjobs.mathieularose.com/">https://hnjobs.mathieularose.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762554">https://news.ycombinator.com/item?id=50762554</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://hnjobs.mathieularose.com/](https://hnjobs.mathieularose.com/)
+
+---
+
+### 3. CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://cleanyour.tv">https://cleanyour.tv</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50762368">https://news.ycombinator.com/item?id=50762368</a></p>
+<p>Points: 20</p>
 <p># Comments: 6</p>
 
-🔗 **Read more:** [https://www.timdbg.com/posts/dbgos-actor-model/](https://www.timdbg.com/posts/dbgos-actor-model/)
+🔗 **Read more:** [https://cleanyour.tv](https://cleanyour.tv)
 
 ---
 
-### 2. How I almost found the eMudhra d=4 Private Key
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html">https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50758376">https://news.ycombinator.com/item?id=50758376</a></p>
-<p>Points: 81</p>
-<p># Comments: 20</p>
-
-🔗 **Read more:** [https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
-
----
-
-### 3. Avoiding embarrassment is getting expensive
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://tornikeo.com/avoiding-embarrassment/">https://tornikeo.com/avoiding-embarrassment/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50757548">https://news.ycombinator.com/item?id=50757548</a></p>
-<p>Points: 64</p>
-<p># Comments: 27</p>
-
-🔗 **Read more:** [https://tornikeo.com/avoiding-embarrassment/](https://tornikeo.com/avoiding-embarrassment/)
-
----
-
-### 4. Five dead in serious incident at Russian nuclear centre, officials say
+### 4. Man jailed for murdering woman, 24, in attack copying Dexter TV show
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.
+Benjamin Day is handed a life sentence for the "horrific, premeditated" murder of Maria Saceanu.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. 'Dexter' killer binge-watched every episode one summer - months later he murdered a woman
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Five killed in explosion at Russian nuclear centre, officials say
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Emergency officials say there is "no threat" after the incident at the nuclear weapons development and research facility.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Watch: Packages stolen from doorways tracked by BBC
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Most investigations into doorstep crimes are closed without an identified suspect, police figures suggest.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm752x3l25eno?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Iraq’s prime minister has authority, but he is still searching for control
+### 7. Benjamin Netanyahu, the man who finally may be leaving power in Israel
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A fiscal crisis, judicial backing and US pressure offer al-Zaidi a rare opportunity to reassert state control.
+Haunted by October 7, the Gaza war and domestic division, Israel&#039;s longest-serving leader faces his toughest reckoning.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss)
 
 ---
 
-### 8. UK, France ambassadors summoned by Russia after ‘fake’ call: What we know
+### 8. Woman accused of $100m Medicare fraud extradited to US from Vietnam
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UK and France say &#039;transcript&#039; of call in which leaders allegedly discussed prolonging the Ukraine war is fake.
+Emylee Thai had been on the run since 2022 and is now back in Houston to face federal healthcare fraud charges.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss)
 
 ---
 
-### 9. Indian minister, an aide to Modi, uses Islamophobic slur in Parliament
+### 9. ‘Nobody cared about him’: Trump hedges on signing new Epstein files bill
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.
+The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss)
 
 ---
 
-### 10. Wildfire Dugger, Cleburne, Alabama
+### 10. Tropical Cyclone Xavier
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
+
+---
+
+### 11. Tropical Cyclone Bertrand
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+
+---
+
+### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
 
 **Source:** NASA
 
@@ -145,33 +171,7 @@ Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogat
 **Description:**
 Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26791)
-
----
-
-### 11. Wildfire Bagley, Lafayette, Mississippi
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792)
-
----
-
-### 12. Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866)
 
 ---
 
