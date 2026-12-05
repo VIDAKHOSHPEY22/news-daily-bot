@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-05T06:01:56+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+            "description": "<p>Article URL: <a href=\"https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769342\">https://news.ycombinator.com/item?id=50769342</a></p>\n<p>Points: 31</p>\n<p># Comments: 3</p>",
+            "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+            "published": "Sat, 05 Dec 2026 01:56:13 +0000",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tinybrowser: A browser running directly in the browser",
+            "description": "<p>Article URL: <a href=\"https://tinybrowser.ericc.ch/\">https://tinybrowser.ericc.ch/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769304\">https://news.ycombinator.com/item?id=50769304</a></p>\n<p>Points: 16</p>\n<p># Comments: 11</p>",
+            "url": "https://tinybrowser.ericc.ch/",
+            "published": "Sat, 05 Dec 2026 01:48:41 +0000",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Millennium Prize Problems Update",
+            "description": "<p>Article URL: <a href=\"https://www.claymath.org/news/millennium-prize-problems-update/\">https://www.claymath.org/news/millennium-prize-problems-update/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769114\">https://news.ycombinator.com/item?id=50769114</a></p>\n<p>Points: 19</p>\n<p># Comments: 3</p>",
+            "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+            "published": "Sat, 05 Dec 2026 01:15:34 +0000",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'",
+            "description": "During nearly 12 hours of testimony, the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times, according to newly released transcripts.",
+            "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 02:02:18 GMT",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
+            "description": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+            "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 20:03:12 GMT",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Five killed in explosion at Russian nuclear centre, officials say",
+            "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 04 Dec 2026 18:19:52 GMT",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+            "description": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+            "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 01:21:19 +0000",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+            "description": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 00:00:00 +0000",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+            "description": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+            "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+            "published": "Fri, 04 Dec 2026 23:47:16 +0000",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-05T06:01:56+03:30"
+        }
+    ]
+}
