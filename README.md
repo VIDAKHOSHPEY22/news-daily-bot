@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 10:53:12
+**Last Update:** 2026-12-05 15:47:29
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Pipedream Cybersecurity Incident
+### 1. My second-hand 5G router came with a Tailscale backdoor named after me
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770684">https://news.ycombinator.com/item?id=50770684</a></p>
-<p>Points: 9</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/">https://blog.euhe.eu/posts/second-hand-router-backdoor/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50772179">https://news.ycombinator.com/item?id=50772179</a></p>
+<p>Points: 56</p>
+<p># Comments: 24</p>
 
-🔗 **Read more:** [https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
+🔗 **Read more:** [https://blog.euhe.eu/posts/second-hand-router-backdoor/](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
 
 ---
 
-### 2. BetterSPICE is a free, open-source SPICE circuit simulator
+### 2. Attention Costs $100k
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://bspicesim.com/">https://bspicesim.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770393">https://news.ycombinator.com/item?id=50770393</a></p>
-<p>Points: 43</p>
-<p># Comments: 12</p>
+<p>Article URL: <a href="https://tornikeo.com/your-attention-costs-100k/">https://tornikeo.com/your-attention-costs-100k/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50772169">https://news.ycombinator.com/item?id=50772169</a></p>
+<p>Points: 143</p>
+<p># Comments: 54</p>
 
-🔗 **Read more:** [https://bspicesim.com/](https://bspicesim.com/)
+🔗 **Read more:** [https://tornikeo.com/your-attention-costs-100k/](https://tornikeo.com/your-attention-costs-100k/)
 
 ---
 
-### 3. What broke when I enabled PQC for Git and SSH
+### 3. California to require businesses to provide customers with human support
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770294">https://news.ycombinator.com/item?id=50770294</a></p>
-<p>Points: 57</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://calmatters.digitaldemocracy.org/bills/b-29278">https://calmatters.digitaldemocracy.org/bills/b-29278</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50771319">https://news.ycombinator.com/item?id=50771319</a></p>
+<p>Points: 100</p>
+<p># Comments: 29</p>
 
-🔗 **Read more:** [https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
+🔗 **Read more:** [https://calmatters.digitaldemocracy.org/bills/b-29278](https://calmatters.digitaldemocracy.org/bills/b-29278)
 
 ---
 
@@ -84,55 +84,55 @@ Karen Booth carried out operations she was not skilled enough to perform, an inv
 
 ---
 
-### 6. Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony
+### 6. Five killed and foreign hostages seized in militant attack on Pakistan mine
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Newly released transcripts show that the Nvidia boss said "I don't recall" 138 times and "I do not know" 122 times during nearly 12 hours of testimony.
+Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Trump names UN envoy Mike Waltz as White House press secretary
+### 7. Reko Diq attack: Can Pakistan protect its biggest mining bet?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.
+Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss)
 
 ---
 
-### 8. Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals
+### 8. First snowfall of the season blankets Kashmir, bringing relief from smog
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.
+Snow has blanketed parts of Indian-administered Kashmir as northern areas see the season&#039;s first snowfall.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss)
 
 ---
 
-### 9. The peril of affordability politics
+### 9. US F-16 aircraft downed near Hormuz: What happened and how?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.
+Conflicting reports emerge as US F-16 jet crashes near Iranian waters.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss)
 
 ---
 

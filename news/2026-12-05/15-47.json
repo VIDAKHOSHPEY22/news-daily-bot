@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-05T15:47:29+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+            "description": "<p>Article URL: <a href=\"https://blog.euhe.eu/posts/second-hand-router-backdoor/\">https://blog.euhe.eu/posts/second-hand-router-backdoor/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772179\">https://news.ycombinator.com/item?id=50772179</a></p>\n<p>Points: 56</p>\n<p># Comments: 24</p>",
+            "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+            "published": "Sat, 05 Dec 2026 10:43:18 +0000",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Attention Costs $100k",
+            "description": "<p>Article URL: <a href=\"https://tornikeo.com/your-attention-costs-100k/\">https://tornikeo.com/your-attention-costs-100k/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772169\">https://news.ycombinator.com/item?id=50772169</a></p>\n<p>Points: 143</p>\n<p># Comments: 54</p>",
+            "url": "https://tornikeo.com/your-attention-costs-100k/",
+            "published": "Sat, 05 Dec 2026 10:41:53 +0000",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "California to require businesses to provide customers with human support",
+            "description": "<p>Article URL: <a href=\"https://calmatters.digitaldemocracy.org/bills/b-29278\">https://calmatters.digitaldemocracy.org/bills/b-29278</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50771319\">https://news.ycombinator.com/item?id=50771319</a></p>\n<p>Points: 100</p>\n<p># Comments: 29</p>",
+            "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+            "published": "Sat, 05 Dec 2026 08:00:58 +0000",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+            "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 10:59:40 GMT",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+            "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+            "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 08:53:14 GMT",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+            "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+            "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 11:46:11 GMT",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
+            "description": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 11:55:42 +0000",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
+            "description": "Snow has blanketed parts of Indian-administered Kashmir as northern areas see the season&#039;s first snowfall.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 11:54:55 +0000",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+            "description": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+            "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 11:29:30 +0000",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-05T15:47:29+03:30"
+        }
+    ]
+}
