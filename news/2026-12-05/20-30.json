@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-05T20:30:17+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
+            "description": "<p>Article URL: <a href=\"https://www.undeadly.org/cgi?action=article;sid=20261205121940\">https://www.undeadly.org/cgi?action=article;sid=20261205121940</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774635\">https://news.ycombinator.com/item?id=50774635</a></p>\n<p>Points: 33</p>\n<p># Comments: 2</p>",
+            "url": "https://www.undeadly.org/cgi?action=article;sid=20261205121940",
+            "published": "Sat, 05 Dec 2026 15:44:25 +0000",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Mistral Vibe: The coding agent for chonky codebases",
+            "description": "<p>Article URL: <a href=\"https://mistral.ai/products/vibe/\">https://mistral.ai/products/vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774578\">https://news.ycombinator.com/item?id=50774578</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://mistral.ai/products/vibe/",
+            "published": "Sat, 05 Dec 2026 15:38:36 +0000",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+            "description": "<p>Article URL: <a href=\"https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/\">https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774533\">https://news.ycombinator.com/item?id=50774533</a></p>\n<p>Points: 30</p>\n<p># Comments: 5</p>",
+            "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+            "published": "Sat, 05 Dec 2026 15:34:07 +0000",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+            "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+            "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 12:57:42 GMT",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+            "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 10:59:40 GMT",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man Utd game goes ahead after fan protest blocked team bus",
+            "description": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 16:38:39 GMT",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+            "description": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 16:35:31 +0000",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "ICE officers shoot and critically injure Texas man",
+            "description": "ICE officers shoot and critically injure Texas man",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 16:22:01 +0000",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+            "description": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 15:33:49 +0000",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-05T20:30:17+03:30"
+        }
+    ]
+}
