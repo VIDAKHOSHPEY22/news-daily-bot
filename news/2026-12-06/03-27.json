@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T03:27:29+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+            "description": "<p>Article URL: <a href=\"https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612\">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778581\">https://news.ycombinator.com/item?id=50778581</a></p>\n<p>Points: 6</p>\n<p># Comments: 2</p>",
+            "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+            "published": "Sat, 05 Dec 2026 22:28:18 +0000",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Literature and History: Assyriology, Religious Studies, and Classics",
+            "description": "<p>Article URL: <a href=\"https://literatureandhistory.com/previous-seasons/\">https://literatureandhistory.com/previous-seasons/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778558\">https://news.ycombinator.com/item?id=50778558</a></p>\n<p>Points: 5</p>\n<p># Comments: 1</p>",
+            "url": "https://literatureandhistory.com/previous-seasons/",
+            "published": "Sat, 05 Dec 2026 22:25:50 +0000",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+            "description": "<p>Article URL: <a href=\"https://d20bench.com\">https://d20bench.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778122\">https://news.ycombinator.com/item?id=50778122</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+            "url": "https://d20bench.com",
+            "published": "Sat, 05 Dec 2026 21:38:56 +0000",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+            "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+            "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 12:57:42 GMT",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: What we know about attack on Pakistan mine",
+            "description": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+            "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 22:59:01 GMT",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bethlehem Christmas tree lights up during troubled times",
+            "description": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 23:39:45 +0000",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+            "description": "Iran&#039;s naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 23:34:18 +0000",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How Google Maps is failing Palestinians",
+            "description": "Al Jazeera&#039;s Leila Warah explains how Google&#039;s mapping system is helping normalise Israel&#039;s occupation.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 22:38:26 +0000",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T03:27:29+03:30"
+        }
+    ]
+}

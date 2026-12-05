@@ -1,16 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 00:13:27
+**Last Update:** 2026-12-06 03:27:29
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. US military executes Fort Hood attacker by firing squad
+### 1. "I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778581">https://news.ycombinator.com/item?id=50778581</a></p>
+<p>Points: 6</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
+
+---
+
+### 2. Literature and History: Assyriology, Religious Studies, and Classics
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://literatureandhistory.com/previous-seasons/">https://literatureandhistory.com/previous-seasons/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778558">https://news.ycombinator.com/item?id=50778558</a></p>
+<p>Points: 5</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://literatureandhistory.com/previous-seasons/](https://literatureandhistory.com/previous-seasons/)
+
+---
+
+### 3. Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://d20bench.com">https://d20bench.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778122">https://news.ycombinator.com/item?id=50778122</a></p>
+<p>Points: 8</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://d20bench.com](https://d20bench.com)
+
+---
+
+### 4. US military executes Fort Hood attacker by firing squad
 
 **Source:** BBC
 
@@ -23,7 +71,7 @@ The execution, the first carried out by the US military since 1961, had been the
 
 ---
 
-### 2. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+### 5. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
 
 **Source:** BBC
 
@@ -36,59 +84,59 @@ In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "wo
 
 ---
 
-### 3. Keep AI under human control or risk extinction, Anthropic investor warns
+### 6. Watch: What we know about attack on Pakistan mine
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".
+Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Hezbollah supporters block roads in protest over disarmament
+### 7. Bethlehem Christmas tree lights up during troubled times
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah supporters block roads in protest over disarmament
+Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss)
 
 ---
 
-### 5. Is Iran’s influence weakening in Iraq?
+### 8. Five oil tankers catch fire in Strait of Hormuz, IRGC navy says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Drive for state control of oil and arms rises tension with Tehran.
+Iran&#039;s naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss)
 
 ---
 
-### 6. Serbia’s next gov’t to stop arms exports to Israel, says student movement
+### 9. How Google Maps is failing Palestinians
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.
+Al Jazeera&#039;s Leila Warah explains how Google&#039;s mapping system is helping normalise Israel&#039;s occupation.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss)
 
 ---
 
-### 7. Tropical Cyclone Xavier
+### 10. Tropical Cyclone Xavier
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Severe Storms
 
 ---
 
-### 8. Tropical Cyclone Bertrand
+### 11. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Severe Storms
 
 ---
 
-### 9. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
 
 **Source:** NASA
 
