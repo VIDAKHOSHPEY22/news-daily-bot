@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-05 06:01:56
+**Last Update:** 2026-12-05 10:53:12
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, NASA, Hacker News
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
+### 1. Pipedream Cybersecurity Incident
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769342">https://news.ycombinator.com/item?id=50769342</a></p>
-<p>Points: 31</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770684">https://news.ycombinator.com/item?id=50770684</a></p>
+<p>Points: 9</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+🔗 **Read more:** [https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
 
 ---
 
-### 2. Tinybrowser: A browser running directly in the browser
+### 2. BetterSPICE is a free, open-source SPICE circuit simulator
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://tinybrowser.ericc.ch/">https://tinybrowser.ericc.ch/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769304">https://news.ycombinator.com/item?id=50769304</a></p>
-<p>Points: 16</p>
+<p>Article URL: <a href="https://bspicesim.com/">https://bspicesim.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770393">https://news.ycombinator.com/item?id=50770393</a></p>
+<p>Points: 43</p>
+<p># Comments: 12</p>
+
+🔗 **Read more:** [https://bspicesim.com/](https://bspicesim.com/)
+
+---
+
+### 3. What broke when I enabled PQC for Git and SSH
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50770294">https://news.ycombinator.com/item?id=50770294</a></p>
+<p>Points: 57</p>
 <p># Comments: 11</p>
 
-🔗 **Read more:** [https://tinybrowser.ericc.ch/](https://tinybrowser.ericc.ch/)
+🔗 **Read more:** [https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
 
 ---
 
-### 3. Millennium Prize Problems Update
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.claymath.org/news/millennium-prize-problems-update/">https://www.claymath.org/news/millennium-prize-problems-update/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769114">https://news.ycombinator.com/item?id=50769114</a></p>
-<p>Points: 19</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://www.claymath.org/news/millennium-prize-problems-update/](https://www.claymath.org/news/millennium-prize-problems-update/)
-
----
-
-### 4. Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'
+### 4. Keep AI under human control or risk extinction, Anthropic investor warns
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-During nearly 12 hours of testimony, the Nvidia boss said "I don't recall" 138 times and "I do not know" 122 times, according to newly released transcripts.
+Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Heart surgeon linked to seven patient deaths sacked by NHS
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Karen Booth carried out operations she was not skilled enough to perform, an investigation found.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Newly released transcripts show that the Nvidia boss said "I don't recall" 138 times and "I do not know" 122 times during nearly 12 hours of testimony.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Five killed in explosion at Russian nuclear centre, officials say
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Emergency officials say there is "no threat" after the incident at the nuclear weapons development and research facility.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Rights group urges probe into suspected Israeli looting of property in Gaza
+### 7. Trump names UN envoy Mike Waltz as White House press secretary
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.
+Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss)
 
 ---
 
-### 8. Iran war live: US Air Force F-16 crashes near Strait of Hormuz
+### 8. Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.
+French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss)
 
 ---
 
-### 9. Palestinian dies of medical neglect in Israeli prison, rights groups say
+### 9. The peril of affordability politics
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.
+Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss)
 
 ---
 

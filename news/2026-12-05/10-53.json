@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-05T10:53:12+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pipedream Cybersecurity Incident",
+            "description": "<p>Article URL: <a href=\"https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE\">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770684\">https://news.ycombinator.com/item?id=50770684</a></p>\n<p>Points: 9</p>\n<p># Comments: 2</p>",
+            "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+            "published": "Sat, 05 Dec 2026 05:43:42 +0000",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+            "description": "<p>Article URL: <a href=\"https://bspicesim.com/\">https://bspicesim.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770393\">https://news.ycombinator.com/item?id=50770393</a></p>\n<p>Points: 43</p>\n<p># Comments: 12</p>",
+            "url": "https://bspicesim.com/",
+            "published": "Sat, 05 Dec 2026 04:52:49 +0000",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "What broke when I enabled PQC for Git and SSH",
+            "description": "<p>Article URL: <a href=\"https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f\">https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770294\">https://news.ycombinator.com/item?id=50770294</a></p>\n<p>Points: 57</p>\n<p># Comments: 11</p>",
+            "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+            "published": "Sat, 05 Dec 2026 04:34:53 +0000",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+            "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 06:57:02 GMT",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+            "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+            "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 06:05:01 GMT",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+            "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+            "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 03:44:06 GMT",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+            "description": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+            "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 06:59:57 +0000",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+            "description": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
+            "url": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 06:59:50 +0000",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "The peril of affordability politics",
+            "description": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+            "published": "Sat, 05 Dec 2026 06:16:32 +0000",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-05T10:53:12+03:30"
+        }
+    ]
+}
