@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 03:27:29
+**Last Update:** 2026-12-06 05:58:31
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. "I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models
+### 1. Open Music Theory
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778581">https://news.ycombinator.com/item?id=50778581</a></p>
+<p>Article URL: <a href="https://viva.pressbooks.pub/openmusictheory/">https://viva.pressbooks.pub/openmusictheory/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780145">https://news.ycombinator.com/item?id=50780145</a></p>
 <p>Points: 6</p>
-<p># Comments: 2</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
+🔗 **Read more:** [https://viva.pressbooks.pub/openmusictheory/](https://viva.pressbooks.pub/openmusictheory/)
 
 ---
 
-### 2. Literature and History: Assyriology, Religious Studies, and Classics
+### 2. Linux 7.3 on a stock 4 MB Macintosh Plus
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://literatureandhistory.com/previous-seasons/">https://literatureandhistory.com/previous-seasons/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778558">https://news.ycombinator.com/item?id=50778558</a></p>
-<p>Points: 5</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://github.com/ActionRetro/nugget-linux">https://github.com/ActionRetro/nugget-linux</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50779630">https://news.ycombinator.com/item?id=50779630</a></p>
+<p>Points: 47</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://literatureandhistory.com/previous-seasons/](https://literatureandhistory.com/previous-seasons/)
+🔗 **Read more:** [https://github.com/ActionRetro/nugget-linux](https://github.com/ActionRetro/nugget-linux)
 
 ---
 
-### 3. Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
+### 3. The bitter lesson for agent memory
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://d20bench.com">https://d20bench.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50778122">https://news.ycombinator.com/item?id=50778122</a></p>
-<p>Points: 8</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50779419">https://news.ycombinator.com/item?id=50779419</a></p>
+<p>Points: 119</p>
+<p># Comments: 33</p>
 
-🔗 **Read more:** [https://d20bench.com](https://d20bench.com)
+🔗 **Read more:** [https://hatchery.build/blog/the-bitter-lesson-for-agent-memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 
 ---
 
@@ -71,68 +71,68 @@ The execution, the first carried out by the US military since 1961, had been the
 
 ---
 
-### 5. MI6 chief accuses Russia of sabotage, assassinations and cyber attacks
+### 5. Jensen Huang's Senate grilling may be just a preview for what big tech has coming
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "world of unpeace" that is "complex, contested" and "on an escalatory path".
+Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: What we know about attack on Pakistan mine
+### 6. Surfer dies in shark attack in eastern Australia
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.
+Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Bethlehem Christmas tree lights up during troubled times
+### 7. Grenade injures Lebanese security forces during Hezbollah protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.
+More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss)
 
 ---
 
-### 8. Five oil tankers catch fire in Strait of Hormuz, IRGC navy says
+### 8. Fears of another rebel takeover in DRC grow as fighting nears Uvira
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran&#039;s naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes&#039;.
+Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss)
 
 ---
 
-### 9. How Google Maps is failing Palestinians
+### 9. Why are Israeli quadcopters dropping cigarettes on Gaza?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera&#039;s Leila Warah explains how Google&#039;s mapping system is helping normalise Israel&#039;s occupation.
+Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss)
 
 ---
 

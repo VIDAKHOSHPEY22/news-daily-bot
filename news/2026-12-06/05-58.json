@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T05:58:31+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Open Music Theory",
+            "description": "<p>Article URL: <a href=\"https://viva.pressbooks.pub/openmusictheory/\">https://viva.pressbooks.pub/openmusictheory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780145\">https://news.ycombinator.com/item?id=50780145</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+            "url": "https://viva.pressbooks.pub/openmusictheory/",
+            "published": "Sun, 06 Dec 2026 02:03:12 +0000",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+            "description": "<p>Article URL: <a href=\"https://github.com/ActionRetro/nugget-linux\">https://github.com/ActionRetro/nugget-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779630\">https://news.ycombinator.com/item?id=50779630</a></p>\n<p>Points: 47</p>\n<p># Comments: 8</p>",
+            "url": "https://github.com/ActionRetro/nugget-linux",
+            "published": "Sun, 06 Dec 2026 00:37:45 +0000",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The bitter lesson for agent memory",
+            "description": "<p>Article URL: <a href=\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779419\">https://news.ycombinator.com/item?id=50779419</a></p>\n<p>Points: 119</p>\n<p># Comments: 33</p>",
+            "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+            "published": "Sun, 06 Dec 2026 00:06:28 +0000",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+            "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+            "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 01:04:36 GMT",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Surfer dies in shark attack in eastern Australia",
+            "description": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+            "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 01:45:06 GMT",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+            "description": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 02:19:56 +0000",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+            "description": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 02:02:16 +0000",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+            "description": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 02:00:38 +0000",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T05:58:31+03:30"
+        }
+    ]
+}
