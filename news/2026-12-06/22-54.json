@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T22:54:28+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+            "description": "<p>Article URL: <a href=\"https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/\">https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50786310\">https://news.ycombinator.com/item?id=50786310</a></p>\n<p>Points: 6</p>\n<p># Comments: 5</p>",
+            "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+            "published": "Sun, 06 Dec 2026 18:38:33 +0000",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "How fast can you break an elliptic curve?",
+            "description": "<p>Article URL: <a href=\"https://ecdlp.live/\">https://ecdlp.live/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785772\">https://news.ycombinator.com/item?id=50785772</a></p>\n<p>Points: 79</p>\n<p># Comments: 19</p>",
+            "url": "https://ecdlp.live/",
+            "published": "Sun, 06 Dec 2026 17:44:04 +0000",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+            "description": "<p>Article URL: <a href=\"https://opsh.dev/\">https://opsh.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785564\">https://news.ycombinator.com/item?id=50785564</a></p>\n<p>Points: 11</p>\n<p># Comments: 7</p>",
+            "url": "https://opsh.dev/",
+            "published": "Sun, 06 Dec 2026 17:20:26 +0000",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+            "description": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+            "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 18:46:09 GMT",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+            "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 15:00:43 GMT",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Business secretary warns against laws to slow AI development",
+            "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 14:43:37 GMT",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Flash floods tear through villages in Indonesia’s Aceh",
+            "description": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 18:48:24 +0000",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+            "description": "Mohammed Kudus&#039;s stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.",
+            "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 18:38:57 +0000",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why are right-wing parties winning more votes in Europe?",
+            "description": "Vote share for right-wing parties is on the rise across the European Union.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 18:25:05 +0000",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T22:54:28+03:30"
+        }
+    ]
+}

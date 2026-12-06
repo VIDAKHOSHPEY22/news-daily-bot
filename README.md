@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 20:27:44
+**Last Update:** 2026-12-06 22:54:28
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Cracking the cryptogram in a Zürich law firm's window
+### 1. Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.dogatekin.com/blog/zurich-cryptogram/">https://www.dogatekin.com/blog/zurich-cryptogram/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785014">https://news.ycombinator.com/item?id=50785014</a></p>
-<p>Points: 20</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/">https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50786310">https://news.ycombinator.com/item?id=50786310</a></p>
+<p>Points: 6</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://www.dogatekin.com/blog/zurich-cryptogram/](https://www.dogatekin.com/blog/zurich-cryptogram/)
+🔗 **Read more:** [https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/](https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/)
 
 ---
 
-### 2. Tencent solves 65 unsolved math problems with open-weight models and traces
+### 2. How fast can you break an elliptic curve?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://hy.tencent.ai/research/hymath?langVersion=en">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50784883">https://news.ycombinator.com/item?id=50784883</a></p>
-<p>Points: 154</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://ecdlp.live/">https://ecdlp.live/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785772">https://news.ycombinator.com/item?id=50785772</a></p>
+<p>Points: 79</p>
+<p># Comments: 19</p>
 
-🔗 **Read more:** [https://hy.tencent.ai/research/hymath?langVersion=en](https://hy.tencent.ai/research/hymath?langVersion=en)
+🔗 **Read more:** [https://ecdlp.live/](https://ecdlp.live/)
 
 ---
 
-### 3. OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY
+### 3. Show HN: Opsh – A terminal AI assistant for Linux servers over SSH
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/ns123abc/status/2128911006709457268">https://twitter.com/ns123abc/status/2128911006709457268</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50784182">https://news.ycombinator.com/item?id=50784182</a></p>
-<p>Points: 107</p>
-<p># Comments: 44</p>
+<p>Article URL: <a href="https://opsh.dev/">https://opsh.dev/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785564">https://news.ycombinator.com/item?id=50785564</a></p>
+<p>Points: 11</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://twitter.com/ns123abc/status/2128911006709457268](https://twitter.com/ns123abc/status/2128911006709457268)
+🔗 **Read more:** [https://opsh.dev/](https://opsh.dev/)
 
 ---
 
-### 4. Criticism grows of potential BBC funding proposal as licence fee decision looms
+### 4. 'No doubt' Man City chairman knew of disguised funding, says new 958-page document
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
+
+🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Criticism grows of potential BBC funding proposal as licence fee decision looms
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ Business Secretary Jonathan Reynolds says the government is committed to finding
 
 ---
 
-### 5. Business secretary warns against laws to slow AI development
+### 6. Business secretary warns against laws to slow AI development
 
 **Source:** BBC
 
@@ -84,55 +97,81 @@ Jonathan Reynolds says blocking progress in the sector would see the UK lose acc
 
 ---
 
-### 6. Police probe part of Lucy Letby investigation
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Met Police are asked to look at one "specific aspect" of the original Lucy Letby investigation.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. One killed, 28 wounded in Somalia clashes
+### 7. Flash floods tear through villages in Indonesia’s Aceh
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.
+Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss)
 
 ---
 
-### 8. Jerusalem Daily: Eisenkot poised to announce government
+### 8. Gabriel salvages point at Tottenham as Arsenal stumble again in title race
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.
+Mohammed Kudus&#039;s stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss)
 
 ---
 
-### 9. Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty
+### 9. Why are right-wing parties winning more votes in Europe?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.
+Vote share for right-wing parties is on the rise across the European Union.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss](https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone Xavier
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
+
+---
+
+### 11. Tropical Cyclone Bertrand
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+
+---
+
+### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866)
 
 ---
 
