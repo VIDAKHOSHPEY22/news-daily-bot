@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-06T20:27:44+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cracking the cryptogram in a Zürich law firm's window",
+            "description": "<p>Article URL: <a href=\"https://www.dogatekin.com/blog/zurich-cryptogram/\">https://www.dogatekin.com/blog/zurich-cryptogram/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50785014\">https://news.ycombinator.com/item?id=50785014</a></p>\n<p>Points: 20</p>\n<p># Comments: 0</p>",
+            "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+            "published": "Sun, 06 Dec 2026 16:20:37 +0000",
+            "fetched": "2026-12-06T20:27:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+            "description": "<p>Article URL: <a href=\"https://hy.tencent.ai/research/hymath?langVersion=en\">https://hy.tencent.ai/research/hymath?langVersion=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784883\">https://news.ycombinator.com/item?id=50784883</a></p>\n<p>Points: 154</p>\n<p># Comments: 23</p>",
+            "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+            "published": "Sun, 06 Dec 2026 16:04:41 +0000",
+            "fetched": "2026-12-06T20:27:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/ns123abc/status/2128911006709457268\">https://twitter.com/ns123abc/status/2128911006709457268</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50784182\">https://news.ycombinator.com/item?id=50784182</a></p>\n<p>Points: 107</p>\n<p># Comments: 44</p>",
+            "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+            "published": "Sun, 06 Dec 2026 14:46:23 +0000",
+            "fetched": "2026-12-06T20:27:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+            "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 15:00:43 GMT",
+            "fetched": "2026-12-06T20:27:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Business secretary warns against laws to slow AI development",
+            "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 14:43:37 GMT",
+            "fetched": "2026-12-06T20:27:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police probe part of Lucy Letby investigation",
+            "description": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
+            "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 14:06:13 GMT",
+            "fetched": "2026-12-06T20:27:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "One killed, 28 wounded in Somalia clashes",
+            "description": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 16:31:45 +0000",
+            "fetched": "2026-12-06T20:27:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem Daily: Eisenkot poised to announce government",
+            "description": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 16:06:46 +0000",
+            "fetched": "2026-12-06T20:27:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+            "description": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
+            "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 15:49:09 +0000",
+            "fetched": "2026-12-06T20:27:44+03:30"
+        }
+    ]
+}
