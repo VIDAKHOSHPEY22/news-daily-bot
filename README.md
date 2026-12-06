@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 05:58:31
+**Last Update:** 2026-12-06 10:44:36
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Open Music Theory
+### 1. OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://viva.pressbooks.pub/openmusictheory/">https://viva.pressbooks.pub/openmusictheory/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50780145">https://news.ycombinator.com/item?id=50780145</a></p>
-<p>Points: 6</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://viva.pressbooks.pub/openmusictheory/](https://viva.pressbooks.pub/openmusictheory/)
-
----
-
-### 2. Linux 7.3 on a stock 4 MB Macintosh Plus
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/ActionRetro/nugget-linux">https://github.com/ActionRetro/nugget-linux</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50779630">https://news.ycombinator.com/item?id=50779630</a></p>
-<p>Points: 47</p>
+<p>Article URL: <a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781297">https://news.ycombinator.com/item?id=50781297</a></p>
+<p>Points: 40</p>
 <p># Comments: 8</p>
 
-🔗 **Read more:** [https://github.com/ActionRetro/nugget-linux](https://github.com/ActionRetro/nugget-linux)
+🔗 **Read more:** [https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
 
 ---
 
-### 3. The bitter lesson for agent memory
+### 2. A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50779419">https://news.ycombinator.com/item?id=50779419</a></p>
-<p>Points: 119</p>
-<p># Comments: 33</p>
+<p>Article URL: <a href="https://polyproto.org/blog/2026/12/04/pqc-situation/">https://polyproto.org/blog/2026/12/04/pqc-situation/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781274">https://news.ycombinator.com/item?id=50781274</a></p>
+<p>Points: 6</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://hatchery.build/blog/the-bitter-lesson-for-agent-memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+🔗 **Read more:** [https://polyproto.org/blog/2026/12/04/pqc-situation/](https://polyproto.org/blog/2026/12/04/pqc-situation/)
+
+---
+
+### 3. Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/csa7mdm/a2a-gateway">https://github.com/csa7mdm/a2a-gateway</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781207">https://news.ycombinator.com/item?id=50781207</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://github.com/csa7mdm/a2a-gateway](https://github.com/csa7mdm/a2a-gateway)
 
 ---
 
@@ -71,68 +71,68 @@ The execution, the first carried out by the US military since 1961, had been the
 
 ---
 
-### 5. Jensen Huang's Senate grilling may be just a preview for what big tech has coming
+### 5. BBC speaks to journalist who witnessed Fort Hood firing squad execution
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking
+Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Surfer dies in shark attack in eastern Australia
+### 6. BBC licence fee Netflix tax idea wrong and unfair, says Badenoch
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.
+The Conservative leader is calling for ministers to "go back to the drawing board" about how to fund the corporation.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Grenade injures Lebanese security forces during Hezbollah protests
+### 7. Netanyahu’s embrace of the far right may bring his demise
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.
+The alliance with far-right parties helped him stay in power. It may now end his political career.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss)
 
 ---
 
-### 8. Fears of another rebel takeover in DRC grow as fighting nears Uvira
+### 8. Children in war zones cannot wait for another anniversary
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.
+Urgent steps need to be taken by governments and the UN to protect children in conflict zones.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss)
 
 ---
 
-### 9. Why are Israeli quadcopters dropping cigarettes on Gaza?
+### 9. Israel says it killed Hamas commander Nafez Sabih in Gaza attack
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.
+Source at al-Shifa Hospital says at least four people killed in an air attack on a residential building in Gaza City.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T10:44:36+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+            "description": "<p>Article URL: <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781297\">https://news.ycombinator.com/item?id=50781297</a></p>\n<p>Points: 40</p>\n<p># Comments: 8</p>",
+            "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+            "published": "Sun, 06 Dec 2026 05:37:18 +0000",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+            "description": "<p>Article URL: <a href=\"https://polyproto.org/blog/2026/12/04/pqc-situation/\">https://polyproto.org/blog/2026/12/04/pqc-situation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781274\">https://news.ycombinator.com/item?id=50781274</a></p>\n<p>Points: 6</p>\n<p># Comments: 2</p>",
+            "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+            "published": "Sun, 06 Dec 2026 05:32:56 +0000",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+            "description": "<p>Article URL: <a href=\"https://github.com/csa7mdm/a2a-gateway\">https://github.com/csa7mdm/a2a-gateway</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781207\">https://news.ycombinator.com/item?id=50781207</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/csa7mdm/a2a-gateway",
+            "published": "Sun, 06 Dec 2026 05:17:00 +0000",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+            "description": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.",
+            "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 02:39:16 GMT",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "BBC licence fee Netflix tax idea wrong and unfair, says Badenoch",
+            "description": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 06:08:49 GMT",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Netanyahu’s embrace of the far right may bring his demise",
+            "description": "The alliance with far-right parties helped him stay in power. It may now end his political career.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 07:00:36 +0000",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Children in war zones cannot wait for another anniversary",
+            "description": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 06:51:17 +0000",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+            "description": "Source at al-Shifa Hospital says at least four people killed in an air attack on a residential building in Gaza City.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 06:17:58 +0000",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T10:44:36+03:30"
+        }
+    ]
+}
