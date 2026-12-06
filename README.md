@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-06 22:54:28
+**Last Update:** 2026-12-07 02:44:05
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan
+### 1. Show HN: German Enigma Machine Walkthrough
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/">https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50786310">https://news.ycombinator.com/item?id=50786310</a></p>
-<p>Points: 6</p>
+<p>Article URL: <a href="https://raemond.com/enigma/">https://raemond.com/enigma/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788058">https://news.ycombinator.com/item?id=50788058</a></p>
+<p>Points: 50</p>
 <p># Comments: 5</p>
 
-🔗 **Read more:** [https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/](https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/)
+🔗 **Read more:** [https://raemond.com/enigma/](https://raemond.com/enigma/)
 
 ---
 
-### 2. How fast can you break an elliptic curve?
+### 2. Lisp machines refuse to stay consigned to the parentheses of history
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://ecdlp.live/">https://ecdlp.live/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785772">https://news.ycombinator.com/item?id=50785772</a></p>
-<p>Points: 79</p>
-<p># Comments: 19</p>
+<p>Article URL: <a href="https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377">https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788056">https://news.ycombinator.com/item?id=50788056</a></p>
+<p>Points: 24</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://ecdlp.live/](https://ecdlp.live/)
+🔗 **Read more:** [https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377)
 
 ---
 
-### 3. Show HN: Opsh – A terminal AI assistant for Linux servers over SSH
+### 3. Open source firmware for MediaTek MT7601U USB WiFi cards
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://opsh.dev/">https://opsh.dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50785564">https://news.ycombinator.com/item?id=50785564</a></p>
-<p>Points: 11</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://github.com/matu6968/open-mt7601u-fw">https://github.com/matu6968/open-mt7601u-fw</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788025">https://news.ycombinator.com/item?id=50788025</a></p>
+<p>Points: 22</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://opsh.dev/](https://opsh.dev/)
+🔗 **Read more:** [https://github.com/matu6968/open-mt7601u-fw](https://github.com/matu6968/open-mt7601u-fw)
 
 ---
 
@@ -97,42 +97,42 @@ Jonathan Reynolds says blocking progress in the sector would see the UK lose acc
 
 ---
 
-### 7. Flash floods tear through villages in Indonesia’s Aceh
+### 7. Qatar PM says Middle East security must come from within the region
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.
+Sheikh Mohammed says restoring Palestinians&#039; rights is key to regional stability and normalisation with Israel.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss)
 
 ---
 
-### 8. Gabriel salvages point at Tottenham as Arsenal stumble again in title race
+### 8. Qatar’s PM says ending violence against Palestinians is a priority
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mohammed Kudus&#039;s stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.
+Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss)
 
 ---
 
-### 9. Why are right-wing parties winning more votes in Europe?
+### 9. The Gambia’s incumbent Barrow re-elected for third presidential term
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Vote share for right-wing parties is on the rise across the European Union.
+Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss)
 
 ---
 

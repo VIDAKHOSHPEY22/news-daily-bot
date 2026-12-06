@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-07T02:44:05+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: German Enigma Machine Walkthrough",
+            "description": "<p>Article URL: <a href=\"https://raemond.com/enigma/\">https://raemond.com/enigma/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788058\">https://news.ycombinator.com/item?id=50788058</a></p>\n<p>Points: 50</p>\n<p># Comments: 5</p>",
+            "url": "https://raemond.com/enigma/",
+            "published": "Sun, 06 Dec 2026 21:36:50 +0000",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+            "description": "<p>Article URL: <a href=\"https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377\">https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788056\">https://news.ycombinator.com/item?id=50788056</a></p>\n<p>Points: 24</p>\n<p># Comments: 3</p>",
+            "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+            "published": "Sun, 06 Dec 2026 21:36:40 +0000",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+            "description": "<p>Article URL: <a href=\"https://github.com/matu6968/open-mt7601u-fw\">https://github.com/matu6968/open-mt7601u-fw</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788025\">https://news.ycombinator.com/item?id=50788025</a></p>\n<p>Points: 22</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/matu6968/open-mt7601u-fw",
+            "published": "Sun, 06 Dec 2026 21:33:36 +0000",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+            "description": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+            "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 18:46:09 GMT",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+            "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 15:00:43 GMT",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Business secretary warns against laws to slow AI development",
+            "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 14:43:37 GMT",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Qatar PM says Middle East security must come from within the region",
+            "description": "Sheikh Mohammed says restoring Palestinians&#039; rights is key to regional stability and normalisation with Israel.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 22:19:56 +0000",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+            "description": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 22:07:48 +0000",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+            "description": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 21:19:03 +0000",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-07T02:44:05+03:30"
+        }
+    ]
+}
