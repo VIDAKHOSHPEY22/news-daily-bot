@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-06T14:10:04+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)",
+            "description": "<p>Article URL: <a href=\"https://bair.berkeley.edu/blog/2026/12/03/fcs2/\">https://bair.berkeley.edu/blog/2026/12/03/fcs2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50782250\">https://news.ycombinator.com/item?id=50782250</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+            "published": "Sun, 06 Dec 2026 09:03:28 +0000",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+            "description": "<p>Article URL: <a href=\"https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m\">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781892\">https://news.ycombinator.com/item?id=50781892</a></p>\n<p>Points: 69</p>\n<p># Comments: 31</p>",
+            "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+            "published": "Sun, 06 Dec 2026 07:53:47 +0000",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Minisign 2 Is Here",
+            "description": "<p>Article URL: <a href=\"https://00f.net/2026/12/04/minisign2/\">https://00f.net/2026/12/04/minisign2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781605\">https://news.ycombinator.com/item?id=50781605</a></p>\n<p>Points: 68</p>\n<p># Comments: 8</p>",
+            "url": "https://00f.net/2026/12/04/minisign2/",
+            "published": "Sun, 06 Dec 2026 06:49:14 +0000",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Criticism grows of BBC licence fee proposals as decision due within weeks",
+            "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 10:32:52 GMT",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+            "description": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+            "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 09:12:23 GMT",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+            "description": "Russia&#039;s Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+            "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 09:54:37 +0000",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
+            "description": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
+            "url": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 09:23:33 +0000",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+            "description": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
+            "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
+            "published": "Sun, 06 Dec 2026 09:16:37 +0000",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-06T14:10:04+03:30"
+        }
+    ]
+}
