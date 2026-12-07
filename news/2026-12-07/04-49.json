@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-07T04:49:19+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+            "description": "<p>Article URL: <a href=\"http://fyne.io/blog/2026/12/06/fyshos-0.1/\">http://fyne.io/blog/2026/12/06/fyshos-0.1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50789171\">https://news.ycombinator.com/item?id=50789171</a></p>\n<p>Points: 6</p>\n<p># Comments: 10</p>",
+            "url": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
+            "published": "Sun, 06 Dec 2026 23:51:36 +0000",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "\"ARR\" Stands for \"Fraud\"",
+            "description": "<p>Article URL: <a href=\"https://maddo.xxx/thoughts/arr-stands-for-fraud.html\">https://maddo.xxx/thoughts/arr-stands-for-fraud.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50789142\">https://news.ycombinator.com/item?id=50789142</a></p>\n<p>Points: 38</p>\n<p># Comments: 9</p>",
+            "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+            "published": "Sun, 06 Dec 2026 23:45:32 +0000",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "French chateau owner takes Google to court over fake reviews",
+            "description": "<p>Article URL: <a href=\"https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140\">https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50788870\">https://news.ycombinator.com/item?id=50788870</a></p>\n<p>Points: 53</p>\n<p># Comments: 18</p>",
+            "url": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+            "published": "Sun, 06 Dec 2026 23:06:06 +0000",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hospital bosses given one month to draw up plans to end corridor care",
+            "description": "Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.",
+            "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 00:56:27 GMT",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Eisenkot says he's ready to form Israeli government",
+            "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+            "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 22:43:46 GMT",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: What hurdles remain before a new Israeli government forms?",
+            "description": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+            "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 22:51:59 GMT",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US military launches another boat strike in Caribbean Sea, killing two",
+            "description": "The death toll from Donald Trump&#039;s boat-strike campaign has risen to nearly 250 since its launch in September 2025.",
+            "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 00:40:11 +0000",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+            "description": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
+            "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 00:04:59 +0000",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+            "description": "US military says the fighter jet was shot down due to &#039;incorrect targeting&#039; by another US aircraft.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 00:00:00 +0000",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-07T04:49:19+03:30"
+        }
+    ]
+}

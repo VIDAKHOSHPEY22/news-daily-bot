@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 02:44:05
+**Last Update:** 2026-12-07 04:49:19
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC, Hacker News
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: German Enigma Machine Walkthrough
+### 1. FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://raemond.com/enigma/">https://raemond.com/enigma/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788058">https://news.ycombinator.com/item?id=50788058</a></p>
-<p>Points: 50</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="http://fyne.io/blog/2026/12/06/fyshos-0.1/">http://fyne.io/blog/2026/12/06/fyshos-0.1/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50789171">https://news.ycombinator.com/item?id=50789171</a></p>
+<p>Points: 6</p>
+<p># Comments: 10</p>
 
-🔗 **Read more:** [https://raemond.com/enigma/](https://raemond.com/enigma/)
+🔗 **Read more:** [http://fyne.io/blog/2026/12/06/fyshos-0.1/](http://fyne.io/blog/2026/12/06/fyshos-0.1/)
 
 ---
 
-### 2. Lisp machines refuse to stay consigned to the parentheses of history
+### 2. "ARR" Stands for "Fraud"
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377">https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788056">https://news.ycombinator.com/item?id=50788056</a></p>
-<p>Points: 24</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://maddo.xxx/thoughts/arr-stands-for-fraud.html">https://maddo.xxx/thoughts/arr-stands-for-fraud.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50789142">https://news.ycombinator.com/item?id=50789142</a></p>
+<p>Points: 38</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377)
+🔗 **Read more:** [https://maddo.xxx/thoughts/arr-stands-for-fraud.html](https://maddo.xxx/thoughts/arr-stands-for-fraud.html)
 
 ---
 
-### 3. Open source firmware for MediaTek MT7601U USB WiFi cards
+### 3. French chateau owner takes Google to court over fake reviews
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/matu6968/open-mt7601u-fw">https://github.com/matu6968/open-mt7601u-fw</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788025">https://news.ycombinator.com/item?id=50788025</a></p>
-<p>Points: 22</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140">https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788870">https://news.ycombinator.com/item?id=50788870</a></p>
+<p>Points: 53</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://github.com/matu6968/open-mt7601u-fw](https://github.com/matu6968/open-mt7601u-fw)
+🔗 **Read more:** [https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140](https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140)
 
 ---
 
-### 4. 'No doubt' Man City chairman knew of disguised funding, says new 958-page document
+### 4. Hospital bosses given one month to draw up plans to end corridor care
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.
+Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.
 
-🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Criticism grows of potential BBC funding proposal as licence fee decision looms
+### 5. Eisenkot says he's ready to form Israeli government
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.
+His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Business secretary warns against laws to slow AI development
+### 6. Watch: What hurdles remain before a new Israeli government forms?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.
+Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Qatar PM says Middle East security must come from within the region
+### 7. US military launches another boat strike in Caribbean Sea, killing two
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sheikh Mohammed says restoring Palestinians&#039; rights is key to regional stability and normalisation with Israel.
+The death toll from Donald Trump&#039;s boat-strike campaign has risen to nearly 250 since its launch in September 2025.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss)
 
 ---
 
-### 8. Qatar’s PM says ending violence against Palestinians is a priority
+### 8. Justice on wheels: Inside Harare’s new mobile courtroom
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.
+Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss)
 
 ---
 
-### 9. The Gambia’s incumbent Barrow re-elected for third presidential term
+### 9. Iran war live: US says F-16 downed near Hormuz hit by another US aircraft
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.
+US military says the fighter jet was shot down due to &#039;incorrect targeting&#039; by another US aircraft.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss](https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss)
 
 ---
 
