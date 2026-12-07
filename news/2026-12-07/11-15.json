@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-07T11:15:49+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+            "description": "<p>Article URL: <a href=\"https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246\">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50790856\">https://news.ycombinator.com/item?id=50790856</a></p>\n<p>Points: 103</p>\n<p># Comments: 24</p>",
+            "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+            "published": "Mon, 07 Dec 2026 03:57:18 +0000",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+            "description": "<p>Article URL: <a href=\"https://chetaslua.github.io/pelican-ride/\">https://chetaslua.github.io/pelican-ride/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50790743\">https://news.ycombinator.com/item?id=50790743</a></p>\n<p>Points: 373</p>\n<p># Comments: 81</p>",
+            "url": "https://chetaslua.github.io/pelican-ride/",
+            "published": "Mon, 07 Dec 2026 03:41:28 +0000",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "FreeCAD 26.3 released, moving to three releases a year",
+            "description": "<p>Article URL: <a href=\"https://github.com/FreeCAD/FreeCAD/releases/tag/26.3\">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50790663\">https://news.ycombinator.com/item?id=50790663</a></p>\n<p>Points: 80</p>\n<p># Comments: 38</p>",
+            "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+            "published": "Mon, 07 Dec 2026 03:31:52 +0000",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hospital bosses given one month to draw up plans to end corridor care",
+            "description": "Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.",
+            "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 07:08:15 GMT",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+            "description": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+            "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 01:32:32 GMT",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+            "description": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+            "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 22:51:59 GMT",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
+            "description": "Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 07:26:23 +0000",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+            "description": "Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 07:09:40 +0000",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Nipah virus alert issued in southern India amid new infections",
+            "description": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
+            "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 07:06:04 +0000",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-07T11:15:49+03:30"
+        }
+    ]
+}

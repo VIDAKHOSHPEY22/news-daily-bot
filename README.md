@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 04:49:19
+**Last Update:** 2026-12-07 11:15:49
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash
+### 1. A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://fyne.io/blog/2026/12/06/fyshos-0.1/">http://fyne.io/blog/2026/12/06/fyshos-0.1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50789171">https://news.ycombinator.com/item?id=50789171</a></p>
-<p>Points: 6</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790856">https://news.ycombinator.com/item?id=50790856</a></p>
+<p>Points: 103</p>
+<p># Comments: 24</p>
 
-🔗 **Read more:** [http://fyne.io/blog/2026/12/06/fyshos-0.1/](http://fyne.io/blog/2026/12/06/fyshos-0.1/)
+🔗 **Read more:** [https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
 
 ---
 
-### 2. "ARR" Stands for "Fraud"
+### 2. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://maddo.xxx/thoughts/arr-stands-for-fraud.html">https://maddo.xxx/thoughts/arr-stands-for-fraud.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50789142">https://news.ycombinator.com/item?id=50789142</a></p>
-<p>Points: 38</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://chetaslua.github.io/pelican-ride/">https://chetaslua.github.io/pelican-ride/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790743">https://news.ycombinator.com/item?id=50790743</a></p>
+<p>Points: 373</p>
+<p># Comments: 81</p>
 
-🔗 **Read more:** [https://maddo.xxx/thoughts/arr-stands-for-fraud.html](https://maddo.xxx/thoughts/arr-stands-for-fraud.html)
+🔗 **Read more:** [https://chetaslua.github.io/pelican-ride/](https://chetaslua.github.io/pelican-ride/)
 
 ---
 
-### 3. French chateau owner takes Google to court over fake reviews
+### 3. FreeCAD 26.3 released, moving to three releases a year
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140">https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788870">https://news.ycombinator.com/item?id=50788870</a></p>
-<p>Points: 53</p>
-<p># Comments: 18</p>
+<p>Article URL: <a href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790663">https://news.ycombinator.com/item?id=50790663</a></p>
+<p>Points: 80</p>
+<p># Comments: 38</p>
 
-🔗 **Read more:** [https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140](https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140)
+🔗 **Read more:** [https://github.com/FreeCAD/FreeCAD/releases/tag/26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
 
 ---
 
@@ -71,20 +71,20 @@ Trusts in England will be given targets and hospitals placed in league tables, w
 
 ---
 
-### 5. Eisenkot says he's ready to form Israeli government
+### 5. Eisenkot says he has formed a government to replace Netanyahu as Israeli PM
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.
+The former military chief said he had no choice but to form an "emergency government" before continuing negotiations to broaden his coalition.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: What hurdles remain before a new Israeli government forms?
+### 6. Watch: What hurdles remain for Eisenkot to become Israel's next PM?
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a governm
 
 ---
 
-### 7. US military launches another boat strike in Caribbean Sea, killing two
+### 7. Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The death toll from Donald Trump&#039;s boat-strike campaign has risen to nearly 250 since its launch in September 2025.
+Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss)
 
 ---
 
-### 8. Justice on wheels: Inside Harare’s new mobile courtroom
+### 8. Gambia’s Barrow wins third term despite broken term-limit pledge
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.
+Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss)
 
 ---
 
-### 9. Iran war live: US says F-16 downed near Hormuz hit by another US aircraft
+### 9. Nipah virus alert issued in southern India amid new infections
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US military says the fighter jet was shot down due to &#039;incorrect targeting&#039; by another US aircraft.
+Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss)
 
 ---
 
