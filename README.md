@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 13:29:13
+**Last Update:** 2026-12-08 01:11:39
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. What AI math is like: a look into the sub-n-log-n multiplication algorithm
+### 1. Cohere Transcribe 2: Open-Weight Speech Recognition
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50792109">https://news.ycombinator.com/item?id=50792109</a></p>
-<p>Points: 4</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://cohere.com/blog/transcribe-2">https://cohere.com/blog/transcribe-2</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50799662">https://news.ycombinator.com/item?id=50799662</a></p>
+<p>Points: 76</p>
+<p># Comments: 26</p>
 
-🔗 **Read more:** [https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
+🔗 **Read more:** [https://cohere.com/blog/transcribe-2](https://cohere.com/blog/transcribe-2)
 
 ---
 
-### 2. Quantifying the Mathocalypse
+### 2. Disruption with GitHub Actions
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://defensesindepth.bio/quantifying-the-mathocalypse/">https://defensesindepth.bio/quantifying-the-mathocalypse/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50791555">https://news.ycombinator.com/item?id=50791555</a></p>
-<p>Points: 12</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://www.githubstatus.com/incidents/53t083fsgv4t">https://www.githubstatus.com/incidents/53t083fsgv4t</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50799396">https://news.ycombinator.com/item?id=50799396</a></p>
+<p>Points: 60</p>
+<p># Comments: 21</p>
 
-🔗 **Read more:** [https://defensesindepth.bio/quantifying-the-mathocalypse/](https://defensesindepth.bio/quantifying-the-mathocalypse/)
+🔗 **Read more:** [https://www.githubstatus.com/incidents/53t083fsgv4t](https://www.githubstatus.com/incidents/53t083fsgv4t)
 
 ---
 
-### 3. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
+### 3. Security Incident Follow-Up
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://chetaslua.github.io/pelican-ride/">https://chetaslua.github.io/pelican-ride/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790743">https://news.ycombinator.com/item?id=50790743</a></p>
-<p>Points: 467</p>
-<p># Comments: 95</p>
+<p>Article URL: <a href="https://hex.pm/blog/security-incident-follow-up">https://hex.pm/blog/security-incident-follow-up</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50798961">https://news.ycombinator.com/item?id=50798961</a></p>
+<p>Points: 19</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://chetaslua.github.io/pelican-ride/](https://chetaslua.github.io/pelican-ride/)
+🔗 **Read more:** [https://hex.pm/blog/security-incident-follow-up](https://hex.pm/blog/security-incident-follow-up)
 
 ---
 
-### 4. Hospitals given two years to eradicate 'distressing' corridor care
+### 4. UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Health secretary brings forward deadline to end practice of treating patients in make-shift areas.
+It marks the Ukrainian president's first official audience with the Prince of Wales.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Eisenkot says he has formed a government to replace Netanyahu as Israeli PM
+### 5. Zelensky comes to UK with 'stark warning' on Russia
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The former military chief said he had no choice but to form an "emergency government" before continuing negotiations to broaden his coalition.
+It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: What hurdles remain for Eisenkot to become Israel's next PM?
+### 6. Football regulator investigating senior Man City officials
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.
+BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Japan’s biggest IPO of 2026 suspended after cyberattack
+### 7. Hezbollah supporters block roads, burn tyres as protests in Lebanon persist
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-WHI Holdings postpones listing on Tokyo Stock Exchange following data breach.
+A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah&#039;s influence.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss)
 
 ---
 
-### 8. South Korea’s LG battery plants hit by cyberattack: What we know
+### 8. UK police probe packages sent to barracks, Ireland links suspected
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide.
+Packages resemble explosive devices sent by post recently in Northern Ireland, spurring suspicion of Republican role.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss)
 
 ---
 
-### 9. FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo
+### 9. Search on for Canadian pilot who crash-landed in Florida after Cuba stunt
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-FIFA presidential candidate Philippe Diallo vows to restore trust and transparency as he challenges Gianni Infantino.
+Canadian pilot evades authorities after dropping leaflets over Cuba, crash-landing twice in US&#039;s Florida within days.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss)
 
 ---
 

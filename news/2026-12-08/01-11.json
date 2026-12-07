@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-08T01:11:39+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+            "description": "<p>Article URL: <a href=\"https://cohere.com/blog/transcribe-2\">https://cohere.com/blog/transcribe-2</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799662\">https://news.ycombinator.com/item?id=50799662</a></p>\n<p>Points: 76</p>\n<p># Comments: 26</p>",
+            "url": "https://cohere.com/blog/transcribe-2",
+            "published": "Mon, 07 Dec 2026 19:49:54 +0000",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Disruption with GitHub Actions",
+            "description": "<p>Article URL: <a href=\"https://www.githubstatus.com/incidents/53t083fsgv4t\">https://www.githubstatus.com/incidents/53t083fsgv4t</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50799396\">https://news.ycombinator.com/item?id=50799396</a></p>\n<p>Points: 60</p>\n<p># Comments: 21</p>",
+            "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+            "published": "Mon, 07 Dec 2026 19:30:37 +0000",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Security Incident Follow-Up",
+            "description": "<p>Article URL: <a href=\"https://hex.pm/blog/security-incident-follow-up\">https://hex.pm/blog/security-incident-follow-up</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50798961\">https://news.ycombinator.com/item?id=50798961</a></p>\n<p>Points: 19</p>\n<p># Comments: 5</p>",
+            "url": "https://hex.pm/blog/security-incident-follow-up",
+            "published": "Mon, 07 Dec 2026 18:57:37 +0000",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+            "description": "It marks the Ukrainian president's first official audience with the Prince of Wales.",
+            "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 17:46:32 GMT",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky comes to UK with 'stark warning' on Russia",
+            "description": "It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.",
+            "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 14:46:39 GMT",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Football regulator investigating senior Man City officials",
+            "description": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
+            "url": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 13:57:30 GMT",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+            "description": "A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah&#039;s influence.",
+            "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 21:11:38 +0000",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK police probe packages sent to barracks, Ireland links suspected",
+            "description": "Packages resemble explosive devices sent by post recently in Northern Ireland, spurring suspicion of Republican role.",
+            "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 20:57:40 +0000",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+            "description": "Canadian pilot evades authorities after dropping leaflets over Cuba, crash-landing twice in US&#039;s Florida within days.",
+            "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 20:47:43 +0000",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-08T01:11:39+03:30"
+        }
+    ]
+}
