@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-07T13:29:13+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+            "description": "<p>Article URL: <a href=\"https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html\">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50792109\">https://news.ycombinator.com/item?id=50792109</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
+            "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+            "published": "Mon, 07 Dec 2026 07:08:03 +0000",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Quantifying the Mathocalypse",
+            "description": "<p>Article URL: <a href=\"https://defensesindepth.bio/quantifying-the-mathocalypse/\">https://defensesindepth.bio/quantifying-the-mathocalypse/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50791555\">https://news.ycombinator.com/item?id=50791555</a></p>\n<p>Points: 12</p>\n<p># Comments: 2</p>",
+            "url": "https://defensesindepth.bio/quantifying-the-mathocalypse/",
+            "published": "Mon, 07 Dec 2026 05:41:56 +0000",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+            "description": "<p>Article URL: <a href=\"https://chetaslua.github.io/pelican-ride/\">https://chetaslua.github.io/pelican-ride/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50790743\">https://news.ycombinator.com/item?id=50790743</a></p>\n<p>Points: 467</p>\n<p># Comments: 95</p>",
+            "url": "https://chetaslua.github.io/pelican-ride/",
+            "published": "Mon, 07 Dec 2026 03:41:28 +0000",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hospitals given two years to eradicate 'distressing' corridor care",
+            "description": "Health secretary brings forward deadline to end practice of treating patients in make-shift areas.",
+            "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 09:20:26 GMT",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+            "description": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+            "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 09:34:52 GMT",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+            "description": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+            "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 06 Dec 2026 22:51:59 GMT",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
+            "description": "WHI Holdings postpones listing on Tokyo Stock Exchange following data breach.",
+            "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 09:36:45 +0000",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
+            "description": "The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide.",
+            "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 09:27:39 +0000",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
+            "description": "FIFA presidential candidate Philippe Diallo vows to restore trust and transparency as he challenges Gianni Infantino.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
+            "published": "Mon, 07 Dec 2026 09:20:22 +0000",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-07T13:29:13+03:30"
+        }
+    ]
+}

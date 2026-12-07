@@ -1,32 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-07 11:15:49
+**Last Update:** 2026-12-07 13:29:13
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit
+### 1. What AI math is like: a look into the sub-n-log-n multiplication algorithm
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790856">https://news.ycombinator.com/item?id=50790856</a></p>
-<p>Points: 103</p>
-<p># Comments: 24</p>
+<p>Article URL: <a href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50792109">https://news.ycombinator.com/item?id=50792109</a></p>
+<p>Points: 4</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
+🔗 **Read more:** [https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
 
 ---
 
-### 2. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
+### 2. Quantifying the Mathocalypse
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://defensesindepth.bio/quantifying-the-mathocalypse/">https://defensesindepth.bio/quantifying-the-mathocalypse/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50791555">https://news.ycombinator.com/item?id=50791555</a></p>
+<p>Points: 12</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://defensesindepth.bio/quantifying-the-mathocalypse/](https://defensesindepth.bio/quantifying-the-mathocalypse/)
+
+---
+
+### 3. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
 
 **Source:** Hacker News
 
@@ -35,37 +51,21 @@
 **Description:**
 <p>Article URL: <a href="https://chetaslua.github.io/pelican-ride/">https://chetaslua.github.io/pelican-ride/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790743">https://news.ycombinator.com/item?id=50790743</a></p>
-<p>Points: 373</p>
-<p># Comments: 81</p>
+<p>Points: 467</p>
+<p># Comments: 95</p>
 
 🔗 **Read more:** [https://chetaslua.github.io/pelican-ride/](https://chetaslua.github.io/pelican-ride/)
 
 ---
 
-### 3. FreeCAD 26.3 released, moving to three releases a year
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/FreeCAD/FreeCAD/releases/tag/26.3">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50790663">https://news.ycombinator.com/item?id=50790663</a></p>
-<p>Points: 80</p>
-<p># Comments: 38</p>
-
-🔗 **Read more:** [https://github.com/FreeCAD/FreeCAD/releases/tag/26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
-
----
-
-### 4. Hospital bosses given one month to draw up plans to end corridor care
+### 4. Hospitals given two years to eradicate 'distressing' corridor care
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.
+Health secretary brings forward deadline to end practice of treating patients in make-shift areas.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss)
 
@@ -97,42 +97,42 @@ Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a governm
 
 ---
 
-### 7. Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’
+### 7. Japan’s biggest IPO of 2026 suspended after cyberattack
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Itamar Ben-Gvir has accused prime minister-designate Gadi Eisenkot of forming a government with ‘terror supporters’.
+WHI Holdings postpones listing on Tokyo Stock Exchange following data breach.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss)
 
 ---
 
-### 8. Gambia’s Barrow wins third term despite broken term-limit pledge
+### 8. South Korea’s LG battery plants hit by cyberattack: What we know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gambian President Adama Barrow has won a third term, nearly a decade after promising a short transitional presidency.
+The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss)
 
 ---
 
-### 9. Nipah virus alert issued in southern India amid new infections
+### 9. FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.
+FIFA presidential candidate Philippe Diallo vows to restore trust and transparency as he challenges Gianni Infantino.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss](https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss)
 
 ---
 
