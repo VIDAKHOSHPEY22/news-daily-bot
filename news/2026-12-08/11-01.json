@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-08T11:01:42+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: What we know about UK's under-16s social media ban",
+            "description": "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.",
+            "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 07 Dec 2026 22:27:46 GMT",
+            "fetched": "2026-12-08T11:01:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Girl awarded George Cross for heroism during Southport attack",
+            "description": "The girl will become only the second child to be awarded the UK's highest civilian bravery award.",
+            "url": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 00:56:17 GMT",
+            "fetched": "2026-12-08T11:01:42+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Is Burnham on track to meet target of ending rough sleeping by Christmas?",
+            "description": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.",
+            "url": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 06:30:34 GMT",
+            "fetched": "2026-12-08T11:01:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Attacks on water systems are now a common feature of war",
+            "description": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 06:46:53 +0000",
+            "fetched": "2026-12-08T11:01:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+            "description": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+            "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 06:38:08 +0000",
+            "fetched": "2026-12-08T11:01:42+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Australian man arrested on suspicion of spying for China",
+            "description": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 06:37:18 +0000",
+            "fetched": "2026-12-08T11:01:42+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-08T11:01:42+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-08T11:01:42+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-08T11:01:42+03:30"
+        }
+    ]
+}
