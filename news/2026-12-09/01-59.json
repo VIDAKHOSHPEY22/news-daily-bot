@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-09T01:59:05+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "World on borrowed time with AI safety, Microsoft warns",
+            "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+            "fetched": "2026-12-09T01:59:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+            "description": "Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 19:53:16 GMT",
+            "fetched": "2026-12-09T01:59:05+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Thousands involved in online drug rape networks, says National Crime Agency",
+            "description": "The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.",
+            "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 17:39:40 GMT",
+            "fetched": "2026-12-09T01:59:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
+            "description": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 21:27:41 +0000",
+            "fetched": "2026-12-09T01:59:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+            "description": "Macron wants to reduce France&#039;s dependence on fossil fuels, but the first new reactor is more than a decade away.",
+            "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 21:09:23 +0000",
+            "fetched": "2026-12-09T01:59:05+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "French government faces no-confidence vote over budget provision",
+            "description": "The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends.",
+            "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 21:03:36 +0000",
+            "fetched": "2026-12-09T01:59:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 06B",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-09T01:59:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-09T01:59:05+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-09T01:59:05+03:30"
+        }
+    ]
+}
