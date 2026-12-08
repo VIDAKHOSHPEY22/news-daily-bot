@@ -39,7 +39,16 @@
                 "BBC",
                 "NASA"
             ]
+        },
+        {
+            "time": "23-43",
+            "news_count": 9,
+            "sources": [
+                "NASA",
+                "Al Jazeera",
+                "BBC"
+            ]
         }
     ],
-    "total_news": 45
+    "total_news": 54
 }

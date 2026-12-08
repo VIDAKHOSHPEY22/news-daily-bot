@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-08T23:43:39+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "World on borrowed time with AI safety, Microsoft warns",
+            "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+            "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+            "fetched": "2026-12-08T23:43:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+            "description": "Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 19:53:16 GMT",
+            "fetched": "2026-12-08T23:43:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Thousands involved in online drug rape networks, says National Crime Agency",
+            "description": "The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.",
+            "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 17:39:40 GMT",
+            "fetched": "2026-12-08T23:43:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+            "description": "Mamdani proposes tax hikes on millionaires and businesses to fund universal childcare and free buses in New York City.",
+            "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 19:51:10 +0000",
+            "fetched": "2026-12-08T23:43:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What are Trump’s third-country deportations, and are they legal?",
+            "description": "In a class action lawsuit, the Supreme Court will hear arguments Wednesday on the process of third-country deportations.",
+            "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 19:39:18 +0000",
+            "fetched": "2026-12-08T23:43:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Syrians celebrate two years since ouster of Assad dynasty",
+            "description": "Syrians face poverty as international promises of investment remain unfulfilled.",
+            "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+            "published": "Tue, 08 Dec 2026 19:08:48 +0000",
+            "fetched": "2026-12-08T23:43:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-08T23:43:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-08T23:43:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-08T23:43:39+03:30"
+        }
+    ]
+}
