@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-09T10:26:06+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+            "description": "<p>Article URL: <a href=\"https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/\">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818663\">https://news.ycombinator.com/item?id=50818663</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+            "published": "Wed, 09 Dec 2026 05:08:06 +0000",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+            "description": "<p>Article URL: <a href=\"https://daemonless.io/\">https://daemonless.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818260\">https://news.ycombinator.com/item?id=50818260</a></p>\n<p>Points: 18</p>\n<p># Comments: 0</p>",
+            "url": "https://daemonless.io/",
+            "published": "Wed, 09 Dec 2026 04:05:02 +0000",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Building a networking switch ASIC chip",
+            "description": "<p>Article URL: <a href=\"https://essenceia.github.io/projects/expresso/\">https://essenceia.github.io/projects/expresso/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818230\">https://news.ycombinator.com/item?id=50818230</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+            "url": "https://essenceia.github.io/projects/expresso/",
+            "published": "Wed, 09 Dec 2026 03:59:54 +0000",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+            "description": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 05:54:58 GMT",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+            "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+            "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 05:46:52 GMT",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+            "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+            "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 06:36:58 GMT",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "South Korea’s governing party files motion to impeach chief justice",
+            "description": "Democratic Party has accused Supreme Court Chief Justice Jo Hee-de of constitutional violations.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 06:46:52 +0000",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ex-footballer Robinho granted day release from prison during rape sentence",
+            "description": "The former AC Milan, Real Madrid and Manchester City striker has been serving a nine-year sentence since 2024.",
+            "url": "https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 06:41:09 +0000",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa",
+            "description": "Security forces and protesters face off in Beirut after government doubles down on explosives case against Hezbollah.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 06:20:25 +0000",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 06B",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-09T10:26:06+03:30"
+        }
+    ]
+}

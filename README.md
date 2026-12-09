@@ -1,16 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-09 09:00:09
+**Last Update:** 2026-12-09 10:26:06
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
+### 1. Kodak Revives Microfilm for Long-Term Records Preservation
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50818663">https://news.ycombinator.com/item?id=50818663</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
+
+---
+
+### 2. Daemonless.io: Over 160 native FreeBSD OCI containers
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://daemonless.io/">https://daemonless.io/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50818260">https://news.ycombinator.com/item?id=50818260</a></p>
+<p>Points: 18</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://daemonless.io/](https://daemonless.io/)
+
+---
+
+### 3. Building a networking switch ASIC chip
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://essenceia.github.io/projects/expresso/">https://essenceia.github.io/projects/expresso/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50818230">https://news.ycombinator.com/item?id=50818230</a></p>
+<p>Points: 6</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://essenceia.github.io/projects/expresso/](https://essenceia.github.io/projects/expresso/)
+
+---
+
+### 4. Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
 
 **Source:** BBC
 
@@ -23,7 +84,7 @@ Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingd
 
 ---
 
-### 2. Anthropic restricts new AI models over hacking fears as cyber-security warnings grow
+### 6. Anthropic restricts new AI models over hacking fears as cyber-security warnings grow
 
 **Source:** BBC
 
@@ -36,59 +97,46 @@ Tech giants have urged organisations to beef up cyber-security measures over fea
 
 ---
 
-### 3. AI warning from doctors as families blame ChatGPT for sons' deaths
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 4. Nancy Pelosi bids farewell to the House
+### 7. South Korea’s governing party files motion to impeach chief justice
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Nancy Pelosi has delivered her farewell address after spending nearly 40 years in Congress.
+Democratic Party has accused Supreme Court Chief Justice Jo Hee-de of constitutional violations.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss)
 
 ---
 
-### 5. EU set to unveil ‘kill switch’ in case of trade war with China
+### 8. Ex-footballer Robinho granted day release from prison during rape sentence
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Brussels readies faster import bans and supply chain rules to cut reliance on China.
+The former AC Milan, Real Madrid and Manchester City striker has been serving a nine-year sentence since 2024.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss)
 
 ---
 
-### 6. Protests hit Canada over bill to speed major projects
+### 9. Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Prime Minister Carney says legislation is essential to improve Canada&#039;s economic sovereignty against US tariffs.
+Security forces and protesters face off in Beirut after government doubles down on explosives case against Hezbollah.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss)
 
 ---
 
-### 7. Tropical Cyclone 06B
+### 10. Tropical Cyclone 06B
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Severe Storms
 
 ---
 
-### 8. Tropical Cyclone Xavier
+### 11. Tropical Cyclone Xavier
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Severe Storms
 
 ---
 
-### 9. Tropical Cyclone Bertrand
+### 12. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
