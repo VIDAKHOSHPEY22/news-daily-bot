@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-10T02:05:39+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Zerostack Client SDK – the Unix-like library for building agents",
+            "description": "<p>Article URL: <a href=\"https://crates.io/crates/zerostack-client-sdk\">https://crates.io/crates/zerostack-client-sdk</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829799\">https://news.ycombinator.com/item?id=50829799</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://crates.io/crates/zerostack-client-sdk",
+            "published": "Wed, 09 Dec 2026 22:15:10 +0000",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Last Boring Slide",
+            "description": "<p>Article URL: <a href=\"https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah\">https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829626\">https://news.ycombinator.com/item?id=50829626</a></p>\n<p>Points: 7</p>\n<p># Comments: 4</p>",
+            "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+            "published": "Wed, 09 Dec 2026 22:02:28 +0000",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+            "description": "<p>Article URL: <a href=\"https://nearauth.ai/continuous-authentication\">https://nearauth.ai/continuous-authentication</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829555\">https://news.ycombinator.com/item?id=50829555</a></p>\n<p>Points: 4</p>\n<p># Comments: 3</p>",
+            "url": "https://nearauth.ai/continuous-authentication",
+            "published": "Wed, 09 Dec 2026 21:57:34 +0000",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+            "description": "Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 22:27:25 GMT",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+            "description": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.",
+            "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 21:52:36 GMT",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Andrew Tate charged in UK with sexual activity with a child",
+            "description": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+            "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 17:20:29 GMT",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "France’s last two captive orcas are stuck at an abandoned marine park",
+            "description": "Wikie and Keijo, France&#039;s last captive orcas, remain in an abandoned marine park with ageing pools.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 21:51:24 +0000",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+            "description": "US President Trump’s cyber director pick Kirsten Davies bought Oracle shares months before announcing a nearly $7bn deal",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 21:00:51 +0000",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+            "description": "US soldier faces insider trading charges allegedly pocketing more than $400,000 on Maduro&#039;s abduction via Polymarket.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 20:37:18 +0000",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-10T02:05:39+03:30"
+        }
+    ]
+}

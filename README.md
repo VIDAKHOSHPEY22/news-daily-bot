@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-10 00:03:46
+**Last Update:** 2026-12-10 02:05:39
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. LibreOffice downloads and donations surge as Europe grows wary of US tech
+### 1. Zerostack Client SDK – the Unix-like library for building agents
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394">https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50827884">https://news.ycombinator.com/item?id=50827884</a></p>
-<p>Points: 50</p>
+<p>Article URL: <a href="https://crates.io/crates/zerostack-client-sdk">https://crates.io/crates/zerostack-client-sdk</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50829799">https://news.ycombinator.com/item?id=50829799</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://crates.io/crates/zerostack-client-sdk](https://crates.io/crates/zerostack-client-sdk)
+
+---
+
+### 2. Last Boring Slide
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50829626">https://news.ycombinator.com/item?id=50829626</a></p>
+<p>Points: 7</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah](https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah)
+
+---
+
+### 3. Show HN: NearAuth – Your phone being next to your laptop is the second factor
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://nearauth.ai/continuous-authentication">https://nearauth.ai/continuous-authentication</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50829555">https://news.ycombinator.com/item?id=50829555</a></p>
+<p>Points: 4</p>
 <p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
-
----
-
-### 2. GPUI Has Its Own Repository
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://zed.dev/blog/gpui-own-repository">https://zed.dev/blog/gpui-own-repository</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50827147">https://news.ycombinator.com/item?id=50827147</a></p>
-<p>Points: 11</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://zed.dev/blog/gpui-own-repository](https://zed.dev/blog/gpui-own-repository)
-
----
-
-### 3. France bill would jail Monero and crypto-mixer users for five years
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s">https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50826852">https://news.ycombinator.com/item?id=50826852</a></p>
-<p>Points: 114</p>
-<p># Comments: 81</p>
-
-🔗 **Read more:** [https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s](https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s)
+🔗 **Read more:** [https://nearauth.ai/continuous-authentication](https://nearauth.ai/continuous-authentication)
 
 ---
 
@@ -71,7 +71,20 @@ Andy Burnham says during Prime Minister's Questions he was open to various optio
 
 ---
 
-### 5. Andrew Tate charged in UK with sexual activity with a child
+### 5. Inside the BBC funding crisis: Could it still clinch the deal it wants?
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Andrew Tate charged in UK with sexual activity with a child
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ Prosecutors say there is sufficient evidence to bring charges against the former
 
 ---
 
-### 6. Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. US House passes stopgap funding bill as government shutdown looms
+### 7. France’s last two captive orcas are stuck at an abandoned marine park
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.
+Wikie and Keijo, France&#039;s last captive orcas, remain in an abandoned marine park with ageing pools.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss)
 
 ---
 
-### 8. Nipah virus outbreak kills five people in southern India
+### 8. Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.
+US President Trump’s cyber director pick Kirsten Davies bought Oracle shares months before announcing a nearly $7bn deal
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss)
 
 ---
 
-### 9. ‘We haven’t lost our compass’: A Palestinian remembers the first Intifada
+### 9. What a US soldier’s Maduro betting trial could mean for prediction markets
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today.
+US soldier faces insider trading charges allegedly pocketing more than $400,000 on Maduro&#039;s abduction via Polymarket.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss](https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss)
 
 ---
 
