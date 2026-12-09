@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-09T09:00:09+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+            "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+            "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 05:11:37 GMT",
+            "fetched": "2026-12-09T09:00:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+            "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+            "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 01:52:49 GMT",
+            "fetched": "2026-12-09T09:00:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+            "description": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+            "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 08 Dec 2026 23:21:10 GMT",
+            "fetched": "2026-12-09T09:00:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Nancy Pelosi bids farewell to the House",
+            "description": "Nancy Pelosi has delivered her farewell address after spending nearly 40 years in Congress.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 05:07:49 +0000",
+            "fetched": "2026-12-09T09:00:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
+            "description": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 04:45:03 +0000",
+            "fetched": "2026-12-09T09:00:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Protests hit Canada over bill to speed major projects",
+            "description": "Prime Minister Carney says legislation is essential to improve Canada&#039;s economic sovereignty against US tariffs.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 04:25:18 +0000",
+            "fetched": "2026-12-09T09:00:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 06B",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-09T09:00:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-09T09:00:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-09T09:00:09+03:30"
+        }
+    ]
+}

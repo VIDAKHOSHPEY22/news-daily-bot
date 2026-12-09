@@ -1,90 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-09 01:59:05
+**Last Update:** 2026-12-09 09:00:09
 
 **Total News:** 9
 
-**Sources:** Al Jazeera, BBC, NASA
+**Sources:** Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. World on borrowed time with AI safety, Microsoft warns
+### 1. Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.
+Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. I was 14. How could the man accused of raping me argue successfully I consented to sex?
+### 2. Anthropic restricts new AI models over hacking fears as cyber-security warnings grow
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Sadie says the law failed her when a man in his 30s was allowed to argue she had agreed to sexual activity. The government now says the law is about to change.
+Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Thousands involved in online drug rape networks, says National Crime Agency
+### 3. AI warning from doctors as families blame ChatGPT for sons' deaths
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.
+Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Beijing residents react to NYC subway killing of Chinese immigrant
+### 4. Nancy Pelosi bids farewell to the House
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.
+Nancy Pelosi has delivered her farewell address after spending nearly 40 years in Congress.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss)
 
 ---
 
-### 5. Why France is betting billions on nuclear power amid Europe’s energy crisis
+### 5. EU set to unveil ‘kill switch’ in case of trade war with China
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Macron wants to reduce France&#039;s dependence on fossil fuels, but the first new reactor is more than a decade away.
+Brussels readies faster import bans and supply chain rules to cut reliance on China.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss)
 
 ---
 
-### 6. French government faces no-confidence vote over budget provision
+### 6. Protests hit Canada over bill to speed major projects
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends.
+Prime Minister Carney says legislation is essential to improve Canada&#039;s economic sovereignty against US tariffs.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss](https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss)
 
 ---
 
