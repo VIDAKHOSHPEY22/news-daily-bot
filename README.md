@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-09 10:26:06
+**Last Update:** 2026-12-10 00:03:46
 
 **Total News:** 12
 
@@ -10,133 +10,133 @@
 
 ## 📰 Latest News
 
-### 1. Kodak Revives Microfilm for Long-Term Records Preservation
+### 1. LibreOffice downloads and donations surge as Europe grows wary of US tech
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50818663">https://news.ycombinator.com/item?id=50818663</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394">https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50827884">https://news.ycombinator.com/item?id=50827884</a></p>
+<p>Points: 50</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
+🔗 **Read more:** [https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)
 
 ---
 
-### 2. Daemonless.io: Over 160 native FreeBSD OCI containers
+### 2. GPUI Has Its Own Repository
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://daemonless.io/">https://daemonless.io/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50818260">https://news.ycombinator.com/item?id=50818260</a></p>
-<p>Points: 18</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://zed.dev/blog/gpui-own-repository">https://zed.dev/blog/gpui-own-repository</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50827147">https://news.ycombinator.com/item?id=50827147</a></p>
+<p>Points: 11</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://daemonless.io/](https://daemonless.io/)
+🔗 **Read more:** [https://zed.dev/blog/gpui-own-repository](https://zed.dev/blog/gpui-own-repository)
 
 ---
 
-### 3. Building a networking switch ASIC chip
+### 3. France bill would jail Monero and crypto-mixer users for five years
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://essenceia.github.io/projects/expresso/">https://essenceia.github.io/projects/expresso/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50818230">https://news.ycombinator.com/item?id=50818230</a></p>
-<p>Points: 6</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s">https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50826852">https://news.ycombinator.com/item?id=50826852</a></p>
+<p>Points: 114</p>
+<p># Comments: 81</p>
 
-🔗 **Read more:** [https://essenceia.github.io/projects/expresso/](https://essenceia.github.io/projects/expresso/)
+🔗 **Read more:** [https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s](https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s)
 
 ---
 
-### 4. Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine
+### 4. Authorities warn adding BBC levy to council tax could see non-payment rise
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.
+Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say
+### 5. Andrew Tate charged in UK with sexual activity with a child
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.
+Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Anthropic restricts new AI models over hacking fears as cyber-security warnings grow
+### 6. Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.
+In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. South Korea’s governing party files motion to impeach chief justice
+### 7. US House passes stopgap funding bill as government shutdown looms
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Democratic Party has accused Supreme Court Chief Justice Jo Hee-de of constitutional violations.
+Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss)
 
 ---
 
-### 8. Ex-footballer Robinho granted day release from prison during rape sentence
+### 8. Nipah virus outbreak kills five people in southern India
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The former AC Milan, Real Madrid and Manchester City striker has been serving a nine-year sentence since 2024.
+Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss)
 
 ---
 
-### 9. Lebanon protests live: Hezbollah supporters block roads in Beirut, Bekaa
+### 9. ‘We haven’t lost our compass’: A Palestinian remembers the first Intifada
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Security forces and protesters face off in Beirut after government doubles down on explosives case against Hezbollah.
+Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss](https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone 06B
+### 10. Tropical Cyclone Kaani
 
 **Source:** NASA
 

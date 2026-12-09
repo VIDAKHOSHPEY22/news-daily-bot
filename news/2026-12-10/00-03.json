@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-10T00:03:46+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+            "description": "<p>Article URL: <a href=\"https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394\">https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50827884\">https://news.ycombinator.com/item?id=50827884</a></p>\n<p>Points: 50</p>\n<p># Comments: 3</p>",
+            "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+            "published": "Wed, 09 Dec 2026 19:55:07 +0000",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "GPUI Has Its Own Repository",
+            "description": "<p>Article URL: <a href=\"https://zed.dev/blog/gpui-own-repository\">https://zed.dev/blog/gpui-own-repository</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50827147\">https://news.ycombinator.com/item?id=50827147</a></p>\n<p>Points: 11</p>\n<p># Comments: 1</p>",
+            "url": "https://zed.dev/blog/gpui-own-repository",
+            "published": "Wed, 09 Dec 2026 19:05:35 +0000",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "France bill would jail Monero and crypto-mixer users for five years",
+            "description": "<p>Article URL: <a href=\"https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s\">https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50826852\">https://news.ycombinator.com/item?id=50826852</a></p>\n<p>Points: 114</p>\n<p># Comments: 81</p>",
+            "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+            "published": "Wed, 09 Dec 2026 18:48:27 +0000",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+            "description": "Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 20:02:32 GMT",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Andrew Tate charged in UK with sexual activity with a child",
+            "description": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+            "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 17:20:29 GMT",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+            "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+            "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 09 Dec 2026 19:25:51 GMT",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US House passes stopgap funding bill as government shutdown looms",
+            "description": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 20:02:41 +0000",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Nipah virus outbreak kills five people in southern India",
+            "description": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
+            "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 19:48:54 +0000",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
+            "description": "Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today.",
+            "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+            "published": "Wed, 09 Dec 2026 19:40:20 +0000",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Xavier",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+            "published": "2026-12-03T12:00:00Z",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-10T00:03:46+03:30"
+        }
+    ]
+}
