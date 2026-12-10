@@ -1,138 +1,139 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-10 02:05:39
+**Last Update:** 2026-12-10 12:52:09
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Zerostack Client SDK – the Unix-like library for building agents
+### 1. macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://crates.io/crates/zerostack-client-sdk">https://crates.io/crates/zerostack-client-sdk</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50829799">https://news.ycombinator.com/item?id=50829799</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://crates.io/crates/zerostack-client-sdk](https://crates.io/crates/zerostack-client-sdk)
-
----
-
-### 2. Last Boring Slide
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50829626">https://news.ycombinator.com/item?id=50829626</a></p>
-<p>Points: 7</p>
-<p># Comments: 4</p>
-
-🔗 **Read more:** [https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah](https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah)
-
----
-
-### 3. Show HN: NearAuth – Your phone being next to your laptop is the second factor
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://nearauth.ai/continuous-authentication">https://nearauth.ai/continuous-authentication</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50829555">https://news.ycombinator.com/item?id=50829555</a></p>
-<p>Points: 4</p>
+<p>Article URL: <a href="https://lapcatsoftware.com/articles/2026/12/3.html">https://lapcatsoftware.com/articles/2026/12/3.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50834526">https://news.ycombinator.com/item?id=50834526</a></p>
+<p>Points: 59</p>
 <p># Comments: 3</p>
 
-🔗 **Read more:** [https://nearauth.ai/continuous-authentication](https://nearauth.ai/continuous-authentication)
+🔗 **Read more:** [https://lapcatsoftware.com/articles/2026/12/3.html](https://lapcatsoftware.com/articles/2026/12/3.html)
 
 ---
 
-### 4. Authorities warn adding BBC levy to council tax could see non-payment rise
+### 2. Simplefold2: Efficient Biomolecular Co-Folding with Transformers
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/apple-aiml-research/ml-simplefold">https://github.com/apple-aiml-research/ml-simplefold</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50834275">https://news.ycombinator.com/item?id=50834275</a></p>
+<p>Points: 12</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://github.com/apple-aiml-research/ml-simplefold](https://github.com/apple-aiml-research/ml-simplefold)
+
+---
+
+### 3. Show HN: Ultra-wideband pt. 1 – how it works
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>an introduction to magical technology known as ultra-wideband(uwb).</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833907">https://news.ycombinator.com/item?id=50833907</a></p>
+<p>Points: 24</p>
+<p># Comments: 12</p>
+
+🔗 **Read more:** [https://awill.co/uwb-pt1](https://awill.co/uwb-pt1)
+
+---
+
+### 4. Next year 'virtually certain' to be world's hottest on record, says Met Office
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Andy Burnham says during Prime Minister's Questions he was open to various options to fund the BBC, including adding a fixed charge to household bills or council tax.
+The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Inside the BBC funding crisis: Could it still clinch the deal it wants?
+### 5. Why this super El Niño is raising new questions about our changing climate
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.
+A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Andrew Tate charged in UK with sexual activity with a child
+### 6. Every pregnant woman in England to have named midwifery team in maternity overhaul
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.
+The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. France’s last two captive orcas are stuck at an abandoned marine park
+### 7. Women footballers want better tournament pay, conditions: FIFPRO
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Wikie and Keijo, France&#039;s last captive orcas, remain in an abandoned marine park with ageing pools.
+Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss)
 
 ---
 
-### 8. Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal
+### 8. Why won’t the Bank of England give back $4bn of Venezuelan gold?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Trump’s cyber director pick Kirsten Davies bought Oracle shares months before announcing a nearly $7bn deal
+The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss](https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss)
 
 ---
 
-### 9. What a US soldier’s Maduro betting trial could mean for prediction markets
+### 9. Eisenkot’s minority government set for confidence vote
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US soldier faces insider trading charges allegedly pocketing more than $400,000 on Maduro&#039;s abduction via Polymarket.
+Eisenkot’s minority government set for confidence vote
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss](https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss)
 
 ---
 
@@ -149,20 +150,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Tropical Cyclone Xavier
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868)
-
----
-
-### 12. Tropical Cyclone Bertrand
+### 11. Tropical Cyclone Bertrand
 
 **Source:** NASA
 
@@ -172,6 +160,19 @@ Natural event: Severe Storms
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+
+---
+
+### 12. Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866)
 
 ---
 

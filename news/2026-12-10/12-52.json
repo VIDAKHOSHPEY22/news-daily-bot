@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-10T12:52:09+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+            "description": "<p>Article URL: <a href=\"https://lapcatsoftware.com/articles/2026/12/3.html\">https://lapcatsoftware.com/articles/2026/12/3.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50834526\">https://news.ycombinator.com/item?id=50834526</a></p>\n<p>Points: 59</p>\n<p># Comments: 3</p>",
+            "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
+            "published": "Thu, 10 Dec 2026 06:51:04 +0000",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+            "description": "<p>Article URL: <a href=\"https://github.com/apple-aiml-research/ml-simplefold\">https://github.com/apple-aiml-research/ml-simplefold</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50834275\">https://news.ycombinator.com/item?id=50834275</a></p>\n<p>Points: 12</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/apple-aiml-research/ml-simplefold",
+            "published": "Thu, 10 Dec 2026 06:20:01 +0000",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+            "description": "<p>an introduction to magical technology known as ultra-wideband(uwb).</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50833907\">https://news.ycombinator.com/item?id=50833907</a></p>\n<p>Points: 24</p>\n<p># Comments: 12</p>",
+            "url": "https://awill.co/uwb-pt1",
+            "published": "Thu, 10 Dec 2026 05:26:16 +0000",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+            "description": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+            "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 00:31:09 GMT",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why this super El Niño is raising new questions about our changing climate",
+            "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+            "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 00:27:23 GMT",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+            "description": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 08:51:46 GMT",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Women footballers want better tournament pay, conditions: FIFPRO",
+            "description": "Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments.",
+            "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 08:22:24 +0000",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
+            "description": "The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state.",
+            "url": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 08:05:01 +0000",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Eisenkot’s minority government set for confidence vote",
+            "description": "Eisenkot’s minority government set for confidence vote",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 08:04:55 +0000",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-10T12:52:09+03:30"
+        }
+    ]
+}
