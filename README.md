@@ -1,139 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-10 12:52:09
+**Last Update:** 2026-12-10 14:51:54
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled
+### 1. Cloudflare's forced withdrawal of 1.1.1.1 from Belgium
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lapcatsoftware.com/articles/2026/12/3.html">https://lapcatsoftware.com/articles/2026/12/3.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50834526">https://news.ycombinator.com/item?id=50834526</a></p>
-<p>Points: 59</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50836021">https://news.ycombinator.com/item?id=50836021</a></p>
+<p>Points: 175</p>
+<p># Comments: 92</p>
 
-🔗 **Read more:** [https://lapcatsoftware.com/articles/2026/12/3.html](https://lapcatsoftware.com/articles/2026/12/3.html)
+🔗 **Read more:** [https://blog.cloudflare.com/1111-withdrawal-from-belgium/](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 
 ---
 
-### 2. Simplefold2: Efficient Biomolecular Co-Folding with Transformers
+### 2. Why Postgres synchronous replication doesn't have to cost 3x
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/apple-aiml-research/ml-simplefold">https://github.com/apple-aiml-research/ml-simplefold</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50834275">https://news.ycombinator.com/item?id=50834275</a></p>
-<p>Points: 12</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50835970">https://news.ycombinator.com/item?id=50835970</a></p>
+<p>Points: 8</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://github.com/apple-aiml-research/ml-simplefold](https://github.com/apple-aiml-research/ml-simplefold)
+🔗 **Read more:** [https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x](https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x)
 
 ---
 
-### 3. Show HN: Ultra-wideband pt. 1 – how it works
+### 3. Apple tests locking iPhone apps over missed device payments
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>an introduction to magical technology known as ultra-wideband(uwb).</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50833907">https://news.ycombinator.com/item?id=50833907</a></p>
-<p>Points: 24</p>
-<p># Comments: 12</p>
+<p>Article URL: <a href="https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/">https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50835942">https://news.ycombinator.com/item?id=50835942</a></p>
+<p>Points: 28</p>
+<p># Comments: 22</p>
 
-🔗 **Read more:** [https://awill.co/uwb-pt1](https://awill.co/uwb-pt1)
+🔗 **Read more:** [https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/)
 
 ---
 
-### 4. Next year 'virtually certain' to be world's hottest on record, says Met Office
+### 4. Eritrean nationals blocked from visiting UK
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.
+The Home Office said the “unprecedented response” was as a result of the Eritrean government’s refusal to take back criminals and failed asylum seekers.
 
-🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Why this super El Niño is raising new questions about our changing climate
+### 5. Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?
+Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Every pregnant woman in England to have named midwifery team in maternity overhaul
+### 6. Flu cases in hospital hit record high as NHS warns of tough winter
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.
+The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Women footballers want better tournament pay, conditions: FIFPRO
+### 7. Hezbollah calls for day of protest against the government in Lebanon
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments.
+This is a breaking news story.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss](https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss)
 
 ---
 
-### 8. Why won’t the Bank of England give back $4bn of Venezuelan gold?
+### 8. Nvidia cuts Jensen Huang’s salary to $1: How will he get by?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state.
+The chipmaker&#039;s CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss](https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss](https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss)
 
 ---
 
-### 9. Eisenkot’s minority government set for confidence vote
+### 9. EU states agree deal to fast-track military movement across Europe
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Eisenkot’s minority government set for confidence vote
+The move to speed up military responses comes amid growing concern over Russian threats to the European continent.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss](https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss)
 
 ---
 

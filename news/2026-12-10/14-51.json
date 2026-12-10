@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-10T14:51:54+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+            "description": "<p>Article URL: <a href=\"https://blog.cloudflare.com/1111-withdrawal-from-belgium/\">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50836021\">https://news.ycombinator.com/item?id=50836021</a></p>\n<p>Points: 175</p>\n<p># Comments: 92</p>",
+            "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+            "published": "Thu, 10 Dec 2026 10:10:33 +0000",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+            "description": "<p>Article URL: <a href=\"https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x\">https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50835970\">https://news.ycombinator.com/item?id=50835970</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+            "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+            "published": "Thu, 10 Dec 2026 10:04:07 +0000",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Apple tests locking iPhone apps over missed device payments",
+            "description": "<p>Article URL: <a href=\"https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/\">https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50835942\">https://news.ycombinator.com/item?id=50835942</a></p>\n<p>Points: 28</p>\n<p># Comments: 22</p>",
+            "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+            "published": "Thu, 10 Dec 2026 10:00:28 +0000",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Eritrean nationals blocked from visiting UK",
+            "description": "The Home Office said the “unprecedented response” was as a result of the Eritrean government’s refusal to take back criminals and failed asylum seekers.",
+            "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 11:03:01 GMT",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+            "description": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+            "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 05:49:20 GMT",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+            "description": "The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.",
+            "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 10 Dec 2026 11:10:25 GMT",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah calls for day of protest against the government in Lebanon",
+            "description": "This is a breaking news story.",
+            "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 10:56:29 +0000",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+            "description": "The chipmaker&#039;s CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives.",
+            "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 10:35:26 +0000",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "EU states agree deal to fast-track military movement across Europe",
+            "description": "The move to speed up military responses comes amid growing concern over Russian threats to the European continent.",
+            "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
+            "published": "Thu, 10 Dec 2026 10:33:35 +0000",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Bertrand",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+            "published": "2026-12-03T06:00:00Z",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26866",
+            "published": "2026-12-02T08:15:00Z",
+            "fetched": "2026-12-10T14:51:54+03:30"
+        }
+    ]
+}
