@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-11T06:44:40+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+            "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+            "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 00:11:25 GMT",
+            "fetched": "2026-12-11T06:44:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+            "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+            "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 00:12:22 GMT",
+            "fetched": "2026-12-11T06:44:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+            "description": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+            "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 03:02:59 GMT",
+            "fetched": "2026-12-11T06:44:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Netanyahu is out. So what’s next for Palestinians?",
+            "description": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 02:45:56 +0000",
+            "fetched": "2026-12-11T06:44:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+            "description": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 02:23:25 +0000",
+            "fetched": "2026-12-11T06:44:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+            "description": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 02:04:58 +0000",
+            "fetched": "2026-12-11T06:44:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-11T06:44:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-11T06:44:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006",
+            "published": "2026-12-07T09:39:00Z",
+            "fetched": "2026-12-11T06:44:40+03:30"
+        }
+    ]
+}
