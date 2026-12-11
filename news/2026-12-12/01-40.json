@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-12T01:40:14+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Portable Markdown – A PDF Alternative",
+            "description": "<p>Article URL: <a href=\"https://portablemarkdown.com\">https://portablemarkdown.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859578\">https://news.ycombinator.com/item?id=50859578</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://portablemarkdown.com",
+            "published": "Fri, 11 Dec 2026 21:32:56 +0000",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "IBM banning communications about HashiCorp incident",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/GergelyOrosz/status/2131474363119800642\">https://twitter.com/GergelyOrosz/status/2131474363119800642</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50858627\">https://news.ycombinator.com/item?id=50858627</a></p>\n<p>Points: 110</p>\n<p># Comments: 27</p>",
+            "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+            "published": "Fri, 11 Dec 2026 20:17:24 +0000",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+            "description": "<p>Article URL: <a href=\"https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn\">https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50858350\">https://news.ycombinator.com/item?id=50858350</a></p>\n<p>Points: 21</p>\n<p># Comments: 1</p>",
+            "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+            "published": "Fri, 11 Dec 2026 19:56:12 +0000",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+            "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+            "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 22:08:16 GMT",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+            "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+            "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 21:09:39 GMT",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+            "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+            "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 20:56:01 GMT",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+            "description": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 21:26:44 +0000",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+            "description": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 21:15:44 +0000",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Police swarm scene of Milwaukee mosque shooting",
+            "description": "Police are responding to a shooting at a mosque in Milwaukee, in the US state of Wisconsin.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 21:15:32 +0000",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-12T01:40:14+03:30"
+        }
+    ]
+}

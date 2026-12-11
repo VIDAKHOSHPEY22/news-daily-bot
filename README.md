@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-12 00:11:13
+**Last Update:** 2026-12-12 01:40:14
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. GPT-6.3 Astra
+### 1. Portable Markdown – A PDF Alternative
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://openai.com/index/introducing-gpt-6-3-astra/">https://openai.com/index/introducing-gpt-6-3-astra/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50857431">https://news.ycombinator.com/item?id=50857431</a></p>
-<p>Points: 534</p>
-<p># Comments: 274</p>
+<p>Article URL: <a href="https://portablemarkdown.com">https://portablemarkdown.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50859578">https://news.ycombinator.com/item?id=50859578</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://openai.com/index/introducing-gpt-6-3-astra/](https://openai.com/index/introducing-gpt-6-3-astra/)
+🔗 **Read more:** [https://portablemarkdown.com](https://portablemarkdown.com)
 
 ---
 
-### 2. Jank is being renamed to ClojureNative
+### 2. IBM banning communications about HashiCorp incident
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://jank-lang.org/blog/2026-12-11-clojurenative/">https://jank-lang.org/blog/2026-12-11-clojurenative/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50857365">https://news.ycombinator.com/item?id=50857365</a></p>
-<p>Points: 122</p>
-<p># Comments: 15</p>
+<p>Article URL: <a href="https://twitter.com/GergelyOrosz/status/2131474363119800642">https://twitter.com/GergelyOrosz/status/2131474363119800642</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50858627">https://news.ycombinator.com/item?id=50858627</a></p>
+<p>Points: 110</p>
+<p># Comments: 27</p>
 
-🔗 **Read more:** [https://jank-lang.org/blog/2026-12-11-clojurenative/](https://jank-lang.org/blog/2026-12-11-clojurenative/)
+🔗 **Read more:** [https://twitter.com/GergelyOrosz/status/2131474363119800642](https://twitter.com/GergelyOrosz/status/2131474363119800642)
 
 ---
 
-### 3. What insurance claims say about Waymo safety
+### 3. Designing fault-tolerant industrial networks: Lessons learned the hard way
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.swissre.com/reinsurance/insights/waymo-safety.html">https://www.swissre.com/reinsurance/insights/waymo-safety.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50857341">https://news.ycombinator.com/item?id=50857341</a></p>
-<p>Points: 97</p>
-<p># Comments: 60</p>
+<p>Article URL: <a href="https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn">https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50858350">https://news.ycombinator.com/item?id=50858350</a></p>
+<p>Points: 21</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.swissre.com/reinsurance/insights/waymo-safety.html](https://www.swissre.com/reinsurance/insights/waymo-safety.html)
+🔗 **Read more:** [https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn](https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn)
 
 ---
 
-### 4. Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'
+### 4. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
 
 **Source:** BBC
 
@@ -68,19 +81,6 @@
 At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. At scene of Kyiv car bomb attack that killed Ukrainian military chiefs
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ The security researcher at the centre of the breach says he exposed flaws in six
 
 ---
 
-### 7. Police responding to reported shooting at Milwaukee Islamic centre
+### 7. Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-This is a breaking news story.
+US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss)
 
 ---
 
-### 8. Can Gadi Eisenkot deliver political change in Israel?
+### 8. Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-New Israeli prime minister is leading a politically disparate coalition government.
+A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss)
 
 ---
 
-### 9. UK PM Burnham details 54 Man City events after criticism of links to club
+### 9. Police swarm scene of Milwaukee mosque shooting
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club&#039;s owners.
+Police are responding to a shooting at a mosque in Milwaukee, in the US state of Wisconsin.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss)
 
 ---
 
