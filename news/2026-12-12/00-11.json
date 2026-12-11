@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-12T00:11:13+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "GPT-6.3 Astra",
+            "description": "<p>Article URL: <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">https://openai.com/index/introducing-gpt-6-3-astra/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857431\">https://news.ycombinator.com/item?id=50857431</a></p>\n<p>Points: 534</p>\n<p># Comments: 274</p>",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "published": "Fri, 11 Dec 2026 18:57:48 +0000",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Jank is being renamed to ClojureNative",
+            "description": "<p>Article URL: <a href=\"https://jank-lang.org/blog/2026-12-11-clojurenative/\">https://jank-lang.org/blog/2026-12-11-clojurenative/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857365\">https://news.ycombinator.com/item?id=50857365</a></p>\n<p>Points: 122</p>\n<p># Comments: 15</p>",
+            "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+            "published": "Fri, 11 Dec 2026 18:53:40 +0000",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "What insurance claims say about Waymo safety",
+            "description": "<p>Article URL: <a href=\"https://www.swissre.com/reinsurance/insights/waymo-safety.html\">https://www.swissre.com/reinsurance/insights/waymo-safety.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857341\">https://news.ycombinator.com/item?id=50857341</a></p>\n<p>Points: 97</p>\n<p># Comments: 60</p>",
+            "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+            "published": "Fri, 11 Dec 2026 18:51:46 +0000",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+            "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+            "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 18:47:24 GMT",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+            "description": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+            "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 16:43:48 GMT",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+            "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+            "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 17:19:25 GMT",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Police responding to reported shooting at Milwaukee Islamic centre",
+            "description": "This is a breaking news story.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 20:32:00 +0000",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Can Gadi Eisenkot deliver political change in Israel?",
+            "description": "New Israeli prime minister is leading a politically disparate coalition government.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 20:31:19 +0000",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
+            "description": "Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club&#039;s owners.",
+            "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 20:23:05 +0000",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-12T00:11:13+03:30"
+        }
+    ]
+}
