@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-11T08:01:17+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/franzbruckhoff/status/2130839147124519241\">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847856\">https://news.ycombinator.com/item?id=50847856</a></p>\n<p>Points: 123</p>\n<p># Comments: 45</p>",
+            "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+            "published": "Fri, 11 Dec 2026 02:39:54 +0000",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+            "description": "<p>Article URL: <a href=\"https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\">https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847550\">https://news.ycombinator.com/item?id=50847550</a></p>\n<p>Points: 36</p>\n<p># Comments: 34</p>",
+            "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
+            "published": "Fri, 11 Dec 2026 01:58:35 +0000",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pretraining Data Can Play a Large Role in Misalignment",
+            "description": "<p>Article URL: <a href=\"https://alignment.anthropic.com/2026/pretraining-misalignment/\">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847451\">https://news.ycombinator.com/item?id=50847451</a></p>\n<p>Points: 78</p>\n<p># Comments: 45</p>",
+            "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+            "published": "Fri, 11 Dec 2026 01:42:06 +0000",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+            "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+            "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 04:22:31 GMT",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+            "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+            "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 00:12:22 GMT",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+            "description": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+            "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 11 Dec 2026 03:02:59 GMT",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+            "description": "Prime minister wins parliamentary no-confidence vote with the backing of 346 lawmakers.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 03:25:55 +0000",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Netanyahu is out. So what’s next for Palestinians?",
+            "description": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 02:45:56 +0000",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+            "description": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
+            "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+            "published": "Fri, 11 Dec 2026 02:23:25 +0000",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006",
+            "published": "2026-12-07T09:39:00Z",
+            "fetched": "2026-12-11T08:01:17+03:30"
+        }
+    ]
+}

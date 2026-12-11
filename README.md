@@ -1,29 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-11 06:44:40
+**Last Update:** 2026-12-11 08:01:17
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
+### 1. US govt and frontier AI labs plotting to quickly kill off open-weight AI models
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847856">https://news.ycombinator.com/item?id=50847856</a></p>
+<p>Points: 123</p>
+<p># Comments: 45</p>
+
+🔗 **Read more:** [https://twitter.com/franzbruckhoff/status/2130839147124519241](https://twitter.com/franzbruckhoff/status/2130839147124519241)
+
+---
+
+### 2. An Anthropic AI tried to hide its thinking in a made-up language
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained">https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847550">https://news.ycombinator.com/item?id=50847550</a></p>
+<p>Points: 36</p>
+<p># Comments: 34</p>
+
+🔗 **Read more:** [https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained](https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained)
+
+---
+
+### 3. Pretraining Data Can Play a Large Role in Misalignment
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50847451">https://news.ycombinator.com/item?id=50847451</a></p>
+<p>Points: 78</p>
+<p># Comments: 45</p>
+
+🔗 **Read more:** [https://alignment.anthropic.com/2026/pretraining-misalignment/](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+
+---
+
+### 4. Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister.
+The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Gadi Eisenkot is Israel's new PM – how could it change the country?
+### 5. Gadi Eisenkot is Israel's new PM – how could it change the country?
 
 **Source:** BBC
 
@@ -36,7 +84,7 @@ The former military chief has led the most diverse coalition in Israel's history
 
 ---
 
-### 3. Government investigating breach appearing to expose royals and ex-PMs' passports
+### 6. Government investigating breach appearing to expose royals and ex-PMs' passports
 
 **Source:** BBC
 
@@ -49,7 +97,20 @@ The security researcher at the centre of the breach has shared redacted document
 
 ---
 
-### 4. Netanyahu is out. So what’s next for Palestinians?
+### 7. Thai PM Anutin Charnvirakul survives no-confidence vote
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Prime minister wins parliamentary no-confidence vote with the backing of 346 lawmakers.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss)
+
+---
+
+### 8. Netanyahu is out. So what’s next for Palestinians?
 
 **Source:** Al Jazeera
 
@@ -62,7 +123,7 @@ Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Coul
 
 ---
 
-### 5. Salman Rushdi attacker gets 10 more years for aiding Hezbollah
+### 9. Salman Rushdi attacker gets 10 more years for aiding Hezbollah
 
 **Source:** Al Jazeera
 
@@ -75,20 +136,7 @@ Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated t
 
 ---
 
-### 6. US, South Korea agree to resume nuclear submarine and fuel talks
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss)
-
----
-
-### 7. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
+### 10. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 8. Tropical Cyclone Kaani
+### 11. Tropical Cyclone Kaani
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Severe Storms
 
 ---
 
-### 9. Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas
+### 12. Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas
 
 **Source:** NASA
 
