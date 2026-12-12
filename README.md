@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-12 14:27:25
+**Last Update:** 2026-12-12 15:23:17
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage
+### 1. Around 700 injured, others killed in Serbian defence facility blast
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/">https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864556">https://news.ycombinator.com/item?id=50864556</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/](https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/)
+
+---
+
+### 2. LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864368">https://news.ycombinator.com/item?id=50864368</a></p>
-<p>Points: 6</p>
-<p># Comments: 1</p>
+<p>Points: 13</p>
+<p># Comments: 4</p>
 
 🔗 **Read more:** [https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
 
 ---
 
-### 2. One-shot fifteen minute game creation as an AI benchmark
+### 3. One-shot fifteen minute game creation as an AI benchmark
 
 **Source:** Hacker News
 
@@ -36,30 +52,14 @@
 <p>Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day.<p>Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model and avoid benchmaxxing. Some rules:<p>* Bounded budget, e.g. 15 minutes<p>* Must be purely procedural, i.e. no imagegen nor pre-defined assets<p>* Single prompt, single shot, no follow-ups<p>* No external libraries nor dependencies<p>* No skills nor MCPs except the tools that the model/harness needs to test the game (these can be held fixed and specified in advance)<p>* Some kind of a simple evaluation metric such as "how far off from AAA title it is"<p>On that point I feel procedural generation of media, like games and videos has come a long way just in the past 6 months.<p>[1] https://acatovic.github.io/wickfall/<p>[2] https://x.com/xikhar/status/2127443467651747840</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864361">https://news.ycombinator.com/item?id=50864361</a></p>
-<p>Points: 9</p>
-<p># Comments: 0</p>
+<p>Points: 16</p>
+<p># Comments: 1</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=50864361](https://news.ycombinator.com/item?id=50864361)
 
 ---
 
-### 3. Humans Have Rights. Machines Do Not
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://spectrum.ieee.org/human-vs-machine-rights">https://spectrum.ieee.org/human-vs-machine-rights</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50863491">https://news.ycombinator.com/item?id=50863491</a></p>
-<p>Points: 148</p>
-<p># Comments: 115</p>
-
-🔗 **Read more:** [https://spectrum.ieee.org/human-vs-machine-rights](https://spectrum.ieee.org/human-vs-machine-rights)
-
----
-
-### 4. 'It's a catastrophe': Moment blast rips through Serbia explosives factory
+### 4. Moment blast rips through Serbia explosives factory
 
 **Source:** BBC
 
@@ -98,42 +98,42 @@ Anthony Joshua and Tyson Fury brought the curtain down on a golden era of Britis
 
 ---
 
-### 7. David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’
+### 7. Catalan separatist Puigdemont returns to Spain after nine years of exile
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Police officials have called the shooting a &#039;targeted attack&#039; on the Muslim community in the US state of Wisconsin.
+Puigdemont, who fled to Belgium in 2017 to avoid arrest, has returned after amnesty decision by Supreme Court.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss)
 
 ---
 
-### 8. Milwaukee mosque shooting: Did right-wing rhetoric drive hate?
+### 8. ‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.
+The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss)
 
 ---
 
-### 9. Pregnant woman and husband among five killed in Israeli attacks on Gaza
+### 9. Mourners pay tribute to Punch the lonely monkey in Japan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli attacks on the enclave continue on second day of Eisenkot taking power.
+The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss)
 
 ---
 
