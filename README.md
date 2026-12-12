@@ -1,138 +1,139 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-12 01:40:14
+**Last Update:** 2026-12-12 14:27:25
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Portable Markdown – A PDF Alternative
+### 1. LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://portablemarkdown.com">https://portablemarkdown.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50859578">https://news.ycombinator.com/item?id=50859578</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://portablemarkdown.com](https://portablemarkdown.com)
-
----
-
-### 2. IBM banning communications about HashiCorp incident
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://twitter.com/GergelyOrosz/status/2131474363119800642">https://twitter.com/GergelyOrosz/status/2131474363119800642</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50858627">https://news.ycombinator.com/item?id=50858627</a></p>
-<p>Points: 110</p>
-<p># Comments: 27</p>
-
-🔗 **Read more:** [https://twitter.com/GergelyOrosz/status/2131474363119800642](https://twitter.com/GergelyOrosz/status/2131474363119800642)
-
----
-
-### 3. Designing fault-tolerant industrial networks: Lessons learned the hard way
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn">https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50858350">https://news.ycombinator.com/item?id=50858350</a></p>
-<p>Points: 21</p>
+<p>Article URL: <a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864368">https://news.ycombinator.com/item?id=50864368</a></p>
+<p>Points: 6</p>
 <p># Comments: 1</p>
 
-🔗 **Read more:** [https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn](https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn)
+🔗 **Read more:** [https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
 
 ---
 
-### 4. Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires
+### 2. One-shot fifteen minute game creation as an AI benchmark
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day.<p>Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model and avoid benchmaxxing. Some rules:<p>* Bounded budget, e.g. 15 minutes<p>* Must be purely procedural, i.e. no imagegen nor pre-defined assets<p>* Single prompt, single shot, no follow-ups<p>* No external libraries nor dependencies<p>* No skills nor MCPs except the tools that the model/harness needs to test the game (these can be held fixed and specified in advance)<p>* Some kind of a simple evaluation metric such as "how far off from AAA title it is"<p>On that point I feel procedural generation of media, like games and videos has come a long way just in the past 6 months.<p>[1] https://acatovic.github.io/wickfall/<p>[2] https://x.com/xikhar/status/2127443467651747840</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50864361">https://news.ycombinator.com/item?id=50864361</a></p>
+<p>Points: 9</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50864361](https://news.ycombinator.com/item?id=50864361)
+
+---
+
+### 3. Humans Have Rights. Machines Do Not
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://spectrum.ieee.org/human-vs-machine-rights">https://spectrum.ieee.org/human-vs-machine-rights</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50863491">https://news.ycombinator.com/item?id=50863491</a></p>
+<p>Points: 148</p>
+<p># Comments: 115</p>
+
+🔗 **Read more:** [https://spectrum.ieee.org/human-vs-machine-rights](https://spectrum.ieee.org/human-vs-machine-rights)
+
+---
+
+### 4. 'It's a catastrophe': Moment blast rips through Serbia explosives factory
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
+A number of people are dead and hundreds injured, local officials say.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine
+### 5. Burnham insists 10-year-plan will show he can face up to decisions
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv
+The prime minister is due to set out his long-term vision for the country next week.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Harry, Meghan and ex-PMs' passports appear to have been exposed in breach
+### 6. Fury and Joshua - the end of an era, but not the farewell boxing wanted
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.
+Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire
+### 7. David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.
+Police officials have called the shooting a &#039;targeted attack&#039; on the Muslim community in the US state of Wisconsin.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss](https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss)
 
 ---
 
-### 8. Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia
+### 8. Milwaukee mosque shooting: Did right-wing rhetoric drive hate?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.
+Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss)
 
 ---
 
-### 9. Police swarm scene of Milwaukee mosque shooting
+### 9. Pregnant woman and husband among five killed in Israeli attacks on Gaza
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Police are responding to a shooting at a mosque in Milwaukee, in the US state of Wisconsin.
+Israeli attacks on the enclave continue on second day of Eisenkot taking power.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss](https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss)
 
 ---
 

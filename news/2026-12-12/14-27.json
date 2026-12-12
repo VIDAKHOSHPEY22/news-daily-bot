@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-12T14:27:25+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+            "description": "<p>Article URL: <a href=\"https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/\">https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50864368\">https://news.ycombinator.com/item?id=50864368</a></p>\n<p>Points: 6</p>\n<p># Comments: 1</p>",
+            "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+            "published": "Sat, 12 Dec 2026 10:20:18 +0000",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "One-shot fifteen minute game creation as an AI benchmark",
+            "description": "<p>Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day.<p>Simon Willison started this with pelicans, but I thought this would be a great way to benchmark an AI model and avoid benchmaxxing. Some rules:<p>* Bounded budget, e.g. 15 minutes<p>* Must be purely procedural, i.e. no imagegen nor pre-defined assets<p>* Single prompt, single shot, no follow-ups<p>* No external libraries nor dependencies<p>* No skills nor MCPs except the tools that the model/harness needs to test the game (these can be held fixed and specified in advance)<p>* Some kind of a simple evaluation metric such as \"how far off from AAA title it is\"<p>On that point I feel procedural generation of media, like games and videos has come a long way just in the past 6 months.<p>[1] https://acatovic.github.io/wickfall/<p>[2] https://x.com/xikhar/status/2127443467651747840</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50864361\">https://news.ycombinator.com/item?id=50864361</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
+            "url": "https://news.ycombinator.com/item?id=50864361",
+            "published": "Sat, 12 Dec 2026 10:19:00 +0000",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Humans Have Rights. Machines Do Not",
+            "description": "<p>Article URL: <a href=\"https://spectrum.ieee.org/human-vs-machine-rights\">https://spectrum.ieee.org/human-vs-machine-rights</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50863491\">https://news.ycombinator.com/item?id=50863491</a></p>\n<p>Points: 148</p>\n<p># Comments: 115</p>",
+            "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+            "published": "Sat, 12 Dec 2026 07:46:51 +0000",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+            "description": "A number of people are dead and hundreds injured, local officials say.",
+            "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 12 Dec 2026 09:30:13 GMT",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+            "description": "The prime minister is due to set out his long-term vision for the country next week.",
+            "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 12 Dec 2026 06:00:06 GMT",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+            "description": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.",
+            "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 12 Dec 2026 06:21:30 GMT",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+            "description": "Police officials have called the shooting a &#039;targeted attack&#039; on the Muslim community in the US state of Wisconsin.",
+            "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
+            "published": "Sat, 12 Dec 2026 10:42:58 +0000",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+            "description": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
+            "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
+            "published": "Sat, 12 Dec 2026 10:40:43 +0000",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+            "description": "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+            "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+            "published": "Sat, 12 Dec 2026 10:02:37 +0000",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-12T14:27:25+03:30"
+        }
+    ]
+}
