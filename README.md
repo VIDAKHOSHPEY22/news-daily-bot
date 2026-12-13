@@ -1,64 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 20:52:24
+**Last Update:** 2026-12-13 23:36:31
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. First Steps on a New Server
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50876802">https://news.ycombinator.com/item?id=50876802</a></p>
-<p>Points: 158</p>
-<p># Comments: 84</p>
-
-🔗 **Read more:** [https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
-
----
-
-### 2. Deterministic BitTorrent Infohashes for Open-Weight Models
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50876782">https://news.ycombinator.com/item?id=50876782</a></p>
-<p>Points: 59</p>
-<p># Comments: 17</p>
-
-🔗 **Read more:** [https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
-
----
-
-### 3. A list of 300+ Android phones running iOS 16.7 to iOS 27
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://hackios.appaiproxy.com/">https://hackios.appaiproxy.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50876712">https://news.ycombinator.com/item?id=50876712</a></p>
-<p>Points: 26</p>
-<p># Comments: 11</p>
-
-🔗 **Read more:** [https://hackios.appaiproxy.com/](https://hackios.appaiproxy.com/)
-
----
-
-### 4. Widespread damage seen in town of Baric after factory explosion
+### 1. Widespread damage seen in town of Baric after factory explosion
 
 **Source:** BBC
 
@@ -71,72 +23,72 @@ Europe correspondent Nick Beake reports from inside Baric a day after a deadly b
 
 ---
 
-### 5. Buckingham Palace issued warning over Andrew bankers’ North Korea links
+### 2. Burnham to stay in room if Putin joins G20 via video
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
+The prime minister tells reporters he will stay in meetings to "call out" Russia's invasion of Ukraine.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Merit in BBC being funded by everyone but council tax idea 'not great', director general says
+### 3. Kane wins BBC Sports Personality of the Year 2026
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
+England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Somalia relaunches national airline after 35-year absence from the skies
+### 4. Egypt releases two of six detained Matsadaash journalists
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.
+The trial for the six journalists was postponed to December 27, as they face maximum sentences of life imprisonment.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss)
 
 ---
 
-### 8. India and Canada strike landmark trade deal after years of tensions
+### 5. Prva Iskra explosives factory blast: What drives Serbia’s arms trade?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.
+At least 13 died in blasts at a plant near Belgrade. Here is what we know, and why Serbia makes so many weapons.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss)
 
 ---
 
-### 9. France’s Greens vote to back Melenchon for president
+### 6. Rebranding Israel: The myth of ‘moderate’ Eisenkot
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.
+Incoming Prime Minister Gadi Eisenkot is being cast as Israel&#039;s redemption.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss](https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss)
 
 ---
 
-### 10. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
+### 7. Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Tropical Cyclone Kaani
+### 8. Tropical Cyclone Kaani
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Severe Storms
 
 ---
 
-### 12. Karangtang Volcano, Indonesia
+### 9. Karangtang Volcano, Indonesia
 
 **Source:** NASA
 
