@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 08:13:30
+**Last Update:** 2026-12-13 20:52:24
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Unblockable Communication with Gravity [pdf]
+### 1. First Steps on a New Server
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arxiv.org/abs/2511.16710">https://arxiv.org/abs/2511.16710</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50872467">https://news.ycombinator.com/item?id=50872467</a></p>
-<p>Points: 7</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50876802">https://news.ycombinator.com/item?id=50876802</a></p>
+<p>Points: 158</p>
+<p># Comments: 84</p>
 
-🔗 **Read more:** [https://arxiv.org/abs/2511.16710](https://arxiv.org/abs/2511.16710)
+🔗 **Read more:** [https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
 
 ---
 
-### 2. Where does P-256 live in a passport?
+### 2. Deterministic BitTorrent Infohashes for Open-Weight Models
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/">https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50872367">https://news.ycombinator.com/item?id=50872367</a></p>
-<p>Points: 10</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50876782">https://news.ycombinator.com/item?id=50876782</a></p>
+<p>Points: 59</p>
+<p># Comments: 17</p>
 
-🔗 **Read more:** [https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/)
+🔗 **Read more:** [https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
 
 ---
 
-### 3. Seagate has sold out all of next years HDD supply, raising prices to test demand
+### 3. A list of 300+ Android phones running iOS 16.7 to iOS 27
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage">https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50871734">https://news.ycombinator.com/item?id=50871734</a></p>
-<p>Points: 99</p>
-<p># Comments: 62</p>
+<p>Article URL: <a href="https://hackios.appaiproxy.com/">https://hackios.appaiproxy.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50876712">https://news.ycombinator.com/item?id=50876712</a></p>
+<p>Points: 26</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
+🔗 **Read more:** [https://hackios.appaiproxy.com/](https://hackios.appaiproxy.com/)
 
 ---
 
-### 4. Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700
+### 4. Widespread damage seen in town of Baric after factory explosion
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
+Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Burnham says plan will address 'social vandalism' of austerity
+### 5. Buckingham Palace issued warning over Andrew bankers’ North Korea links
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
+The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
+### 6. Merit in BBC being funded by everyone but council tax idea 'not great', director general says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.
+The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. South Africa probing teen’s flight to Hong Kong without documents check
+### 7. Somalia relaunches national airline after 35-year absence from the skies
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Authorities say the 16-year-old skipped the check-in and boarding processes for the flight from Johannesburg.
+Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss)
 
 ---
 
-### 8. Haiti evacuates thousands from city near capital as forces battle gangs
+### 8. India and Canada strike landmark trade deal after years of tensions
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The mass exodus begins days after troops from El Salvador landed in Carrefour to oust gangs controlling the city.
+India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss)
 
 ---
 
-### 9. Trump says Milwaukee mosque shooting ‘terrible thing’
+### 9. France’s Greens vote to back Melenchon for president
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.
+Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss)
 
 ---
 
