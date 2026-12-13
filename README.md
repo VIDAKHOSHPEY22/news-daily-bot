@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 06:13:57
+**Last Update:** 2026-12-13 08:13:30
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Seagate has sold out all of next years HDD supply, raising prices to test demand
+### 1. Unblockable Communication with Gravity [pdf]
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://arxiv.org/abs/2511.16710">https://arxiv.org/abs/2511.16710</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50872467">https://news.ycombinator.com/item?id=50872467</a></p>
+<p>Points: 7</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://arxiv.org/abs/2511.16710](https://arxiv.org/abs/2511.16710)
+
+---
+
+### 2. Where does P-256 live in a passport?
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/">https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50872367">https://news.ycombinator.com/item?id=50872367</a></p>
+<p>Points: 10</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/)
+
+---
+
+### 3. Seagate has sold out all of next years HDD supply, raising prices to test demand
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage">https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50871734">https://news.ycombinator.com/item?id=50871734</a></p>
-<p>Points: 41</p>
-<p># Comments: 21</p>
+<p>Points: 99</p>
+<p># Comments: 62</p>
 
 🔗 **Read more:** [https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
-
----
-
-### 2. S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/">https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50871717">https://news.ycombinator.com/item?id=50871717</a></p>
-<p>Points: 15</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/)
-
----
-
-### 3. Installing PWA just became way easier
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/">https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50871407">https://news.ycombinator.com/item?id=50871407</a></p>
-<p>Points: 63</p>
-<p># Comments: 10</p>
-
-🔗 **Read more:** [https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
 
 ---
 
@@ -71,7 +71,20 @@ The country's Seismological Survey says it recorded more than 10 detonations wit
 
 ---
 
-### 5. A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
+### 5. Burnham says plan will address 'social vandalism' of austerity
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ Museums have changed over the last 20 years, with an arguably greater focus on p
 
 ---
 
-### 6. Lacey Turner forced to withdraw from Strictly after injury
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Thousands rally across US in honor of slain Chinese immigrant Jacky Liang
+### 7. South Africa probing teen’s flight to Hong Kong without documents check
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Attendees demand accountability for Jacky Liang Jiecai&#039;s attackers and reforms to better protect immigrant families.
+Authorities say the 16-year-old skipped the check-in and boarding processes for the flight from Johannesburg.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss)
 
 ---
 
-### 8. Nearly 1,000 Santas take over London streets for charity ride
+### 8. Haiti evacuates thousands from city near capital as forces battle gangs
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Nearly 1,000 people dressed as Santa Claus took to the streets of central London for a festive charity ride.
+The mass exodus begins days after troops from El Salvador landed in Carrefour to oust gangs controlling the city.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss)
 
 ---
 
-### 9. Kick bans violent extremism, so how was a mosque attack livestreamed?
+### 9. Trump says Milwaukee mosque shooting ‘terrible thing’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A gunman livestreamed a deadly attack on a Milwaukee mosque despite Kick’s ban on violent extremism.
+Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss)
 
 ---
 

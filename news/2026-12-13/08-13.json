@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-13T08:13:30+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Unblockable Communication with Gravity [pdf]",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2511.16710\">https://arxiv.org/abs/2511.16710</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872467\">https://news.ycombinator.com/item?id=50872467</a></p>\n<p>Points: 7</p>\n<p># Comments: 2</p>",
+            "url": "https://arxiv.org/abs/2511.16710",
+            "published": "Sun, 13 Dec 2026 03:09:09 +0000",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Where does P-256 live in a passport?",
+            "description": "<p>Article URL: <a href=\"https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/\">https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872367\">https://news.ycombinator.com/item?id=50872367</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
+            "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+            "published": "Sun, 13 Dec 2026 02:51:43 +0000",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+            "description": "<p>Article URL: <a href=\"https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage\">https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50871734\">https://news.ycombinator.com/item?id=50871734</a></p>\n<p>Points: 99</p>\n<p># Comments: 62</p>",
+            "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+            "published": "Sun, 13 Dec 2026 01:05:38 +0000",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+            "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+            "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 13 Dec 2026 02:09:38 GMT",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham says plan will address 'social vandalism' of austerity",
+            "description": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece.",
+            "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 13 Dec 2026 03:07:27 GMT",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+            "description": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+            "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 13 Dec 2026 00:03:30 GMT",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+            "description": "Authorities say the 16-year-old skipped the check-in and boarding processes for the flight from Johannesburg.",
+            "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+            "published": "Sun, 13 Dec 2026 04:37:08 +0000",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+            "description": "The mass exodus begins days after troops from El Salvador landed in Carrefour to oust gangs controlling the city.",
+            "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+            "published": "Sun, 13 Dec 2026 04:18:59 +0000",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
+            "description": "Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.",
+            "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
+            "published": "Sun, 13 Dec 2026 03:25:20 +0000",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-13T08:13:30+03:30"
+        }
+    ]
+}
