@@ -1,90 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-13 23:36:31
+**Last Update:** 2026-12-14 11:09:48
 
 **Total News:** 9
 
-**Sources:** Al Jazeera, NASA, BBC
+**Sources:** NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Widespread damage seen in town of Baric after factory explosion
+### 1. Woman raped by strangers after husband drugged her tells BBC it could happen to anyone
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.
+In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been "happy".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 2. Burnham to stay in room if Putin joins G20 via video
+### 2. Watch Joanne Young in BBC interview: 'I could have died'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister tells reporters he will stay in meetings to "call out" Russia's invasion of Ukraine.
+The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her "could happen to anybody".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 3. Burnham will call out Putin if he joins G20 via video
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. Kane wins BBC Sports Personality of the Year 2026
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.
-
-🔗 **Read more:** [https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 4. Egypt releases two of six detained Matsadaash journalists
+### 4. ‘No personal remarks’: India’s cricket board warns after Gambhir outburst
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The trial for the six journalists was postponed to December 27, as they face maximum sentences of life imprisonment.
+BCCI sets out media guidelines for players and officials after Gautam Gambhir&#039;s attack on critics at news conference.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss)
 
 ---
 
-### 5. Prva Iskra explosives factory blast: What drives Serbia’s arms trade?
+### 5. Nithya Raman sworn in as Los Angeles mayor
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At least 13 died in blasts at a plant near Belgrade. Here is what we know, and why Serbia makes so many weapons.
+Raman says the US city is suffering from a &#039;crisis of spirit&#039; and urges residents to &#039;raise your expectations&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss](https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss)
 
 ---
 
-### 6. Rebranding Israel: The myth of ‘moderate’ Eisenkot
+### 6. Search underway for dozens trapped by India mine blast
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Incoming Prime Minister Gadi Eisenkot is being cast as Israel&#039;s redemption.
+At least two workers have died and dozens remain trapped after a coal mine explosion in India&#039;s West Bengal state.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss](https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss)
 
 ---
 

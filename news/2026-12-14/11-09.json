@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-14T11:09:48+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
+            "description": "In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been \"happy\".",
+            "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 06:00:13 GMT",
+            "fetched": "2026-12-14T11:09:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch Joanne Young in BBC interview: 'I could have died'",
+            "description": "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\".",
+            "url": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 06:02:20 GMT",
+            "fetched": "2026-12-14T11:09:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham will call out Putin if he joins G20 via video",
+            "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 01:18:38 GMT",
+            "fetched": "2026-12-14T11:09:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
+            "description": "BCCI sets out media guidelines for players and officials after Gautam Gambhir&#039;s attack on critics at news conference.",
+            "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 06:54:14 +0000",
+            "fetched": "2026-12-14T11:09:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Nithya Raman sworn in as Los Angeles mayor",
+            "description": "Raman says the US city is suffering from a &#039;crisis of spirit&#039; and urges residents to &#039;raise your expectations&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 06:50:00 +0000",
+            "fetched": "2026-12-14T11:09:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Search underway for dozens trapped by India mine blast",
+            "description": "At least two workers have died and dozens remain trapped after a coal mine explosion in India&#039;s West Bengal state.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 06:48:23 +0000",
+            "fetched": "2026-12-14T11:09:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-14T11:09:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-14T11:09:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-14T11:09:48+03:30"
+        }
+    ]
+}
