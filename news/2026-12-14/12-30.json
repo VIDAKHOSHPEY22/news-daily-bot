@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-14T12:30:18+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone",
+            "description": "In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been \"happy\".",
+            "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 06:00:13 GMT",
+            "fetched": "2026-12-14T12:30:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch Joanne Young in BBC interview: 'I could have died'",
+            "description": "The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her \"could happen to anybody\".",
+            "url": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 06:02:20 GMT",
+            "fetched": "2026-12-14T12:30:18+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham will call out Putin if he joins G20 via video",
+            "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 08:13:56 GMT",
+            "fetched": "2026-12-14T12:30:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Can you guess how oil, gold and the dollar moved in 2026?",
+            "description": "Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 08:44:45 +0000",
+            "fetched": "2026-12-14T12:30:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
+            "description": "Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.",
+            "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 08:34:18 +0000",
+            "fetched": "2026-12-14T12:30:18+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+            "description": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
+            "published": "Mon, 14 Dec 2026 07:58:46 +0000",
+            "fetched": "2026-12-14T12:30:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005",
+            "published": "2026-12-08T12:38:00Z",
+            "fetched": "2026-12-14T12:30:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Kaani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+            "published": "2026-12-08T06:00:00Z",
+            "fetched": "2026-12-14T12:30:18+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Karangtang Volcano, Indonesia",
+            "description": "Natural event: Volcanoes",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27010",
+            "published": "2026-12-08T00:00:00Z",
+            "fetched": "2026-12-14T12:30:18+03:30"
+        }
+    ]
+}

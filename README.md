@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-14 11:09:48
+**Last Update:** 2026-12-14 12:30:18
 
 **Total News:** 9
 
-**Sources:** NASA, BBC, Al Jazeera
+**Sources:** BBC, Al Jazeera, NASA
 
 ---
 
@@ -49,42 +49,42 @@ The prime minister says he will demand an immediate ceasefire in Ukraine in any 
 
 ---
 
-### 4. ‘No personal remarks’: India’s cricket board warns after Gambhir outburst
+### 4. Can you guess how oil, gold and the dollar moved in 2026?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-BCCI sets out media guidelines for players and officials after Gautam Gambhir&#039;s attack on critics at news conference.
+Economists predicted cheap oil, cooling inflation and rate cuts, but the US-Israel war on Iran delivered the opposite.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss)
 
 ---
 
-### 5. Nithya Raman sworn in as Los Angeles mayor
+### 5. Even the dead are not safe from settlers as Palestinian cemeteries attacked
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Raman says the US city is suffering from a &#039;crisis of spirit&#039; and urges residents to &#039;raise your expectations&#039;.
+Settlers are attacking Palestinian graves and cemeteries in the occupied West Bank.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss](https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss)
 
 ---
 
-### 6. Search underway for dozens trapped by India mine blast
+### 6. World chess champion Sindarov given a grand welcome back in Uzbekistan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At least two workers have died and dozens remain trapped after a coal mine explosion in India&#039;s West Bengal state.
+After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss)
 
 ---
 
