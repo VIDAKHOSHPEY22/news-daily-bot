@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-15T10:21:17+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+            "description": "<p>Article URL: <a href=\"https://blog.cloudflare.com/programmable-flow-protection-ga/\">https://blog.cloudflare.com/programmable-flow-protection-ga/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50900996\">https://news.ycombinator.com/item?id=50900996</a></p>\n<p>Points: 13</p>\n<p># Comments: 1</p>",
+            "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+            "published": "Tue, 15 Dec 2026 04:34:04 +0000",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+            "description": "<p>Article URL: <a href=\"https://taggart-tech.com/edge/\">https://taggart-tech.com/edge/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899866\">https://news.ycombinator.com/item?id=50899866</a></p>\n<p>Points: 61</p>\n<p># Comments: 21</p>",
+            "url": "https://taggart-tech.com/edge/",
+            "published": "Tue, 15 Dec 2026 01:44:10 +0000",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Haiku Activity and Contract Report, November 2026",
+            "description": "<p>Article URL: <a href=\"https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026\">https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899849\">https://news.ycombinator.com/item?id=50899849</a></p>\n<p>Points: 59</p>\n<p># Comments: 24</p>",
+            "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+            "published": "Tue, 15 Dec 2026 01:41:33 +0000",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+            "description": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+            "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 04:15:13 GMT",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+            "description": "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.",
+            "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 05:50:23 GMT",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Social care failings in England enough to make blood boil, says government review",
+            "description": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
+            "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 00:41:44 GMT",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Mamdani vows justice after not guilty plea in subway killing",
+            "description": "New York Mayor Zohran Mamdani has pledged to pursue justice for the Chinese migrant who was beaten to death on a subway.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 06:25:39 +0000",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+            "description": "Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 06:15:15 +0000",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Legendary investor Warren Buffett’s will revealed",
+            "description": "American billionaire leaves $160m to his wife and children and bequeaths most of his fortune to charity.",
+            "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 05:58:40 +0000",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-15T10:21:17+03:30"
+        }
+    ]
+}

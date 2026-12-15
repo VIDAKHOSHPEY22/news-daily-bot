@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-15 08:24:14
+**Last Update:** 2026-12-15 10:21:17
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Kill Your Darlings: Your Network Edge Needs to Go
+### 1. Programmable Flow Protection: Filtering custom UDP traffic with verified C
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.cloudflare.com/programmable-flow-protection-ga/">https://blog.cloudflare.com/programmable-flow-protection-ga/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50900996">https://news.ycombinator.com/item?id=50900996</a></p>
+<p>Points: 13</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://blog.cloudflare.com/programmable-flow-protection-ga/](https://blog.cloudflare.com/programmable-flow-protection-ga/)
+
+---
+
+### 2. Kill Your Darlings: Your Network Edge Needs to Go
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://taggart-tech.com/edge/">https://taggart-tech.com/edge/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50899866">https://news.ycombinator.com/item?id=50899866</a></p>
-<p>Points: 43</p>
-<p># Comments: 9</p>
+<p>Points: 61</p>
+<p># Comments: 21</p>
 
 🔗 **Read more:** [https://taggart-tech.com/edge/](https://taggart-tech.com/edge/)
 
 ---
 
-### 2. Haiku Activity and Contract Report, November 2026
+### 3. Haiku Activity and Contract Report, November 2026
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026">https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50899849">https://news.ycombinator.com/item?id=50899849</a></p>
-<p>Points: 46</p>
-<p># Comments: 12</p>
+<p>Points: 59</p>
+<p># Comments: 24</p>
 
 🔗 **Read more:** [https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
-
----
-
-### 3. Brazil's Nubank will provide an MCP server for AI agents
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://nu-mcp.nubank.com.br/?lang=en">https://nu-mcp.nubank.com.br/?lang=en</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50899739">https://news.ycombinator.com/item?id=50899739</a></p>
-<p>Points: 12</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://nu-mcp.nubank.com.br/?lang=en](https://nu-mcp.nubank.com.br/?lang=en)
 
 ---
 
@@ -71,16 +71,16 @@ Tuesday is the final day of talks in Miami before the G20 presidency is handed t
 
 ---
 
-### 5. Diplomacy and Trump branding collide at G20 summit
+### 5. Chris Mason: Burnham and Johnson in row over UK's position on Ukraine
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.
+A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ Interim report from Casey Commission reveals devastating failures in England's c
 
 ---
 
-### 7. Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave
+### 7. Mamdani vows justice after not guilty plea in subway killing
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-De la Espriella fulfils a campaign promise to cut ties with Cuba and Nicaragua as he expels their diplomats.
+New York Mayor Zohran Mamdani has pledged to pursue justice for the Chinese migrant who was beaten to death on a subway.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss)
 
 ---
 
-### 8. 91-year-old Greek woman evicted from Athens home by Israeli owner
+### 8. Colombia severs diplomatic ties with Cuba and Nicaragua
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The eviction of a 91-year-old woman from her Athens home has sparked outrage in Greece.
+Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss)
 
 ---
 
-### 9. Israeli forces arrest Al Jazeera correspondent in occupied West Bank
+### 9. Legendary investor Warren Buffett’s will revealed
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Laith Jaar&#039;s arrest took place at his home northeast of Tulkarem.
+American billionaire leaves $160m to his wife and children and bequeaths most of his fortune to charity.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss)
 
 ---
 
