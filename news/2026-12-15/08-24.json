@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-15T08:24:14+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+            "description": "<p>Article URL: <a href=\"https://taggart-tech.com/edge/\">https://taggart-tech.com/edge/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899866\">https://news.ycombinator.com/item?id=50899866</a></p>\n<p>Points: 43</p>\n<p># Comments: 9</p>",
+            "url": "https://taggart-tech.com/edge/",
+            "published": "Tue, 15 Dec 2026 01:44:10 +0000",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Haiku Activity and Contract Report, November 2026",
+            "description": "<p>Article URL: <a href=\"https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026\">https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899849\">https://news.ycombinator.com/item?id=50899849</a></p>\n<p>Points: 46</p>\n<p># Comments: 12</p>",
+            "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+            "published": "Tue, 15 Dec 2026 01:41:33 +0000",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Brazil's Nubank will provide an MCP server for AI agents",
+            "description": "<p>Article URL: <a href=\"https://nu-mcp.nubank.com.br/?lang=en\">https://nu-mcp.nubank.com.br/?lang=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899739\">https://news.ycombinator.com/item?id=50899739</a></p>\n<p>Points: 12</p>\n<p># Comments: 1</p>",
+            "url": "https://nu-mcp.nubank.com.br/?lang=en",
+            "published": "Tue, 15 Dec 2026 01:24:02 +0000",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+            "description": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+            "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 04:15:13 GMT",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Diplomacy and Trump branding collide at G20 summit",
+            "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+            "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 14 Dec 2026 21:38:18 GMT",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Social care failings in England enough to make blood boil, says government review",
+            "description": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
+            "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 00:41:44 GMT",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+            "description": "De la Espriella fulfils a campaign promise to cut ties with Cuba and Nicaragua as he expels their diplomats.",
+            "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 04:33:19 +0000",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "91-year-old Greek woman evicted from Athens home by Israeli owner",
+            "description": "The eviction of a 91-year-old woman from her Athens home has sparked outrage in Greece.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 04:26:05 +0000",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+            "description": "Laith Jaar&#039;s arrest took place at his home northeast of Tulkarem.",
+            "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
+            "published": "Tue, 15 Dec 2026 04:05:36 +0000",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-15T08:24:14+03:30"
+        }
+    ]
+}
