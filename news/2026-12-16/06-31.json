@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-16T06:31:01+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Way faster lossless compression with LLMs",
+            "description": "<p>Article URL: <a href=\"https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/\">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913660\">https://news.ycombinator.com/item?id=50913660</a></p>\n<p>Points: 19</p>\n<p># Comments: 4</p>",
+            "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+            "published": "Wed, 16 Dec 2026 01:42:12 +0000",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+            "description": "<p>Article URL: <a href=\"https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/\">https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913292\">https://news.ycombinator.com/item?id=50913292</a></p>\n<p>Points: 32</p>\n<p># Comments: 30</p>",
+            "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+            "published": "Wed, 16 Dec 2026 01:02:34 +0000",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "We call upon Congress to protect open source and open-weight A.I.",
+            "description": "<p><a href=\"https://web.archive.org/web/20261216004833/https://openintelligence.foundation/protect-open-models/\" rel=\"nofollow\">https://web.archive.org/web/20261216004833/https://openintel...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50913048\">https://news.ycombinator.com/item?id=50913048</a></p>\n<p>Points: 338</p>\n<p># Comments: 154</p>",
+            "url": "https://openintelligence.foundation/protect-open-models/",
+            "published": "Wed, 16 Dec 2026 00:36:57 +0000",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+            "description": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 22:00:03 GMT",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+            "description": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 22:17:57 GMT",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump closes G20 summit by defending relationship with Putin",
+            "description": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+            "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 02:34:59 GMT",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+            "description": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 02:09:22 +0000",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
+            "description": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 02:07:14 +0000",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+            "description": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 01:56:16 +0000",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-16T06:31:01+03:30"
+        }
+    ]
+}

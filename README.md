@@ -1,16 +1,65 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 04:30:00
+**Last Update:** 2026-12-16 06:31:01
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, NASA, BBC
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
+### 1. Way faster lossless compression with LLMs
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913660">https://news.ycombinator.com/item?id=50913660</a></p>
+<p>Points: 19</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
+
+---
+
+### 2. Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/">https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913292">https://news.ycombinator.com/item?id=50913292</a></p>
+<p>Points: 32</p>
+<p># Comments: 30</p>
+
+🔗 **Read more:** [https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
+
+---
+
+### 3. We call upon Congress to protect open source and open-weight A.I.
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p><a href="https://web.archive.org/web/20261216004833/https://openintelligence.foundation/protect-open-models/" rel="nofollow">https://web.archive.org/web/20261216004833/https://openintel...</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913048">https://news.ycombinator.com/item?id=50913048</a></p>
+<p>Points: 338</p>
+<p># Comments: 154</p>
+
+🔗 **Read more:** [https://openintelligence.foundation/protect-open-models/](https://openintelligence.foundation/protect-open-models/)
+
+---
+
+### 4. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
 
 **Source:** BBC
 
@@ -23,7 +72,7 @@ The women accuse the billionaire businessman of sexual abuse and predatory behav
 
 ---
 
-### 2. No 10 launches inquiry after leak of UK ambassador's Trump memo
+### 5. No 10 launches inquiry after leak of UK ambassador's Trump memo
 
 **Source:** BBC
 
@@ -36,59 +85,59 @@ The Times has reported details of a memo sent to Prime Minister Andy Burnham by 
 
 ---
 
-### 3. Mother of Henry Nowak's killer to be deported on 9 January
+### 6. Trump closes G20 summit by defending relationship with Putin
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
+The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Former Spanish interior minister sentenced to 12 years in corruption case
+### 7. Deadly Russian air strikes hit Kyiv amid prisoner exchange
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, a cover-up and embezzling public funds.
+Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss)
 
 ---
 
-### 5. How is Sudan’s war testing regional alliances?
+### 8. Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.
+Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss)
 
 ---
 
-### 6. Apartment evictions spark violent clashes in Berlin
+### 9. Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.
+The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss)
 
 ---
 
-### 7. Tropical Cyclone Yani
+### 10. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -101,7 +150,7 @@ Natural event: Severe Storms
 
 ---
 
-### 8. Wildfire Marsh 2, Yuma, Arizona
+### 11. Wildfire Marsh 2, Yuma, Arizona
 
 **Source:** NASA
 
@@ -114,7 +163,7 @@ Natural event: Wildfires
 
 ---
 
-### 9. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
 
 **Source:** NASA
 
