@@ -1,65 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 06:31:01
+**Last Update:** 2026-12-16 15:47:26
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Way faster lossless compression with LLMs
+### 1. TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913660">https://news.ycombinator.com/item?id=50913660</a></p>
-<p>Points: 19</p>
+<p>Article URL: <a href="https://www.ycombinator.com/companies/truevault">https://www.ycombinator.com/companies/truevault</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50918333">https://news.ycombinator.com/item?id=50918333</a></p>
+<p>Points: 0</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.ycombinator.com/companies/truevault](https://www.ycombinator.com/companies/truevault)
+
+---
+
+### 2. 10 years after "stop training radiologists", AI fails 81-93% of full CT reports
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/">https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50917761">https://news.ycombinator.com/item?id=50917761</a></p>
+<p>Points: 167</p>
+<p># Comments: 100</p>
+
+🔗 **Read more:** [https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
+
+---
+
+### 3. Pwned Rewind: Your Data Breach History in Review
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/">https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50917420">https://news.ycombinator.com/item?id=50917420</a></p>
+<p>Points: 23</p>
 <p># Comments: 4</p>
 
-🔗 **Read more:** [https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
+🔗 **Read more:** [https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
 
 ---
 
-### 2. Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out
+### 4. Katie Razzall: The new £150 fee for the BBC will be a tough sell
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/">https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913292">https://news.ycombinator.com/item?id=50913292</a></p>
-<p>Points: 32</p>
-<p># Comments: 30</p>
+Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.
 
-🔗 **Read more:** [https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 3. We call upon Congress to protect open source and open-weight A.I.
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p><a href="https://web.archive.org/web/20261216004833/https://openintelligence.foundation/protect-open-models/" rel="nofollow">https://web.archive.org/web/20261216004833/https://openintel...</a></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50913048">https://news.ycombinator.com/item?id=50913048</a></p>
-<p>Points: 338</p>
-<p># Comments: 154</p>
-
-🔗 **Read more:** [https://openintelligence.foundation/protect-open-models/](https://openintelligence.foundation/protect-open-models/)
-
----
-
-### 4. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
+### 5. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
 
 **Source:** BBC
 
@@ -72,68 +84,55 @@ The women accuse the billionaire businessman of sexual abuse and predatory behav
 
 ---
 
-### 5. No 10 launches inquiry after leak of UK ambassador's Trump memo
+### 6. UK inflation rate holds steady as cheaper fuel offsets higher food costs
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
+Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Trump closes G20 summit by defending relationship with Putin
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Deadly Russian air strikes hit Kyiv amid prisoner exchange
+### 7. How EU-India trade deal will make chocolate and diamonds cheaper
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.
+How EU-India trade deal will make chocolate and diamonds cheaper
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss)
 
 ---
 
-### 8. Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband
+### 8. Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.
+The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss)
 
 ---
 
-### 9. Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians
+### 9. Tribal protesters demanding land and jobs storm India state parliament
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.
+Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss)
 
 ---
 

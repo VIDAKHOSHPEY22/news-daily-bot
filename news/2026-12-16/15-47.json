@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-16T15:47:26+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+            "description": "<p>Article URL: <a href=\"https://www.ycombinator.com/companies/truevault\">https://www.ycombinator.com/companies/truevault</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50918333\">https://news.ycombinator.com/item?id=50918333</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+            "url": "https://www.ycombinator.com/companies/truevault",
+            "published": "Wed, 16 Dec 2026 12:00:12 +0000",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+            "description": "<p>Article URL: <a href=\"https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/\">https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50917761\">https://news.ycombinator.com/item?id=50917761</a></p>\n<p>Points: 167</p>\n<p># Comments: 100</p>",
+            "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+            "published": "Wed, 16 Dec 2026 11:02:32 +0000",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pwned Rewind: Your Data Breach History in Review",
+            "description": "<p>Article URL: <a href=\"https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/\">https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50917420\">https://news.ycombinator.com/item?id=50917420</a></p>\n<p>Points: 23</p>\n<p># Comments: 4</p>",
+            "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+            "published": "Wed, 16 Dec 2026 10:19:51 +0000",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+            "description": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+            "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 10:24:10 GMT",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+            "description": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 22:00:03 GMT",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+            "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 09:11:30 GMT",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How EU-India trade deal will make chocolate and diamonds cheaper",
+            "description": "How EU-India trade deal will make chocolate and diamonds cheaper",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 10:55:22 +0000",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+            "description": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 10:50:06 +0000",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Tribal protesters demanding land and jobs storm India state parliament",
+            "description": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 10:02:47 +0000",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-16T15:47:26+03:30"
+        }
+    ]
+}
