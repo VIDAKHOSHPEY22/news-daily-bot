@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-17T02:12:06+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenCode – Degraded Performance",
+            "description": "<p>Article URL: <a href=\"https://opencode.ai/status/\">https://opencode.ai/status/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50926021\">https://news.ycombinator.com/item?id=50926021</a></p>\n<p>Points: 17</p>\n<p># Comments: 6</p>",
+            "url": "https://opencode.ai/status/",
+            "published": "Wed, 16 Dec 2026 20:58:30 +0000",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Muse Ember 1.1",
+            "description": "<p>Article URL: <a href=\"https://dev.meta.ai/models/muse-ember\">https://dev.meta.ai/models/muse-ember</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925648\">https://news.ycombinator.com/item?id=50925648</a></p>\n<p>Points: 56</p>\n<p># Comments: 20</p>",
+            "url": "https://dev.meta.ai/models/muse-ember",
+            "published": "Wed, 16 Dec 2026 20:31:53 +0000",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Gemini Live 1 and Gemini Live Duplex 1",
+            "description": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925298\">https://news.ycombinator.com/item?id=50925298</a></p>\n<p>Points: 155</p>\n<p># Comments: 60</p>",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+            "published": "Wed, 16 Dec 2026 20:07:25 +0000",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New BBC licence fee plan for every household set out by culture secretary",
+            "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+            "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 21:27:42 GMT",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What does the new BBC funding plan mean for you?",
+            "description": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
+            "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 16:00:47 GMT",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+            "description": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+            "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 22:31:12 GMT",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+            "description": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme&#039;s original intent.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 22:38:57 +0000",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+            "description": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 22:32:00 +0000",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Google agrees to $1bn settlement over AI use in schools",
+            "description": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+            "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 21:48:39 +0000",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-17T02:12:06+03:30"
+        }
+    ]
+}
