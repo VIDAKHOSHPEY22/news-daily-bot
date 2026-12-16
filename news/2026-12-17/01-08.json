@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-17T01:08:19+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "They're Made Out of Meat",
+            "description": "<p>Article URL: <a href=\"https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html\">https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50926329\">https://news.ycombinator.com/item?id=50926329</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
+            "url": "https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html",
+            "published": "Wed, 16 Dec 2026 21:17:40 +0000",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenCode – Degraded Performance",
+            "description": "<p>Article URL: <a href=\"https://opencode.ai/status/\">https://opencode.ai/status/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50926021\">https://news.ycombinator.com/item?id=50926021</a></p>\n<p>Points: 8</p>\n<p># Comments: 4</p>",
+            "url": "https://opencode.ai/status/",
+            "published": "Wed, 16 Dec 2026 20:58:30 +0000",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Muse Ember 1.1",
+            "description": "<p>Article URL: <a href=\"https://dev.meta.ai/models/muse-ember\">https://dev.meta.ai/models/muse-ember</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925648\">https://news.ycombinator.com/item?id=50925648</a></p>\n<p>Points: 28</p>\n<p># Comments: 12</p>",
+            "url": "https://dev.meta.ai/models/muse-ember",
+            "published": "Wed, 16 Dec 2026 20:31:53 +0000",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New BBC licence fee plan for every household set out by culture secretary",
+            "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+            "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 21:27:42 GMT",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What does the new BBC funding plan mean for you?",
+            "description": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
+            "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 16:00:47 GMT",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man who plotted terror attacks jailed for 20 years",
+            "description": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
+            "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 18:44:57 GMT",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+            "description": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 21:04:10 +0000",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+            "description": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 20:59:38 +0000",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+            "description": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 20:50:26 +0000",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-17T01:08:19+03:30"
+        }
+    ]
+}
