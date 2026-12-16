@@ -1,73 +1,73 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-16 15:47:26
+**Last Update:** 2026-12-16 18:09:00
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer
+### 1. Decoupling the Unix Dynamic Linker from the C Library
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.ycombinator.com/companies/truevault">https://www.ycombinator.com/companies/truevault</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50918333">https://news.ycombinator.com/item?id=50918333</a></p>
-<p>Points: 0</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://arxiv.org/abs/2612.23815">https://arxiv.org/abs/2612.23815</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50919789">https://news.ycombinator.com/item?id=50919789</a></p>
+<p>Points: 21</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://www.ycombinator.com/companies/truevault](https://www.ycombinator.com/companies/truevault)
+🔗 **Read more:** [https://arxiv.org/abs/2612.23815](https://arxiv.org/abs/2612.23815)
 
 ---
 
-### 2. 10 years after "stop training radiologists", AI fails 81-93% of full CT reports
+### 2. Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/">https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50917761">https://news.ycombinator.com/item?id=50917761</a></p>
-<p>Points: 167</p>
-<p># Comments: 100</p>
+<p>Article URL: <a href="https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b">https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50918608">https://news.ycombinator.com/item?id=50918608</a></p>
+<p>Points: 208</p>
+<p># Comments: 187</p>
 
-🔗 **Read more:** [https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
+🔗 **Read more:** [https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b](https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b)
 
 ---
 
-### 3. Pwned Rewind: Your Data Breach History in Review
+### 3. Ubiquiti Introduces UniFi Remote and Hardware KVM
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/">https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50917420">https://news.ycombinator.com/item?id=50917420</a></p>
-<p>Points: 23</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://blog.ui.com/article/introducing-unifi-remote">https://blog.ui.com/article/introducing-unifi-remote</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50918356">https://news.ycombinator.com/item?id=50918356</a></p>
+<p>Points: 74</p>
+<p># Comments: 31</p>
 
-🔗 **Read more:** [https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
+🔗 **Read more:** [https://blog.ui.com/article/introducing-unifi-remote](https://blog.ui.com/article/introducing-unifi-remote)
 
 ---
 
-### 4. Katie Razzall: The new £150 fee for the BBC will be a tough sell
+### 4. How will the BBC licence fee change?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.
+The annual cost will be reduced but all households will be required to pay, under an overhauled system.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -97,42 +97,42 @@ Lower prices for diesel and petrol have helped offset higher inflation in food a
 
 ---
 
-### 7. How EU-India trade deal will make chocolate and diamonds cheaper
+### 7. Why has Australia sold half of its gold reserves?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-How EU-India trade deal will make chocolate and diamonds cheaper
+Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss)
 
 ---
 
-### 8. Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?
+### 8. Some G20 leaders chose not to stay at Trump’s resort: Why that matters
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman.
+Analysts say spending public funds in Trump&#039;s private venues &#039;creates undue influence opportunities&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss)
 
 ---
 
-### 9. Tribal protesters demanding land and jobs storm India state parliament
+### 9. Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.
+Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss)
 
 ---
 

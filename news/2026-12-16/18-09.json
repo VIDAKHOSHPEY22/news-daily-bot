@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-16T18:09:00+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Decoupling the Unix Dynamic Linker from the C Library",
+            "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.23815\">https://arxiv.org/abs/2612.23815</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50919789\">https://news.ycombinator.com/item?id=50919789</a></p>\n<p>Points: 21</p>\n<p># Comments: 5</p>",
+            "url": "https://arxiv.org/abs/2612.23815",
+            "published": "Wed, 16 Dec 2026 14:01:47 +0000",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+            "description": "<p>Article URL: <a href=\"https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b\">https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50918608\">https://news.ycombinator.com/item?id=50918608</a></p>\n<p>Points: 208</p>\n<p># Comments: 187</p>",
+            "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+            "published": "Wed, 16 Dec 2026 12:26:54 +0000",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+            "description": "<p>Article URL: <a href=\"https://blog.ui.com/article/introducing-unifi-remote\">https://blog.ui.com/article/introducing-unifi-remote</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50918356\">https://news.ycombinator.com/item?id=50918356</a></p>\n<p>Points: 74</p>\n<p># Comments: 31</p>",
+            "url": "https://blog.ui.com/article/introducing-unifi-remote",
+            "published": "Wed, 16 Dec 2026 12:02:30 +0000",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "How will the BBC licence fee change?",
+            "description": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
+            "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 13:48:05 GMT",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+            "description": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 15 Dec 2026 22:00:03 GMT",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+            "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 09:11:30 GMT",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why has Australia sold half of its gold reserves?",
+            "description": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 14:34:41 +0000",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
+            "description": "Analysts say spending public funds in Trump&#039;s private venues &#039;creates undue influence opportunities&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 14:34:16 +0000",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+            "description": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
+            "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+            "published": "Wed, 16 Dec 2026 14:25:59 +0000",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-16T18:09:00+03:30"
+        }
+    ]
+}
