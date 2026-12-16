@@ -1,142 +1,94 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-15 10:21:17
+**Last Update:** 2026-12-16 04:30:00
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Programmable Flow Protection: Filtering custom UDP traffic with verified C
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://blog.cloudflare.com/programmable-flow-protection-ga/">https://blog.cloudflare.com/programmable-flow-protection-ga/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50900996">https://news.ycombinator.com/item?id=50900996</a></p>
-<p>Points: 13</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://blog.cloudflare.com/programmable-flow-protection-ga/](https://blog.cloudflare.com/programmable-flow-protection-ga/)
-
----
-
-### 2. Kill Your Darlings: Your Network Edge Needs to Go
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://taggart-tech.com/edge/">https://taggart-tech.com/edge/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50899866">https://news.ycombinator.com/item?id=50899866</a></p>
-<p>Points: 61</p>
-<p># Comments: 21</p>
-
-🔗 **Read more:** [https://taggart-tech.com/edge/](https://taggart-tech.com/edge/)
-
----
-
-### 3. Haiku Activity and Contract Report, November 2026
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026">https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50899849">https://news.ycombinator.com/item?id=50899849</a></p>
-<p>Points: 59</p>
-<p># Comments: 24</p>
-
-🔗 **Read more:** [https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
-
----
-
-### 4. Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20
+### 1. West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.
+The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Chris Mason: Burnham and Johnson in row over UK's position on Ukraine
+### 2. No 10 launches inquiry after leak of UK ambassador's Trump memo
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.
+The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Social care failings in England enough to make blood boil, says government review
+### 3. Mother of Henry Nowak's killer to be deported on 9 January
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.
+Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Mamdani vows justice after not guilty plea in subway killing
+### 4. Former Spanish interior minister sentenced to 12 years in corruption case
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-New York Mayor Zohran Mamdani has pledged to pursue justice for the Chinese migrant who was beaten to death on a subway.
+Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, a cover-up and embezzling public funds.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss)
 
 ---
 
-### 8. Colombia severs diplomatic ties with Cuba and Nicaragua
+### 5. How is Sudan’s war testing regional alliances?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Colombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua.
+Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss)
 
 ---
 
-### 9. Legendary investor Warren Buffett’s will revealed
+### 6. Apartment evictions spark violent clashes in Berlin
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-American billionaire leaves $160m to his wife and children and bequeaths most of his fortune to charity.
+German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss)
 
 ---
 
-### 10. Tropical Cyclone Yani
+### 7. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Severe Storms
 
 ---
 
-### 11. Wildfire Marsh 2, Yuma, Arizona
+### 8. Wildfire Marsh 2, Yuma, Arizona
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+### 9. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
 
 **Source:** NASA
 
