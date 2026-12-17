@@ -1,16 +1,33 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 13:04:13
+**Last Update:** 2026-12-17 13:41:15
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** BBC, Hacker News, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Our buildings have grown uglier
+### 1. Opus5.5 safeguards trigger when asking about Huawei GPU and local models
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>My prompt "Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available."<p>it flagged due to "Frontier AI" and sent me to opus5</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50933107">https://news.ycombinator.com/item?id=50933107</a></p>
+<p>Points: 14</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50933107](https://news.ycombinator.com/item?id=50933107)
+
+---
+
+### 2. Our buildings have grown uglier
 
 **Source:** Hacker News
 
@@ -19,26 +36,10 @@
 **Description:**
 <p>Article URL: <a href="https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture">https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50932572">https://news.ycombinator.com/item?id=50932572</a></p>
-<p>Points: 31</p>
-<p># Comments: 9</p>
+<p>Points: 50</p>
+<p># Comments: 35</p>
 
 🔗 **Read more:** [https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
-
----
-
-### 2. Reflections on xkcd's “Internet Friends”
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/">https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50931374">https://news.ycombinator.com/item?id=50931374</a></p>
-<p>Points: 115</p>
-<p># Comments: 58</p>
-
-🔗 **Read more:** [https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 
 ---
 
@@ -51,21 +52,21 @@
 **Description:**
 <p>Article URL: <a href="https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50929378">https://news.ycombinator.com/item?id=50929378</a></p>
-<p>Points: 85</p>
-<p># Comments: 29</p>
+<p>Points: 89</p>
+<p># Comments: 31</p>
 
 🔗 **Read more:** [https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 
 ---
 
-### 4. Poundland saved in last-minute rescue deal
+### 4. Poundland rescued in last-minute deal that will save more than 10,000 jobs
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.
+The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss)
 
@@ -97,42 +98,42 @@ Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise 
 
 ---
 
-### 7. Israel’s new cabinet promises change. What have members said on Palestine?
+### 7. Algeria rules out hosting AFCON 2028 or women’s tournament in blow to CAF
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.
+CAF faces an urgent race to secure a credible host and restore confidence in its tournament planning.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/17/algeria-rules-out-hosting-afcon-2028-or-womens-tournament-in-blow-to-caf?traffic_source=rss)
 
 ---
 
-### 8. Philippine Senate votes to impeach VP Sarah Duterte
+### 8. Philippines votes to impeach Vice President Sara Duterte
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-This is a breaking news story.
+The Philippine Senate voted to impeach Vice President Sara Duterte, with 14 of the 20 senators present backing the move.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss)
 
 ---
 
-### 9. Trump defends decision to veto Epstein bill
+### 9. Trump vetoes Epstein files bill: What happens next?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.
+If Congress can overturn Trump&#039;s veto, the bill will become law without the president&#039;s signature.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss)
 
 ---
 
