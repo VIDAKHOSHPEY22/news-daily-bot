@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 06:51:20
+**Last Update:** 2026-12-17 13:04:13
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
+### 1. Our buildings have grown uglier
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928992">https://news.ycombinator.com/item?id=50928992</a></p>
-<p>Points: 44</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture">https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50932572">https://news.ycombinator.com/item?id=50932572</a></p>
+<p>Points: 31</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://www.pgbouncer.org/changelog.html#pgbouncer-126x](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
+🔗 **Read more:** [https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture)
 
 ---
 
-### 2. Linux privilege escalation on every kernel from v4.20
+### 2. Reflections on xkcd's “Internet Friends”
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://seclists.org/oss-sec/2026/q4/1214">https://seclists.org/oss-sec/2026/q4/1214</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928210">https://news.ycombinator.com/item?id=50928210</a></p>
-<p>Points: 141</p>
-<p># Comments: 40</p>
+<p>Article URL: <a href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/">https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50931374">https://news.ycombinator.com/item?id=50931374</a></p>
+<p>Points: 115</p>
+<p># Comments: 58</p>
 
-🔗 **Read more:** [https://seclists.org/oss-sec/2026/q4/1214](https://seclists.org/oss-sec/2026/q4/1214)
+🔗 **Read more:** [https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/)
 
 ---
 
-### 3. CU scientists discover first new land mammal from the US in 8 decades
+### 3. A woman buried in France 23k years ago carried Siberian DNA
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927987">https://news.ycombinator.com/item?id=50927987</a></p>
-<p>Points: 46</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50929378">https://news.ycombinator.com/item?id=50929378</a></p>
+<p>Points: 85</p>
+<p># Comments: 29</p>
 
-🔗 **Read more:** [https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
+🔗 **Read more:** [https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)
 
 ---
 
-### 4. Burnham to unveil 10-year plan to 'put power back into people's hands'
+### 4. Poundland saved in last-minute rescue deal
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister says the blueprint would be "the biggest change to running Britain in our lifetimes".
+The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. New BBC licence fee plan for every household set out by culture secretary
+### 5. Trump vetoes Epstein files bill minutes before deadline
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-BBC director general Matt Brittin welcomed the plan saying the BBC now needed to "reinvent" how it delivered for the public.
+The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. What does the new BBC funding plan mean for you?
+### 6. Interest rate vote on knife-edge ahead of decision
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.
+Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Venezuelan shot by ICE sentenced to time served, faces deportation
+### 7. Israel’s new cabinet promises change. What have members said on Palestine?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.
+From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss)
 
 ---
 
-### 8. France’s top court rejects Marine Le Pen’s graft case challenge
+### 8. Philippine Senate votes to impeach VP Sarah Duterte
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Presidential candidate says she is willing to campaign with a &#039;ball and chain&#039; around her ankle.
+This is a breaking news story.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss)
 
 ---
 
-### 9. Far-right Tommy Robinson avoids jail for harassing journalists
+### 9. Trump defends decision to veto Epstein bill
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.
+US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss)
 
 ---
 

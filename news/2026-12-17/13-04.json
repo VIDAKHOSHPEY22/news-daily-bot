@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-17T13:04:13+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Our buildings have grown uglier",
+            "description": "<p>Article URL: <a href=\"https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture\">https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50932572\">https://news.ycombinator.com/item?id=50932572</a></p>\n<p>Points: 31</p>\n<p># Comments: 9</p>",
+            "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+            "published": "Thu, 17 Dec 2026 08:09:41 +0000",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Reflections on xkcd's “Internet Friends”",
+            "description": "<p>Article URL: <a href=\"https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/\">https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50931374\">https://news.ycombinator.com/item?id=50931374</a></p>\n<p>Points: 115</p>\n<p># Comments: 58</p>",
+            "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+            "published": "Thu, 17 Dec 2026 05:55:27 +0000",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A woman buried in France 23k years ago carried Siberian DNA",
+            "description": "<p>Article URL: <a href=\"https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50929378\">https://news.ycombinator.com/item?id=50929378</a></p>\n<p>Points: 85</p>\n<p># Comments: 29</p>",
+            "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+            "published": "Thu, 17 Dec 2026 01:49:38 +0000",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Poundland saved in last-minute rescue deal",
+            "description": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
+            "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 08:26:10 GMT",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump vetoes Epstein files bill minutes before deadline",
+            "description": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+            "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 09:31:08 GMT",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Interest rate vote on knife-edge ahead of decision",
+            "description": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+            "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 00:07:29 GMT",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel’s new cabinet promises change. What have members said on Palestine?",
+            "description": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
+            "url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 09:07:21 +0000",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+            "description": "This is a breaking news story.",
+            "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 09:04:16 +0000",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump defends decision to veto Epstein bill",
+            "description": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 08:37:10 +0000",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-17T13:04:13+03:30"
+        }
+    ]
+}
