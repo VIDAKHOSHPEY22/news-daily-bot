@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 00:34:46
+**Last Update:** 2026-12-18 00:52:57
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** BBC, NASA, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Mojo v1.3.0
+### 1. Sprites (YC W22) is hiring an AI harness engineer in San Francisco
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.workatastartup.com/jobs/131519">https://www.workatastartup.com/jobs/131519</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50942629">https://news.ycombinator.com/item?id=50942629</a></p>
+<p>Points: 0</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.workatastartup.com/jobs/131519](https://www.workatastartup.com/jobs/131519)
+
+---
+
+### 2. 9.6 CVE in RedHat's Keycloak actively being exploited
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://nvd.nist.gov/vuln/detail/cve-2026-127227">https://nvd.nist.gov/vuln/detail/cve-2026-127227</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50942394">https://news.ycombinator.com/item?id=50942394</a></p>
+<p>Points: 18</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://nvd.nist.gov/vuln/detail/cve-2026-127227](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
+
+---
+
+### 3. Mojo v1.3.0
 
 **Source:** Hacker News
 
@@ -19,43 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://mojolang.org/releases/v1.3.0/">https://mojolang.org/releases/v1.3.0/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940786">https://news.ycombinator.com/item?id=50940786</a></p>
-<p>Points: 38</p>
-<p># Comments: 14</p>
+<p>Points: 43</p>
+<p># Comments: 16</p>
 
 🔗 **Read more:** [https://mojolang.org/releases/v1.3.0/](https://mojolang.org/releases/v1.3.0/)
-
----
-
-### 2. Mistral 5 Nano and Flash
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://mistral.ai/news/mistral-5/">https://mistral.ai/news/mistral-5/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940325">https://news.ycombinator.com/item?id=50940325</a></p>
-<p>Points: 441</p>
-<p># Comments: 166</p>
-
-🔗 **Read more:** [https://mistral.ai/news/mistral-5/](https://mistral.ai/news/mistral-5/)
-
----
-
-### 3. Ask HN: How should I securely shred documents now?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Is there a straightforward way to shred or destroy documents at home now?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50939678">https://news.ycombinator.com/item?id=50939678</a></p>
-<p>Points: 21</p>
-<p># Comments: 37</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50939678](https://news.ycombinator.com/item?id=50939678)
 
 ---
 
@@ -98,7 +97,33 @@ The president may want to be done with the Epstein files, but the Epstein files 
 
 ---
 
-### 7. US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report
+### 7. US deputy ambassador to UN departs, leaving looming leadership gap
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Bruce&#039;s removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss)
+
+---
+
+### 8. UN envoys demand Israeli withdrawal from Syria after peacekeepers killed
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss)
+
+---
+
+### 9. US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report
 
 **Source:** Al Jazeera
 
@@ -108,32 +133,6 @@ The president may want to be done with the Epstein files, but the Epstein files 
 Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss)
-
----
-
-### 8. India and the EU sign landmark free trade agreement
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Deal will eventually affect billions of dollars in goods.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss)
-
----
-
-### 9. Congress overrides Trump’s Epstein files veto: What happens next?
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-The US Senate and House have voted to override Trump&#039;s veto in a rare check on the White House&#039;s power.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss)
 
 ---
 
