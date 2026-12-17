@@ -1,90 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 02:12:06
+**Last Update:** 2026-12-17 05:40:59
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenCode – Degraded Performance
+### 1. PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://opencode.ai/status/">https://opencode.ai/status/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50926021">https://news.ycombinator.com/item?id=50926021</a></p>
-<p>Points: 17</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928992">https://news.ycombinator.com/item?id=50928992</a></p>
+<p>Points: 14</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://opencode.ai/status/](https://opencode.ai/status/)
+🔗 **Read more:** [https://www.pgbouncer.org/changelog.html#pgbouncer-126x](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
 
 ---
 
-### 2. Muse Ember 1.1
+### 2. Linux privilege escalation on every kernel from v4.20
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://dev.meta.ai/models/muse-ember">https://dev.meta.ai/models/muse-ember</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50925648">https://news.ycombinator.com/item?id=50925648</a></p>
-<p>Points: 56</p>
+<p>Article URL: <a href="https://seclists.org/oss-sec/2026/q4/1214">https://seclists.org/oss-sec/2026/q4/1214</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928210">https://news.ycombinator.com/item?id=50928210</a></p>
+<p>Points: 91</p>
 <p># Comments: 20</p>
 
-🔗 **Read more:** [https://dev.meta.ai/models/muse-ember](https://dev.meta.ai/models/muse-ember)
+🔗 **Read more:** [https://seclists.org/oss-sec/2026/q4/1214](https://seclists.org/oss-sec/2026/q4/1214)
 
 ---
 
-### 3. Gemini Live 1 and Gemini Live Duplex 1
+### 3. Canada's Bill C-22 has received royal assent
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50925298">https://news.ycombinator.com/item?id=50925298</a></p>
-<p>Points: 155</p>
-<p># Comments: 60</p>
+<p>Article URL: <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-22">https://www.parl.ca/legisinfo/en/bill/45-1/c-22</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928004">https://news.ycombinator.com/item?id=50928004</a></p>
+<p>Points: 45</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
-
----
-
-### 4. New BBC licence fee plan for every household set out by culture secretary
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-BBC director general Matt Brittin welcomed the plan saying the BBC now needed to "reinvent" how it delivered for the public.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.parl.ca/legisinfo/en/bill/45-1/c-22](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
 
 ---
 
-### 5. What does the new BBC funding plan mean for you?
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Burnham to unveil 10-year plan to 'put power back into people's hands'
+### 4. Burnham to unveil 10-year plan to 'put power back into people's hands'
 
 **Source:** BBC
 
@@ -97,42 +71,68 @@ The prime minister says the blueprint would be "the biggest change to running Br
 
 ---
 
-### 7. US to end temporary legal status for Sudan despite humanitarian disaster
+### 5. New BBC licence fee plan for every household set out by culture secretary
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme&#039;s original intent.
+BBC director general Matt Brittin welcomed the plan saying the BBC now needed to "reinvent" how it delivered for the public.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss](https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Rubbish fills Beirut streets amid Hezbollah protesters’ blockade
+### 6. What does the new BBC funding plan mean for you?
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill
+The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 9. Google agrees to $1bn settlement over AI use in schools
+### 7. Security Council fails to break deadlock over next UN secretary-general
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US regulator hails deal as a victory for parental control over how children interact with new technologies.
+Wednesday&#039;s straw poll reflects divisions among the Security Council&#039;s five permanent members.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss)
+
+---
+
+### 8. Argentina suspends 2027 primaries, boosting Milei’s re-election prospects
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss)
+
+---
+
+### 9. Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss)
 
 ---
 

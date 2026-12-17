@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-17T05:40:59+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+            "description": "<p>Article URL: <a href=\"https://www.pgbouncer.org/changelog.html#pgbouncer-126x\">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928992\">https://news.ycombinator.com/item?id=50928992</a></p>\n<p>Points: 14</p>\n<p># Comments: 0</p>",
+            "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+            "published": "Thu, 17 Dec 2026 01:12:08 +0000",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Linux privilege escalation on every kernel from v4.20",
+            "description": "<p>Article URL: <a href=\"https://seclists.org/oss-sec/2026/q4/1214\">https://seclists.org/oss-sec/2026/q4/1214</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928210\">https://news.ycombinator.com/item?id=50928210</a></p>\n<p>Points: 91</p>\n<p># Comments: 20</p>",
+            "url": "https://seclists.org/oss-sec/2026/q4/1214",
+            "published": "Thu, 17 Dec 2026 00:04:32 +0000",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Canada's Bill C-22 has received royal assent",
+            "description": "<p>Article URL: <a href=\"https://www.parl.ca/legisinfo/en/bill/45-1/c-22\">https://www.parl.ca/legisinfo/en/bill/45-1/c-22</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928004\">https://news.ycombinator.com/item?id=50928004</a></p>\n<p>Points: 45</p>\n<p># Comments: 9</p>",
+            "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+            "published": "Wed, 16 Dec 2026 23:47:06 +0000",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+            "description": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+            "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 22:31:12 GMT",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New BBC licence fee plan for every household set out by culture secretary",
+            "description": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+            "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 21:27:42 GMT",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What does the new BBC funding plan mean for you?",
+            "description": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
+            "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 16 Dec 2026 16:00:47 GMT",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Security Council fails to break deadlock over next UN secretary-general",
+            "description": "Wednesday&#039;s straw poll reflects divisions among the Security Council&#039;s five permanent members.",
+            "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 01:48:50 +0000",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
+            "description": "Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.",
+            "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 01:24:52 +0000",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+            "description": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+            "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+            "published": "Thu, 17 Dec 2026 01:02:48 +0000",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-17T05:40:59+03:30"
+        }
+    ]
+}
