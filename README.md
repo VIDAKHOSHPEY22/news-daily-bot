@@ -1,8 +1,8 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 20:14:17
+**Last Update:** 2026-12-18 00:34:46
 
-**Total News:** 11
+**Total News:** 12
 
 **Sources:** NASA, Hacker News, BBC, Al Jazeera
 
@@ -10,81 +10,69 @@
 
 ## 📰 Latest News
 
-### 1. Mistral 5 Flash and Nano
+### 1. Mojo v1.3.0
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7">https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50937919">https://news.ycombinator.com/item?id=50937919</a></p>
-<p>Points: 7</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://mojolang.org/releases/v1.3.0/">https://mojolang.org/releases/v1.3.0/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940786">https://news.ycombinator.com/item?id=50940786</a></p>
+<p>Points: 38</p>
+<p># Comments: 14</p>
 
-🔗 **Read more:** [https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)
+🔗 **Read more:** [https://mojolang.org/releases/v1.3.0/](https://mojolang.org/releases/v1.3.0/)
 
 ---
 
-### 2. New Mistral Model
+### 2. Mistral 5 Nano and Flash
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/MistralAI/status/2133584867233268201">https://twitter.com/MistralAI/status/2133584867233268201</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50937281">https://news.ycombinator.com/item?id=50937281</a></p>
-<p>Points: 46</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://mistral.ai/news/mistral-5/">https://mistral.ai/news/mistral-5/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940325">https://news.ycombinator.com/item?id=50940325</a></p>
+<p>Points: 441</p>
+<p># Comments: 166</p>
 
-🔗 **Read more:** [https://twitter.com/MistralAI/status/2133584867233268201](https://twitter.com/MistralAI/status/2133584867233268201)
+🔗 **Read more:** [https://mistral.ai/news/mistral-5/](https://mistral.ai/news/mistral-5/)
 
 ---
 
-### 3. USB Lidar
+### 3. Ask HN: How should I securely shred documents now?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9">https://github.com/RemiFM/USB-LiDAR-VL53L9</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50937027">https://news.ycombinator.com/item?id=50937027</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
+<p>Is there a straightforward way to shred or destroy documents at home now?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50939678">https://news.ycombinator.com/item?id=50939678</a></p>
+<p>Points: 21</p>
+<p># Comments: 37</p>
 
-🔗 **Read more:** [https://github.com/RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50939678](https://news.ycombinator.com/item?id=50939678)
 
 ---
 
-### 4. Watch: Key measures in Burnham's 10-year plan
+### 4. House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.
+The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Analysis: Burnham's plan felt like the launch of a personal manifesto
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. What's in the prime minister's 10-year plan?
+### 5. What's in the prime minister's plan?
 
 **Source:** BBC
 
@@ -97,59 +85,59 @@ The prime minister's plan claims to create a "clear vision" for the UK, with ann
 
 ---
 
-### 7. Democrats vow to override Trump’s veto of Epstein files bill
+### 6. Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US Democratic lawmakers condemned President Trump&#039;s veto of the Epstein Files Transparency Act vowed to override it.
+Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss)
 
 ---
 
-### 8. Former Kosovo prime minister slaps lawmaker in parliament
+### 8. India and the EU sign landmark free trade agreement
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.
+Deal will eventually affect billions of dollars in goods.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss)
 
 ---
 
-### 9. What could Iran’s ‘new phase’ for the Strait of Hormuz look like?
+### 9. Congress overrides Trump’s Epstein files veto: What happens next?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran&#039;s &#039;new phase&#039; hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.
+The US Senate and House have voted to override Trump&#039;s veto in a rare check on the White House&#039;s power.
 
-🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone Bertrand
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss)
 
 ---
 
-### 11. Tropical Cyclone Yani
+### 10. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -159,6 +147,32 @@ Natural event: Severe Storms
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
+
+---
+
+### 11. Wildfire Marsh 2, Yuma, Arizona
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
+
+---
+
+### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
 
 ---
 
