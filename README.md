@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 05:40:59
+**Last Update:** 2026-12-17 06:51:20
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928992">https://news.ycombinator.com/item?id=50928992</a></p>
-<p>Points: 14</p>
-<p># Comments: 0</p>
+<p>Points: 44</p>
+<p># Comments: 4</p>
 
 🔗 **Read more:** [https://www.pgbouncer.org/changelog.html#pgbouncer-126x](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)
 
@@ -35,26 +35,26 @@
 **Description:**
 <p>Article URL: <a href="https://seclists.org/oss-sec/2026/q4/1214">https://seclists.org/oss-sec/2026/q4/1214</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928210">https://news.ycombinator.com/item?id=50928210</a></p>
-<p>Points: 91</p>
-<p># Comments: 20</p>
+<p>Points: 141</p>
+<p># Comments: 40</p>
 
 🔗 **Read more:** [https://seclists.org/oss-sec/2026/q4/1214](https://seclists.org/oss-sec/2026/q4/1214)
 
 ---
 
-### 3. Canada's Bill C-22 has received royal assent
+### 3. CU scientists discover first new land mammal from the US in 8 decades
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-22">https://www.parl.ca/legisinfo/en/bill/45-1/c-22</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928004">https://news.ycombinator.com/item?id=50928004</a></p>
-<p>Points: 45</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50927987">https://news.ycombinator.com/item?id=50927987</a></p>
+<p>Points: 46</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://www.parl.ca/legisinfo/en/bill/45-1/c-22](https://www.parl.ca/legisinfo/en/bill/45-1/c-22)
+🔗 **Read more:** [https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)
 
 ---
 
@@ -97,42 +97,42 @@ The proposed changes will come into force at the start of 2028, when the BBC's n
 
 ---
 
-### 7. Security Council fails to break deadlock over next UN secretary-general
+### 7. Venezuelan shot by ICE sentenced to time served, faces deportation
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Wednesday&#039;s straw poll reflects divisions among the Security Council&#039;s five permanent members.
+Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss)
 
 ---
 
-### 8. Argentina suspends 2027 primaries, boosting Milei’s re-election prospects
+### 8. France’s top court rejects Marine Le Pen’s graft case challenge
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Critics say the suspension could help Milei by shielding him from early backlash ahead of the October general election.
+Presidential candidate says she is willing to campaign with a &#039;ball and chain&#039; around her ankle.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss)
 
 ---
 
-### 9. Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants
+### 9. Far-right Tommy Robinson avoids jail for harassing journalists
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.
+British anti-Islam activist Tommy Robinson has avoided jail after being found guilty of harassing two journalists.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss)
 
 ---
 
