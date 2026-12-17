@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-17 19:55:39
+**Last Update:** 2026-12-17 20:14:17
 
 **Total News:** 11
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
@@ -97,7 +97,20 @@ The prime minister's plan claims to create a "clear vision" for the UK, with ann
 
 ---
 
-### 7. Former Kosovo prime minister slaps lawmaker in parliament
+### 7. Democrats vow to override Trump’s veto of Epstein files bill
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+US Democratic lawmakers condemned President Trump&#039;s veto of the Epstein Files Transparency Act vowed to override it.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss)
+
+---
+
+### 8. Former Kosovo prime minister slaps lawmaker in parliament
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker du
 
 ---
 
-### 8. What could Iran’s ‘new phase’ for the Strait of Hormuz look like?
+### 9. What could Iran’s ‘new phase’ for the Strait of Hormuz look like?
 
 **Source:** Al Jazeera
 
@@ -120,19 +133,6 @@ Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker du
 Iran&#039;s &#039;new phase&#039; hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.
 
 🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss)
-
----
-
-### 9. Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.
-
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss)
 
 ---
 
