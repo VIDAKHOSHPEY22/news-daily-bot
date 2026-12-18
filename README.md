@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 22:34:27
+**Last Update:** 2026-12-18 23:08:36
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. British tax agency was hacked and never told 8.5M people their data was stolen
+### 1. Personal data of 600k Belgians stolen in cyberattack on tax authority
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">https://therecord.media/british-tax-agency-hacked-and-never-told-victims</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955223">https://news.ycombinator.com/item?id=50955223</a></p>
-<p>Points: 11</p>
+<p>Article URL: <a href="https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/">https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50956133">https://news.ycombinator.com/item?id=50956133</a></p>
+<p>Points: 7</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://therecord.media/british-tax-agency-hacked-and-never-told-victims](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
+🔗 **Read more:** [https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
 
 ---
 
-### 2. Major US retailers pull AI chatbot toys after troubling consumer tests
+### 2. M 7.1 – East of Hokkaido, Japan
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc">https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955160">https://news.ycombinator.com/item?id=50955160</a></p>
-<p>Points: 9</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive">https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955630">https://news.ycombinator.com/item?id=50955630</a></p>
+<p>Points: 59</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
+🔗 **Read more:** [https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
 
 ---
 
-### 3. Anna's Archive Torrent Swarm Triage
+### 3. DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://project-elyx.github.io/ATor/">https://project-elyx.github.io/ATor/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955002">https://news.ycombinator.com/item?id=50955002</a></p>
-<p>Points: 160</p>
-<p># Comments: 47</p>
+<p>Article URL: <a href="https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/">https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955266">https://news.ycombinator.com/item?id=50955266</a></p>
+<p>Points: 16</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://project-elyx.github.io/ATor/](https://project-elyx.github.io/ATor/)
+🔗 **Read more:** [https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/](https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/)
 
 ---
 
