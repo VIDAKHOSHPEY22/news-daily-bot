@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 10:19:02
+**Last Update:** 2026-12-18 11:29:39
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, Al Jazeera, BBC
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Open-source ~30 MB Go alternative to OpenAI Skydive
+### 1. NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/jonathanmuller/NoModem">https://github.com/jonathanmuller/NoModem</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50947421">https://news.ycombinator.com/item?id=50947421</a></p>
+<p>Points: 85</p>
+<p># Comments: 17</p>
+
+🔗 **Read more:** [https://github.com/jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
+
+---
+
+### 2. Open-source ~30 MB Go alternative to OpenAI Skydive
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/web-casa/divemakeup">https://github.com/web-casa/divemakeup</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50947359">https://news.ycombinator.com/item?id=50947359</a></p>
-<p>Points: 11</p>
-<p># Comments: 1</p>
+<p>Points: 56</p>
+<p># Comments: 25</p>
 
 🔗 **Read more:** [https://github.com/web-casa/divemakeup](https://github.com/web-casa/divemakeup)
 
 ---
 
-### 2. The Hacker News community in your city
+### 3. The Hacker News community in your city
 
 **Source:** Hacker News
 
@@ -36,26 +52,10 @@
 <p>Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href="https://news.ycombinator.com/item?id=41539125">https://news.ycombinator.com/item?id=41539125</a> - Sept 2024 (372 comments)</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50947153">https://news.ycombinator.com/item?id=50947153</a></p>
-<p>Points: 74</p>
-<p># Comments: 23</p>
+<p>Points: 232</p>
+<p># Comments: 56</p>
 
 🔗 **Read more:** [https://meet.hn](https://meet.hn)
-
----
-
-### 3. Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.gr.inc/releases/relic">https://www.gr.inc/releases/relic</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50946994">https://news.ycombinator.com/item?id=50946994</a></p>
-<p>Points: 13</p>
-<p># Comments: 5</p>
-
-🔗 **Read more:** [https://www.gr.inc/releases/relic](https://www.gr.inc/releases/relic)
 
 ---
 
@@ -98,42 +98,42 @@ Between a fierce rebuke on a Epstein bill and his commerce secretary being grill
 
 ---
 
-### 7. Death toll from India coal mine explosion rises to 42
+### 7. UN envoys demand accountability over Israeli killing of peacekeepers
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.
+UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss)
 
 ---
 
-### 8. Former Kosovo PM released after supporters violently confront police
+### 8. What is the EU Civil Protection Mechanism activated for Serbia’s blast?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Former Kosovo prime minister Ramush Haradinaj has been released after he slapped a ruling party lawmaker in the face.
+As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss)
 
 ---
 
-### 9. Everton crush Fleetwood Town’s League Cup dream to reach semifinals
+### 9. US’s Bessent says the dollar’s reign will endure. Why he’s probably right
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.
+The greenback still has no serious challenger, despite the efforts of Washington&#039;s rivals.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss)
 
 ---
 

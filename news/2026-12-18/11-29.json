@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-18T11:29:39+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+            "description": "<p>Article URL: <a href=\"https://github.com/jonathanmuller/NoModem\">https://github.com/jonathanmuller/NoModem</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947421\">https://news.ycombinator.com/item?id=50947421</a></p>\n<p>Points: 85</p>\n<p># Comments: 17</p>",
+            "url": "https://github.com/jonathanmuller/NoModem",
+            "published": "Fri, 18 Dec 2026 05:40:48 +0000",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+            "description": "<p>Article URL: <a href=\"https://github.com/web-casa/divemakeup\">https://github.com/web-casa/divemakeup</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947359\">https://news.ycombinator.com/item?id=50947359</a></p>\n<p>Points: 56</p>\n<p># Comments: 25</p>",
+            "url": "https://github.com/web-casa/divemakeup",
+            "published": "Fri, 18 Dec 2026 05:30:04 +0000",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Hacker News community in your city",
+            "description": "<p>Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https://news.ycombinator.com/item?id=41539125\">https://news.ycombinator.com/item?id=41539125</a> - Sept 2024 (372 comments)</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947153\">https://news.ycombinator.com/item?id=50947153</a></p>\n<p>Points: 232</p>\n<p># Comments: 56</p>",
+            "url": "https://meet.hn",
+            "published": "Fri, 18 Dec 2026 04:55:30 +0000",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Judge me on the cost of living' says Burnham",
+            "description": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+            "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 06:00:23 GMT",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+            "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 05:44:39 GMT",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+            "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+            "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 02:38:57 GMT",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+            "description": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 07:49:13 +0000",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
+            "description": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 07:47:21 +0000",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
+            "description": "The greenback still has no serious challenger, despite the efforts of Washington&#039;s rivals.",
+            "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 07:41:40 +0000",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-18T11:29:39+03:30"
+        }
+    ]
+}
