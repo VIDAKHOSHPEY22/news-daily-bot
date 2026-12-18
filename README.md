@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 00:52:57
+**Last Update:** 2026-12-18 04:19:48
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Sprites (YC W22) is hiring an AI harness engineer in San Francisco
+### 1. 0prompt – Automated red-teaming, prompt injection, for LLM endpoints
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.workatastartup.com/jobs/131519">https://www.workatastartup.com/jobs/131519</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50942629">https://news.ycombinator.com/item?id=50942629</a></p>
-<p>Points: 0</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://github.com/12123124/0prompt">https://github.com/12123124/0prompt</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945211">https://news.ycombinator.com/item?id=50945211</a></p>
+<p>Points: 3</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.workatastartup.com/jobs/131519](https://www.workatastartup.com/jobs/131519)
+🔗 **Read more:** [https://github.com/12123124/0prompt](https://github.com/12123124/0prompt)
 
 ---
 
-### 2. 9.6 CVE in RedHat's Keycloak actively being exploited
+### 2. MLIR Visualization Tool
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://nvd.nist.gov/vuln/detail/cve-2026-127227">https://nvd.nist.gov/vuln/detail/cve-2026-127227</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50942394">https://news.ycombinator.com/item?id=50942394</a></p>
-<p>Points: 18</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://github.com/sriramster/MLIRViz">https://github.com/sriramster/MLIRViz</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945047">https://news.ycombinator.com/item?id=50945047</a></p>
+<p>Points: 3</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://nvd.nist.gov/vuln/detail/cve-2026-127227](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
+🔗 **Read more:** [https://github.com/sriramster/MLIRViz](https://github.com/sriramster/MLIRViz)
 
 ---
 
-### 3. Mojo v1.3.0
+### 3. Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mojolang.org/releases/v1.3.0/">https://mojolang.org/releases/v1.3.0/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50940786">https://news.ycombinator.com/item?id=50940786</a></p>
-<p>Points: 43</p>
-<p># Comments: 16</p>
+<p>Article URL: <a href="https://github.com/FedNazar/KittenRed">https://github.com/FedNazar/KittenRed</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944081">https://news.ycombinator.com/item?id=50944081</a></p>
+<p>Points: 28</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://mojolang.org/releases/v1.3.0/](https://mojolang.org/releases/v1.3.0/)
+🔗 **Read more:** [https://github.com/FedNazar/KittenRed](https://github.com/FedNazar/KittenRed)
 
 ---
 
@@ -84,94 +84,55 @@ The prime minister's plan claims to create a "clear vision" for the UK, with ann
 
 ---
 
-### 6. Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again
+### 6. New Epstein files bill becomes law after US Congress overrides Trump veto
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.
+The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US deputy ambassador to UN departs, leaving looming leadership gap
+### 7. Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Bruce&#039;s removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.
+The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss)
 
 ---
 
-### 8. UN envoys demand Israeli withdrawal from Syria after peacekeepers killed
+### 8. Egypt signs agreement with Board of Peace, Gaza body for police training
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.
+Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss)
 
 ---
 
-### 9. US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report
+### 9. Iran war live: Eight oil tankers hit in Hormuz in record single-day toll
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.
+Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss](https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone Yani
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
-
----
-
-### 11. Wildfire Marsh 2, Yuma, Arizona
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
-
----
-
-### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss)
 
 ---
 

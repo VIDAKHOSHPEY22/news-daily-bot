@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-18T04:19:48+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+            "description": "<p>Article URL: <a href=\"https://github.com/12123124/0prompt\">https://github.com/12123124/0prompt</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50945211\">https://news.ycombinator.com/item?id=50945211</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
+            "url": "https://github.com/12123124/0prompt",
+            "published": "Fri, 18 Dec 2026 00:26:19 +0000",
+            "fetched": "2026-12-18T04:19:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "MLIR Visualization Tool",
+            "description": "<p>Article URL: <a href=\"https://github.com/sriramster/MLIRViz\">https://github.com/sriramster/MLIRViz</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50945047\">https://news.ycombinator.com/item?id=50945047</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
+            "url": "https://github.com/sriramster/MLIRViz",
+            "published": "Fri, 18 Dec 2026 00:08:00 +0000",
+            "fetched": "2026-12-18T04:19:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+            "description": "<p>Article URL: <a href=\"https://github.com/FedNazar/KittenRed\">https://github.com/FedNazar/KittenRed</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50944081\">https://news.ycombinator.com/item?id=50944081</a></p>\n<p>Points: 28</p>\n<p># Comments: 6</p>",
+            "url": "https://github.com/FedNazar/KittenRed",
+            "published": "Thu, 17 Dec 2026 22:46:15 +0000",
+            "fetched": "2026-12-18T04:19:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 20:47:12 GMT",
+            "fetched": "2026-12-18T04:19:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What's in the prime minister's plan?",
+            "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+            "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 14:24:29 GMT",
+            "fetched": "2026-12-18T04:19:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 23:57:19 GMT",
+            "fetched": "2026-12-18T04:19:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+            "description": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 00:21:30 +0000",
+            "fetched": "2026-12-18T04:19:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+            "description": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 00:07:56 +0000",
+            "fetched": "2026-12-18T04:19:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+            "description": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 00:00:00 +0000",
+            "fetched": "2026-12-18T04:19:48+03:30"
+        }
+    ]
+}
