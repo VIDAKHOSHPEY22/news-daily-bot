@@ -1,16 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 17:37:14
+**Last Update:** 2026-12-18 18:25:54
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Why has the King got involved in Burnham's Lords plan?
+### 1. Contabo got pwned. How bad is it? They'd like to know too
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://chalmovsky.com/posts/contabo">https://chalmovsky.com/posts/contabo</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50951711">https://news.ycombinator.com/item?id=50951711</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://chalmovsky.com/posts/contabo](https://chalmovsky.com/posts/contabo)
+
+---
+
+### 2. Using Apple's foundation models in Wolfram Language sessions
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659">https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50951473">https://news.ycombinator.com/item?id=50951473</a></p>
+<p>Points: 17</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
+
+---
+
+### 3. Long Live Anna's Archive
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://murugappan.com/long-live-annas-archive/">https://murugappan.com/long-live-annas-archive/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50951237">https://news.ycombinator.com/item?id=50951237</a></p>
+<p>Points: 146</p>
+<p># Comments: 45</p>
+
+🔗 **Read more:** [https://murugappan.com/long-live-annas-archive/](https://murugappan.com/long-live-annas-archive/)
+
+---
+
+### 4. Britain can't be a 'museum state', says Burnham on Lords plans
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The PM tells the BBC an elected chamber would better represent the whole country - but the Tories say his plans are a "distraction".
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Why has the King got involved in Burnham's Lords plan?
 
 **Source:** BBC
 
@@ -23,7 +84,7 @@ The prime minister's 10-year plan, announced on Thursday, prompted a rare respon
 
 ---
 
-### 2. Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
+### 6. Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
 
 **Source:** BBC
 
@@ -36,20 +97,33 @@ The rare rebuke of Trump came hours after he vetoed the bill, arguing it put vic
 
 ---
 
-### 3. Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down
+### 7. Garbage piles up in Beirut amid Hezbollah protests
 
-**Source:** BBC
+**Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.
+Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss)
 
 ---
 
-### 4. Baby’s death in Gaza highlights Israel’s restrictions on essential supplies
+### 8. IPL vs PSL: The battle for cricket’s biggest stars
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+The Pakistan Super League is attracting major international cricket stars with lucrative deals.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss)
+
+---
+
+### 9. Baby’s death in Gaza highlights Israel’s restrictions on essential supplies
 
 **Source:** Al Jazeera
 
@@ -62,33 +136,7 @@ One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme
 
 ---
 
-### 5. Israel strike on peacekeepers in Syria: What the investigation shows so far
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Syria has pushed back on claims that the strike was a &#039;mistake&#039;, pointing to hundreds of recent Israeli incursions.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss)
-
----
-
-### 6. Why Iran is demanding compensation from five Arab countries over Iran war
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Tehran has also warned it will act against any country supporting the US naval blockade of its ports.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss)
-
----
-
-### 7. Tropical Cyclone Yani
+### 10. Tropical Cyclone Yani
 
 **Source:** NASA
 
@@ -101,7 +149,7 @@ Natural event: Severe Storms
 
 ---
 
-### 8. Wildfire Marsh 2, Yuma, Arizona
+### 11. Wildfire Marsh 2, Yuma, Arizona
 
 **Source:** NASA
 
@@ -114,7 +162,7 @@ Natural event: Wildfires
 
 ---
 
-### 9. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
 
 **Source:** NASA
 

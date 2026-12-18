@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-18T18:25:54+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Contabo got pwned. How bad is it? They'd like to know too",
+            "description": "<p>Article URL: <a href=\"https://chalmovsky.com/posts/contabo\">https://chalmovsky.com/posts/contabo</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951711\">https://news.ycombinator.com/item?id=50951711</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://chalmovsky.com/posts/contabo",
+            "published": "Fri, 18 Dec 2026 14:10:45 +0000",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Using Apple's foundation models in Wolfram Language sessions",
+            "description": "<p>Article URL: <a href=\"https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659\">https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951473\">https://news.ycombinator.com/item?id=50951473</a></p>\n<p>Points: 17</p>\n<p># Comments: 2</p>",
+            "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+            "published": "Fri, 18 Dec 2026 13:52:56 +0000",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Long Live Anna's Archive",
+            "description": "<p>Article URL: <a href=\"https://murugappan.com/long-live-annas-archive/\">https://murugappan.com/long-live-annas-archive/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951237\">https://news.ycombinator.com/item?id=50951237</a></p>\n<p>Points: 146</p>\n<p># Comments: 45</p>",
+            "url": "https://murugappan.com/long-live-annas-archive/",
+            "published": "Fri, 18 Dec 2026 13:33:32 +0000",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "description": "The PM tells the BBC an elected chamber would better represent the whole country - but the Tories say his plans are a \"distraction\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 14:47:37 GMT",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Why has the King got involved in Burnham's Lords plan?",
+            "description": "The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.",
+            "url": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 13:00:09 GMT",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+            "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 10:44:25 GMT",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Garbage piles up in Beirut amid Hezbollah protests",
+            "description": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 14:22:23 +0000",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "IPL vs PSL: The battle for cricket’s biggest stars",
+            "description": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 14:18:33 +0000",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+            "description": "One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 13:54:52 +0000",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone Yani",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
+            "published": "2026-12-11T18:00:00Z",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Wildfire Marsh 2, Yuma, Arizona",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140",
+            "published": "2026-12-11T07:03:00Z",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141",
+            "published": "2026-12-10T11:47:00Z",
+            "fetched": "2026-12-18T18:25:54+03:30"
+        }
+    ]
+}
