@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 23:08:36
+**Last Update:** 2026-12-19 02:25:03
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Personal data of 600k Belgians stolen in cyberattack on tax authority
+### 1. Immich v4.0
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/">https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50956133">https://news.ycombinator.com/item?id=50956133</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://immich.app/blog/v4.0.0-release">https://immich.app/blog/v4.0.0-release</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957839">https://news.ycombinator.com/item?id=50957839</a></p>
+<p>Points: 42</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/](https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/)
+🔗 **Read more:** [https://immich.app/blog/v4.0.0-release](https://immich.app/blog/v4.0.0-release)
 
 ---
 
-### 2. M 7.1 – East of Hokkaido, Japan
+### 2. GTA VI Now Playable at 30 FPS on Linux
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive">https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955630">https://news.ycombinator.com/item?id=50955630</a></p>
-<p>Points: 59</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://portwatch-vi.xyz/">https://portwatch-vi.xyz/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957790">https://news.ycombinator.com/item?id=50957790</a></p>
+<p>Points: 46</p>
+<p># Comments: 19</p>
 
-🔗 **Read more:** [https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)
+🔗 **Read more:** [https://portwatch-vi.xyz/](https://portwatch-vi.xyz/)
 
 ---
 
-### 3. DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate
+### 3. Muse Glimmer 30B
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/">https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955266">https://news.ycombinator.com/item?id=50955266</a></p>
-<p>Points: 16</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://dev.meta.ai/models/muse-glimmer">https://dev.meta.ai/models/muse-glimmer</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957517">https://news.ycombinator.com/item?id=50957517</a></p>
+<p>Points: 121</p>
+<p># Comments: 35</p>
 
-🔗 **Read more:** [https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/](https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/)
+🔗 **Read more:** [https://dev.meta.ai/models/muse-glimmer](https://dev.meta.ai/models/muse-glimmer)
 
 ---
 
-### 4. Britain can't be a 'museum state', says Burnham on Lords plans
+### 4. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Britain can't be a 'museum state', says Burnham on Lords plans
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ The PM tells the BBC his proposals would better represent the whole country - bu
 
 ---
 
-### 5. Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
+### 6. Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ Andy Burnham faces a huge challenge to get his Lords plan through - a row with t
 
 ---
 
-### 6. Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM
+### 7. Cuba’s GDP collapses, US imposes new sanctions: What we know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.
+The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss)
 
 ---
 
-### 8. Protesters rally outside Israeli Embassy in Kathmandu
+### 8. How UNESCO’s intangible heritage list became a political flashpoint
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.
+UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss](https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss)
 
 ---
 
-### 9. Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera
+### 9. US government to extend Trump tariff refunds to small importers
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Special envoy to Iraq and Syria says US seeks to &#039;encourage, assist and usher, not to control&#039; Iraqi government.
+Small importers previously excluded from the government&#039;s electronic tariff refund system will now be given access.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss)
 
 ---
 
