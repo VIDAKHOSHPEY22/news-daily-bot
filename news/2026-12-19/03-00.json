@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T03:00:59+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Immich v4.0",
+            "description": "<p>Article URL: <a href=\"https://immich.app/blog/v4.0.0-release\">https://immich.app/blog/v4.0.0-release</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957839\">https://news.ycombinator.com/item?id=50957839</a></p>\n<p>Points: 74</p>\n<p># Comments: 23</p>",
+            "url": "https://immich.app/blog/v4.0.0-release",
+            "published": "Fri, 18 Dec 2026 21:51:46 +0000",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "GTA VI Now Playable at 30 FPS on Linux",
+            "description": "<p>Article URL: <a href=\"https://portwatch-vi.xyz/\">https://portwatch-vi.xyz/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957790\">https://news.ycombinator.com/item?id=50957790</a></p>\n<p>Points: 98</p>\n<p># Comments: 53</p>",
+            "url": "https://portwatch-vi.xyz/",
+            "published": "Fri, 18 Dec 2026 21:47:17 +0000",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+            "description": "<p>Article URL: <a href=\"https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/\">https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957554\">https://news.ycombinator.com/item?id=50957554</a></p>\n<p>Points: 144</p>\n<p># Comments: 173</p>",
+            "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+            "published": "Fri, 18 Dec 2026 21:27:37 +0000",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "description": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 22:41:40 GMT",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "description": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+            "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:03:19 GMT",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+            "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+            "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 16:36:56 GMT",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+            "description": "Mourners gathered at a Brooklyn funeral home to remember &quot;Jacky&quot; Liang Jie Cai, Chinese chef killed in a subway assault.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 22:59:22 +0000",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+            "description": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 22:43:57 +0000",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+            "description": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+            "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 22:21:51 +0000",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T03:00:59+03:30"
+        }
+    ]
+}

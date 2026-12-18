@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 02:25:03
+**Last Update:** 2026-12-19 03:00:59
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://immich.app/blog/v4.0.0-release">https://immich.app/blog/v4.0.0-release</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957839">https://news.ycombinator.com/item?id=50957839</a></p>
-<p>Points: 42</p>
-<p># Comments: 5</p>
+<p>Points: 74</p>
+<p># Comments: 23</p>
 
 🔗 **Read more:** [https://immich.app/blog/v4.0.0-release](https://immich.app/blog/v4.0.0-release)
 
@@ -35,26 +35,26 @@
 **Description:**
 <p>Article URL: <a href="https://portwatch-vi.xyz/">https://portwatch-vi.xyz/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957790">https://news.ycombinator.com/item?id=50957790</a></p>
-<p>Points: 46</p>
-<p># Comments: 19</p>
+<p>Points: 98</p>
+<p># Comments: 53</p>
 
 🔗 **Read more:** [https://portwatch-vi.xyz/](https://portwatch-vi.xyz/)
 
 ---
 
-### 3. Muse Glimmer 30B
+### 3. Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://dev.meta.ai/models/muse-glimmer">https://dev.meta.ai/models/muse-glimmer</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957517">https://news.ycombinator.com/item?id=50957517</a></p>
-<p>Points: 121</p>
-<p># Comments: 35</p>
+<p>Article URL: <a href="https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/">https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957554">https://news.ycombinator.com/item?id=50957554</a></p>
+<p>Points: 144</p>
+<p># Comments: 173</p>
 
-🔗 **Read more:** [https://dev.meta.ai/models/muse-glimmer](https://dev.meta.ai/models/muse-glimmer)
+🔗 **Read more:** [https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
 
 ---
 
@@ -97,7 +97,20 @@ Andy Burnham faces a huge challenge to get his Lords plan through - a row with t
 
 ---
 
-### 7. Cuba’s GDP collapses, US imposes new sanctions: What we know
+### 7. Mourners honour Brooklyn subway station assault victim “Jacky”
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Mourners gathered at a Brooklyn funeral home to remember &quot;Jacky&quot; Liang Jie Cai, Chinese chef killed in a subway assault.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss)
+
+---
+
+### 8. Cuba’s GDP collapses, US imposes new sanctions: What we know
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ The US announced new sanctions targeting financial services, manufacturing and e
 
 ---
 
-### 8. How UNESCO’s intangible heritage list became a political flashpoint
+### 9. How UNESCO’s intangible heritage list became a political flashpoint
 
 **Source:** Al Jazeera
 
@@ -120,19 +133,6 @@ The US announced new sanctions targeting financial services, manufacturing and e
 UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.
 
 🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss](https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss)
-
----
-
-### 9. US government to extend Trump tariff refunds to small importers
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Small importers previously excluded from the government&#039;s electronic tariff refund system will now be given access.
-
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss)
 
 ---
 
