@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 18:25:54
+**Last Update:** 2026-12-18 22:34:27
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Contabo got pwned. How bad is it? They'd like to know too
+### 1. British tax agency was hacked and never told 8.5M people their data was stolen
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://chalmovsky.com/posts/contabo">https://chalmovsky.com/posts/contabo</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50951711">https://news.ycombinator.com/item?id=50951711</a></p>
-<p>Points: 4</p>
+<p>Article URL: <a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">https://therecord.media/british-tax-agency-hacked-and-never-told-victims</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955223">https://news.ycombinator.com/item?id=50955223</a></p>
+<p>Points: 11</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://chalmovsky.com/posts/contabo](https://chalmovsky.com/posts/contabo)
+🔗 **Read more:** [https://therecord.media/british-tax-agency-hacked-and-never-told-victims](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)
 
 ---
 
-### 2. Using Apple's foundation models in Wolfram Language sessions
+### 2. Major US retailers pull AI chatbot toys after troubling consumer tests
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659">https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50951473">https://news.ycombinator.com/item?id=50951473</a></p>
-<p>Points: 17</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc">https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955160">https://news.ycombinator.com/item?id=50955160</a></p>
+<p>Points: 9</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
+🔗 **Read more:** [https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)
 
 ---
 
-### 3. Long Live Anna's Archive
+### 3. Anna's Archive Torrent Swarm Triage
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://murugappan.com/long-live-annas-archive/">https://murugappan.com/long-live-annas-archive/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50951237">https://news.ycombinator.com/item?id=50951237</a></p>
-<p>Points: 146</p>
-<p># Comments: 45</p>
+<p>Article URL: <a href="https://project-elyx.github.io/ATor/">https://project-elyx.github.io/ATor/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50955002">https://news.ycombinator.com/item?id=50955002</a></p>
+<p>Points: 160</p>
+<p># Comments: 47</p>
 
-🔗 **Read more:** [https://murugappan.com/long-live-annas-archive/](https://murugappan.com/long-live-annas-archive/)
+🔗 **Read more:** [https://project-elyx.github.io/ATor/](https://project-elyx.github.io/ATor/)
 
 ---
 
@@ -65,91 +65,78 @@
 **Category:** world
 
 **Description:**
-The PM tells the BBC an elected chamber would better represent the whole country - but the Tories say his plans are a "distraction".
+The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Why has the King got involved in Burnham's Lords plan?
+### 5. Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.
+Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
+### 6. Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
+Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Garbage piles up in Beirut amid Hezbollah protests
+### 7. Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.
+US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss)
 
 ---
 
-### 8. IPL vs PSL: The battle for cricket’s biggest stars
+### 8. Protesters rally outside Israeli Embassy in Kathmandu
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Pakistan Super League is attracting major international cricket stars with lucrative deals.
+Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss)
 
 ---
 
-### 9. Baby’s death in Gaza highlights Israel’s restrictions on essential supplies
+### 9. Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.
+Special envoy to Iraq and Syria says US seeks to &#039;encourage, assist and usher, not to control&#039; Iraqi government.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone Yani
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss)
 
 ---
 
-### 11. Wildfire Marsh 2, Yuma, Arizona
+### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -158,11 +145,11 @@ Natural event: Severe Storms
 **Description:**
 Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27140)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 
-### 12. Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington
+### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
 
 **Source:** NASA
 
@@ -171,7 +158,20 @@ Natural event: Wildfires
 **Description:**
 Natural event: Wildfires
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27141)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+
+---
+
+### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
 
 ---
 
