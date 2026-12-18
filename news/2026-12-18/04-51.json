@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-18T04:51:23+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Mathocalypse Tracker",
+            "description": "<p>Article URL: <a href=\"https://defensesindepth.bio/mathocalypse-tracker/\">https://defensesindepth.bio/mathocalypse-tracker/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50945279\">https://news.ycombinator.com/item?id=50945279</a></p>\n<p>Points: 23</p>\n<p># Comments: 6</p>",
+            "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+            "published": "Fri, 18 Dec 2026 00:33:39 +0000",
+            "fetched": "2026-12-18T04:51:23+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Π1: Expanding the Horizon of Physical Autonomy",
+            "description": "<p>Article URL: <a href=\"https://www.pi.website/blog/pi1\">https://www.pi.website/blog/pi1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50945268\">https://news.ycombinator.com/item?id=50945268</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+            "url": "https://www.pi.website/blog/pi1",
+            "published": "Fri, 18 Dec 2026 00:32:18 +0000",
+            "fetched": "2026-12-18T04:51:23+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+            "description": "<p>Article URL: <a href=\"https://github.com/FedNazar/KittenRed\">https://github.com/FedNazar/KittenRed</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50944081\">https://news.ycombinator.com/item?id=50944081</a></p>\n<p>Points: 36</p>\n<p># Comments: 7</p>",
+            "url": "https://github.com/FedNazar/KittenRed",
+            "published": "Thu, 17 Dec 2026 22:46:15 +0000",
+            "fetched": "2026-12-18T04:51:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 20:47:12 GMT",
+            "fetched": "2026-12-18T04:51:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What's in the prime minister's plan?",
+            "description": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+            "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 14:24:29 GMT",
+            "fetched": "2026-12-18T04:51:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 17 Dec 2026 23:57:19 GMT",
+            "fetched": "2026-12-18T04:51:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Republicans defy Trump and override veto to release Epstein files",
+            "description": "Republican lawmakers have joined Democrats to override Trump&#039;s veto of a law forcing the release of more Epstein files.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 01:01:40 +0000",
+            "fetched": "2026-12-18T04:51:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+            "description": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 00:21:30 +0000",
+            "fetched": "2026-12-18T04:51:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+            "description": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+            "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+            "published": "Fri, 18 Dec 2026 00:07:56 +0000",
+            "fetched": "2026-12-18T04:51:23+03:30"
+        }
+    ]
+}

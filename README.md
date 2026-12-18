@@ -1,44 +1,44 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-18 04:19:48
+**Last Update:** 2026-12-18 04:51:23
 
 **Total News:** 9
 
-**Sources:** BBC, Hacker News, Al Jazeera
+**Sources:** Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. 0prompt – Automated red-teaming, prompt injection, for LLM endpoints
+### 1. Mathocalypse Tracker
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/12123124/0prompt">https://github.com/12123124/0prompt</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945211">https://news.ycombinator.com/item?id=50945211</a></p>
-<p>Points: 3</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://defensesindepth.bio/mathocalypse-tracker/">https://defensesindepth.bio/mathocalypse-tracker/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945279">https://news.ycombinator.com/item?id=50945279</a></p>
+<p>Points: 23</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://github.com/12123124/0prompt](https://github.com/12123124/0prompt)
+🔗 **Read more:** [https://defensesindepth.bio/mathocalypse-tracker/](https://defensesindepth.bio/mathocalypse-tracker/)
 
 ---
 
-### 2. MLIR Visualization Tool
+### 2. Π1: Expanding the Horizon of Physical Autonomy
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/sriramster/MLIRViz">https://github.com/sriramster/MLIRViz</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945047">https://news.ycombinator.com/item?id=50945047</a></p>
-<p>Points: 3</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.pi.website/blog/pi1">https://www.pi.website/blog/pi1</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945268">https://news.ycombinator.com/item?id=50945268</a></p>
+<p>Points: 6</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/sriramster/MLIRViz](https://github.com/sriramster/MLIRViz)
+🔗 **Read more:** [https://www.pi.website/blog/pi1](https://www.pi.website/blog/pi1)
 
 ---
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/FedNazar/KittenRed">https://github.com/FedNazar/KittenRed</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944081">https://news.ycombinator.com/item?id=50944081</a></p>
-<p>Points: 28</p>
-<p># Comments: 6</p>
+<p>Points: 36</p>
+<p># Comments: 7</p>
 
 🔗 **Read more:** [https://github.com/FedNazar/KittenRed](https://github.com/FedNazar/KittenRed)
 
@@ -97,7 +97,20 @@ The rare rebuke of Trump came hours after he vetoed the bill, arguing it put vic
 
 ---
 
-### 7. Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds
+### 7. Republicans defy Trump and override veto to release Epstein files
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Republican lawmakers have joined Democrats to override Trump&#039;s veto of a law forcing the release of more Epstein files.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss)
+
+---
+
+### 8. Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ The US House Ethics Committee has accused the outgoing Republican lawmaker of vi
 
 ---
 
-### 8. Egypt signs agreement with Board of Peace, Gaza body for police training
+### 9. Egypt signs agreement with Board of Peace, Gaza body for police training
 
 **Source:** Al Jazeera
 
@@ -120,19 +133,6 @@ The US House Ethics Committee has accused the outgoing Republican lawmaker of vi
 Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss](https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss)
-
----
-
-### 9. Iran war live: Eight oil tankers hit in Hormuz in record single-day toll
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss)
 
 ---
 
