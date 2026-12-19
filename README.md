@@ -1,61 +1,62 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 23:12:12
+**Last Update:** 2026-12-20 01:53:12
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. It's Time to Declaude
+### 1. Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/ylecun/status/2134295429923676256">https://twitter.com/ylecun/status/2134295429923676256</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968602">https://news.ycombinator.com/item?id=50968602</a></p>
-<p>Points: 15</p>
+<p>Article URL: <a href="https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html">https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50969462">https://news.ycombinator.com/item?id=50969462</a></p>
+<p>Points: 11</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://twitter.com/ylecun/status/2134295429923676256](https://twitter.com/ylecun/status/2134295429923676256)
+🔗 **Read more:** [https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
 
 ---
 
-### 2. Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code
+### 2. License plate cameras appear to violate Pennsylvania law against surveillance
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my "machine learning for biology" code.</p>
+<p>Article URL: <a href="https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/">https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50969015">https://news.ycombinator.com/item?id=50969015</a></p>
+<p>Points: 85</p>
+<p># Comments: 19</p>
+
+🔗 **Read more:** [https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/)
+
+---
+
+### 3. Tell HN: LinkedIn is resorting to fraud to sell premium
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>I offer "services" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can "request" services. This goes into a request queue that you can view.<p>Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription.<p>However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren't requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don't opt in for their highest premium package (which I did) it won't show you the list. I tried downgrading/upgrading different plans and it didn't change my requests list at all.<p>Finally someone on Reddit mentioned it's the same old dating site tactic - Pretend to show you blurred faces of users that don't exist to get you to upgrade.<p>I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised.<p>So, I tried to open a support ticket. No response. I tried their chat support. It's AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service.
+Finally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them.<p>Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund.<p>LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium.</p>
 <hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968353">https://news.ycombinator.com/item?id=50968353</a></p>
-<p>Points: 223</p>
-<p># Comments: 81</p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968901">https://news.ycombinator.com/item?id=50968901</a></p>
+<p>Points: 239</p>
+<p># Comments: 37</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50968353](https://news.ycombinator.com/item?id=50968353)
-
----
-
-### 3. SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege">https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968279">https://news.ycombinator.com/item?id=50968279</a></p>
-<p>Points: 47</p>
-<p># Comments: 12</p>
-
-🔗 **Read more:** [https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50968901](https://news.ycombinator.com/item?id=50968901)
 
 ---
 
@@ -72,68 +73,68 @@ Concern has been growing across Europe over Russian moves against countries back
 
 ---
 
-### 5. Cambridge chancellor denies misconduct towards students after university investigation
+### 5. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
+Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
+### 6. Strictly Come Dancing crowns its latest winner
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
+The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Why Nigeria’s battleground state is split ahead of January elections
+### 7. Police fire tear gas as anti-government protests sweep France
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.
+Police fired tear gas and arrested hundreds as anti-government protests swept across France.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss)
 
 ---
 
-### 8. Jerusalem’s Latin Patriarch visits Gaza City
+### 8. Three survivors rescued after US boat strike in Pacific
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.
+Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss)
 
 ---
 
-### 9. China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy
+### 9. Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.
+Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss)
 
 ---
 
