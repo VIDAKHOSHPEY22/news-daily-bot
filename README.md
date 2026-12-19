@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 19:17:17
+**Last Update:** 2026-12-19 22:08:01
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic is becoming one of the greatest threats to scientific freedom
+### 1. Brilliant Computer Chip Diné Weaving
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/mark_k/status/2134189805395120497">https://twitter.com/mark_k/status/2134189805395120497</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50965083">https://news.ycombinator.com/item?id=50965083</a></p>
-<p>Points: 139</p>
-<p># Comments: 47</p>
+<p>Article URL: <a href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967977">https://news.ycombinator.com/item?id=50967977</a></p>
+<p>Points: 14</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://twitter.com/mark_k/status/2134189805395120497](https://twitter.com/mark_k/status/2134189805395120497)
+🔗 **Read more:** [http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
 
 ---
 
-### 2. Former employees say OpenAI and Anthropic prioritized winning over safety
+### 2. Are we over Electron yet?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety">https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50964854">https://news.ycombinator.com/item?id=50964854</a></p>
-<p>Points: 69</p>
-<p># Comments: 55</p>
+<p>Article URL: <a href="https://areweoverelectronyet.com/">https://areweoverelectronyet.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967898">https://news.ycombinator.com/item?id=50967898</a></p>
+<p>Points: 13</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
+🔗 **Read more:** [https://areweoverelectronyet.com/](https://areweoverelectronyet.com/)
 
 ---
 
-### 3. The Wastefulness of Tech
+### 3. New antibiotic found in Canadian soil targets bacteria that causes tuberculosis
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50964784">https://news.ycombinator.com/item?id=50964784</a></p>
-<p>Points: 180</p>
-<p># Comments: 100</p>
+<p>Article URL: <a href="https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/">https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967791">https://news.ycombinator.com/item?id=50967791</a></p>
+<p>Points: 27</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
+🔗 **Read more:** [https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/](https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/)
 
 ---
 
@@ -65,7 +65,7 @@
 **Category:** world
 
 **Description:**
-Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.
+Concern has been growing across Europe over Russian moves against countries backing Ukraine.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
 
@@ -84,55 +84,94 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 
 ---
 
-### 6. Glasgow carnival ride accident 'was like watching a car crash'
+### 6. Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.
+The explorer's stepson tells the BBC that he expected any reunion to be "emotionally overwhelming".
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Jerusalem Daily: Israel tightens grip on occupied West Bank
+### 7. China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.
+Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss)
 
 ---
 
-### 8. US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others
+### 8. As the US slashes food aid, charities in its capital struggle to keep up
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.
+Across the US, millions of people per month receive aid from the largest food assistance programme in the country.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss)
 
 ---
 
-### 9. Liverpool vs Tottenham Hotspur LIVE: Premier League
+### 9. Gas station explosion injures several and destroys cars in Nigeria
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.
+An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss)
+
+---
+
+### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+
+---
+
+### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+
+---
+
+### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
 
 ---
 

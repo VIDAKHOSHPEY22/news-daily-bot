@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T22:08:01+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Brilliant Computer Chip Diné Weaving",
+            "description": "<p>Article URL: <a href=\"http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967977\">https://news.ycombinator.com/item?id=50967977</a></p>\n<p>Points: 14</p>\n<p># Comments: 2</p>",
+            "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+            "published": "Sat, 19 Dec 2026 17:58:06 +0000",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Are we over Electron yet?",
+            "description": "<p>Article URL: <a href=\"https://areweoverelectronyet.com/\">https://areweoverelectronyet.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967898\">https://news.ycombinator.com/item?id=50967898</a></p>\n<p>Points: 13</p>\n<p># Comments: 0</p>",
+            "url": "https://areweoverelectronyet.com/",
+            "published": "Sat, 19 Dec 2026 17:52:01 +0000",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+            "description": "<p>Article URL: <a href=\"https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/\">https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967791\">https://news.ycombinator.com/item?id=50967791</a></p>\n<p>Points: 27</p>\n<p># Comments: 6</p>",
+            "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+            "published": "Sat, 19 Dec 2026 17:41:49 +0000",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+            "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+            "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+            "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 10:21:20 GMT",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+            "description": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 18:04:30 +0000",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+            "description": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 17:52:54 +0000",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gas station explosion injures several and destroys cars in Nigeria",
+            "description": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 17:22:24 +0000",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T22:08:01+03:30"
+        }
+    ]
+}
