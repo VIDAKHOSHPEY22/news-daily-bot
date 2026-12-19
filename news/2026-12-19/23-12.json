@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T23:12:12+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "It's Time to Declaude",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/ylecun/status/2134295429923676256\">https://twitter.com/ylecun/status/2134295429923676256</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968602\">https://news.ycombinator.com/item?id=50968602</a></p>\n<p>Points: 15</p>\n<p># Comments: 0</p>",
+            "url": "https://twitter.com/ylecun/status/2134295429923676256",
+            "published": "Sat, 19 Dec 2026 18:51:14 +0000",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+            "description": "<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968353\">https://news.ycombinator.com/item?id=50968353</a></p>\n<p>Points: 223</p>\n<p># Comments: 81</p>",
+            "url": "https://news.ycombinator.com/item?id=50968353",
+            "published": "Sat, 19 Dec 2026 18:29:30 +0000",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+            "description": "<p>Article URL: <a href=\"https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege\">https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968279\">https://news.ycombinator.com/item?id=50968279</a></p>\n<p>Points: 47</p>\n<p># Comments: 12</p>",
+            "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+            "published": "Sat, 19 Dec 2026 18:23:30 +0000",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+            "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+            "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+            "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 10:21:20 GMT",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why Nigeria’s battleground state is split ahead of January elections",
+            "description": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 19:33:09 +0000",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+            "description": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 19:28:57 +0000",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+            "description": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 18:04:30 +0000",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T23:12:12+03:30"
+        }
+    ]
+}

@@ -1,60 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 22:08:01
+**Last Update:** 2026-12-19 23:12:12
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, NASA, BBC
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Brilliant Computer Chip Diné Weaving
+### 1. It's Time to Declaude
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967977">https://news.ycombinator.com/item?id=50967977</a></p>
-<p>Points: 14</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
-
----
-
-### 2. Are we over Electron yet?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://areweoverelectronyet.com/">https://areweoverelectronyet.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967898">https://news.ycombinator.com/item?id=50967898</a></p>
-<p>Points: 13</p>
+<p>Article URL: <a href="https://twitter.com/ylecun/status/2134295429923676256">https://twitter.com/ylecun/status/2134295429923676256</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968602">https://news.ycombinator.com/item?id=50968602</a></p>
+<p>Points: 15</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://areweoverelectronyet.com/](https://areweoverelectronyet.com/)
+🔗 **Read more:** [https://twitter.com/ylecun/status/2134295429923676256](https://twitter.com/ylecun/status/2134295429923676256)
 
 ---
 
-### 3. New antibiotic found in Canadian soil targets bacteria that causes tuberculosis
+### 2. Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/">https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50967791">https://news.ycombinator.com/item?id=50967791</a></p>
-<p>Points: 27</p>
-<p># Comments: 6</p>
+<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my "machine learning for biology" code.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968353">https://news.ycombinator.com/item?id=50968353</a></p>
+<p>Points: 223</p>
+<p># Comments: 81</p>
 
-🔗 **Read more:** [https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/](https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50968353](https://news.ycombinator.com/item?id=50968353)
+
+---
+
+### 3. SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege">https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50968279">https://news.ycombinator.com/item?id=50968279</a></p>
+<p>Points: 47</p>
+<p># Comments: 12</p>
+
+🔗 **Read more:** [https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege)
 
 ---
 
@@ -97,7 +98,33 @@ The explorer's stepson tells the BBC that he expected any reunion to be "emotion
 
 ---
 
-### 7. China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy
+### 7. Why Nigeria’s battleground state is split ahead of January elections
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss)
+
+---
+
+### 8. Jerusalem’s Latin Patriarch visits Gaza City
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss)
+
+---
+
+### 9. China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy
 
 **Source:** Al Jazeera
 
@@ -107,32 +134,6 @@ The explorer's stepson tells the BBC that he expected any reunion to be "emotion
 Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss)
-
----
-
-### 8. As the US slashes food aid, charities in its capital struggle to keep up
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Across the US, millions of people per month receive aid from the largest food assistance programme in the country.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss)
-
----
-
-### 9. Gas station explosion injures several and destroys cars in Nigeria
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss)
 
 ---
 
