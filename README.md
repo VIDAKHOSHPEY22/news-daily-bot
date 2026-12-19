@@ -1,65 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 08:22:55
+**Last Update:** 2026-12-19 11:41:31
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: How can one help improve open models?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960937">https://news.ycombinator.com/item?id=50960937</a></p>
-<p>Points: 78</p>
-<p># Comments: 29</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=50960937](https://news.ycombinator.com/item?id=50960937)
-
----
-
-### 2. Expanding our safeguards on AI research
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960304">https://news.ycombinator.com/item?id=50960304</a></p>
-<p>Points: 183</p>
-<p># Comments: 110</p>
-
-🔗 **Read more:** [https://www.anthropic.com/news/expanding-safeguards-ai-research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-
----
-
-### 3. Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://weirdware.io/aurora/cyberpunk-performance.html">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960211">https://news.ycombinator.com/item?id=50960211</a></p>
-<p>Points: 106</p>
-<p># Comments: 68</p>
-
-🔗 **Read more:** [https://weirdware.io/aurora/cyberpunk-performance.html](https://weirdware.io/aurora/cyberpunk-performance.html)
-
----
-
-### 4. Cambridge chancellor denies misconduct towards students after university investigation
+### 1. Cambridge chancellor denies misconduct towards students after university investigation
 
 **Source:** BBC
 
@@ -72,7 +23,20 @@ The university says it has investigated Labour peer Lord Chris Smith over "inapp
 
 ---
 
-### 5. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+### 2. Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 3. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 
 **Source:** BBC
 
@@ -85,59 +49,46 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 ---
 
-### 6. Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Hezbollah supporters launch fireworks toward govt headquarters
+### 4. White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah supporters launch fireworks toward govt headquarters
+Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss)
 
 ---
 
-### 8. UN to appoint caretaker leader after failing to pick new secretary-general
+### 5. Diaz scores to put Bayern back on the winning trail against Bremen
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres&#039;s term ends on December 31.
+Vincent Kompany&#039;s Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss)
 
 ---
 
-### 9. Bolivian teachers clash with police at rally against education reforms
+### 6. UN extends peacekeeping mission in DR Congo for a year
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.
+France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss)
 
 ---
 
-### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 7. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -150,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+### 8. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
 
 **Source:** NASA
 
@@ -163,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+### 9. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
 
 **Source:** NASA
 

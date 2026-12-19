@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-19T11:41:31+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 03:02:12 GMT",
+            "fetched": "2026-12-19T11:41:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+            "description": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+            "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 04:28:08 GMT",
+            "fetched": "2026-12-19T11:41:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 23:54:54 GMT",
+            "fetched": "2026-12-19T11:41:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+            "description": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 07:49:57 +0000",
+            "fetched": "2026-12-19T11:41:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+            "description": "Vincent Kompany&#039;s Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
+            "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 07:24:33 +0000",
+            "fetched": "2026-12-19T11:41:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UN extends peacekeeping mission in DR Congo for a year",
+            "description": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 07:17:08 +0000",
+            "fetched": "2026-12-19T11:41:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T11:41:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T11:41:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T11:41:31+03:30"
+        }
+    ]
+}
