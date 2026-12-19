@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T14:06:43+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+            "description": "<p>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<p>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<p>Has anyone resolved a similar registrar lockout issue?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50962809\">https://news.ycombinator.com/item?id=50962809</a></p>\n<p>Points: 24</p>\n<p># Comments: 2</p>",
+            "url": "https://news.ycombinator.com/item?id=50962809",
+            "published": "Sat, 19 Dec 2026 08:04:59 +0000",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: ML News – Hacker News for machine learning related content",
+            "description": "<p>I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see <a href=\"https://tradernews.fyi\" rel=\"nofollow\">https://tradernews.fyi</a> and <a href=\"https://venturenews.fyi\" rel=\"nofollow\">https://venturenews.fyi</a>).<p>ML News (<a href=\"https://mlnews.fyi/\" rel=\"nofollow\">https://mlnews.fyi/</a>) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.<p>It also has:<p>* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. <a href=\"https://mlnews.fyi/?eval=vending-bench-2\" rel=\"nofollow\">https://mlnews.fyi/?eval=vending-bench-2</a>.<p>* A place to quickly see OpenRouter's latest traffic + spend stats: <a href=\"https://mlnews.fyi/?mltab=traffic\" rel=\"nofollow\">https://mlnews.fyi/?mltab=traffic</a><p>Another fun thing I have the content research agents do is read the ML papers they find and produce very simple summaries of the underlying concepts (so you can learn something from them even if you are not a ML expert).<p>For example, this paper:<p><a href=\"https://arxiv.org/abs/2612.09835\" rel=\"nofollow\">https://arxiv.org/abs/2612.09835</a> (Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases) - pretty complicated unless you know about this part of ML post training/evaluation.<p>Comes with this simple explainer, which at least teaches you something basic/new: <a href=\"https://smalldocs.org/p/words-as-coordinates-simple-visual-explainer-UWHHx5hna9oCe68G\" rel=\"nofollow\">https://smalldocs.org/p/words-as-coordinates-simple-visual-e...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50962553\">https://news.ycombinator.com/item?id=50962553</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://mlnews.fyi/",
+            "published": "Sat, 19 Dec 2026 07:25:36 +0000",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Discord: Enabling Project Phoenix",
+            "description": "<p>Article URL: <a href=\"http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/\">http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50962124\">https://news.ycombinator.com/item?id=50962124</a></p>\n<p>Points: 20</p>\n<p># Comments: 18</p>",
+            "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+            "published": "Sat, 19 Dec 2026 06:16:28 +0000",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 10:25:40 GMT",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+            "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+            "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 10:21:20 GMT",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 23:54:54 GMT",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+            "description": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 10:17:20 +0000",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+            "description": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 08:55:02 +0000",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+            "description": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+            "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 08:53:59 +0000",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T14:06:43+03:30"
+        }
+    ]
+}
