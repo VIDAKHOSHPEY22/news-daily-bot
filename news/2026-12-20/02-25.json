@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-20T02:25:13+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Don't Pay Claude API Rates",
+            "description": "<p>Article URL: <a href=\"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971112\">https://news.ycombinator.com/item?id=50971112</a></p>\n<p>Points: 18</p>\n<p># Comments: 0</p>",
+            "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+            "published": "Sat, 19 Dec 2026 22:47:07 +0000",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "SSHush – a policy-aware SSH agent",
+            "description": "<p>Article URL: <a href=\"https://sshu.sh/\">https://sshu.sh/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50970919\">https://news.ycombinator.com/item?id=50970919</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://sshu.sh/",
+            "published": "Sat, 19 Dec 2026 22:27:57 +0000",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+            "description": "<p>Article URL: <a href=\"https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/\">https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50969998\">https://news.ycombinator.com/item?id=50969998</a></p>\n<p>Points: 9</p>\n<p># Comments: 1</p>",
+            "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+            "published": "Sat, 19 Dec 2026 20:49:45 +0000",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+            "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+            "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 20:38:17 GMT",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Strictly Come Dancing crowns its latest winner",
+            "description": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+            "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 21:49:01 GMT",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+            "description": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
+            "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 22:11:36 +0000",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+            "description": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 22:00:39 +0000",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Police fire tear gas as anti-government protests sweep France",
+            "description": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 21:53:46 +0000",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T02:25:13+03:30"
+        }
+    ]
+}
