@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-19T08:22:55+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: How can one help improve open models?",
+            "description": "<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960937\">https://news.ycombinator.com/item?id=50960937</a></p>\n<p>Points: 78</p>\n<p># Comments: 29</p>",
+            "url": "https://news.ycombinator.com/item?id=50960937",
+            "published": "Sat, 19 Dec 2026 03:07:18 +0000",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Expanding our safeguards on AI research",
+            "description": "<p>Article URL: <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960304\">https://news.ycombinator.com/item?id=50960304</a></p>\n<p>Points: 183</p>\n<p># Comments: 110</p>",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+            "published": "Sat, 19 Dec 2026 01:45:19 +0000",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+            "description": "<p>Article URL: <a href=\"https://weirdware.io/aurora/cyberpunk-performance.html\">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960211\">https://news.ycombinator.com/item?id=50960211</a></p>\n<p>Points: 106</p>\n<p># Comments: 68</p>",
+            "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+            "published": "Sat, 19 Dec 2026 01:31:44 +0000",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 03:02:12 GMT",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 18 Dec 2026 23:54:54 GMT",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+            "description": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+            "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 00:16:22 GMT",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah supporters launch fireworks toward govt headquarters",
+            "description": "Hezbollah supporters launch fireworks toward govt headquarters",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 04:06:15 +0000",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
+            "description": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres&#039;s term ends on December 31.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 03:28:14 +0000",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Bolivian teachers clash with police at rally against education reforms",
+            "description": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 03:16:04 +0000",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-19T08:22:55+03:30"
+        }
+    ]
+}

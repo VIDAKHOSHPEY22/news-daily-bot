@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 05:53:11
+**Last Update:** 2026-12-19 08:22:55
 
 **Total News:** 12
 
@@ -10,7 +10,24 @@
 
 ## 📰 Latest News
 
-### 1. Expanding our safeguards on AI research
+### 1. Ask HN: How can one help improve open models?
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960937">https://news.ycombinator.com/item?id=50960937</a></p>
+<p>Points: 78</p>
+<p># Comments: 29</p>
+
+🔗 **Read more:** [https://news.ycombinator.com/item?id=50960937](https://news.ycombinator.com/item?id=50960937)
+
+---
+
+### 2. Expanding our safeguards on AI research
 
 **Source:** Hacker News
 
@@ -19,14 +36,14 @@
 **Description:**
 <p>Article URL: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960304">https://news.ycombinator.com/item?id=50960304</a></p>
-<p>Points: 18</p>
-<p># Comments: 7</p>
+<p>Points: 183</p>
+<p># Comments: 110</p>
 
 🔗 **Read more:** [https://www.anthropic.com/news/expanding-safeguards-ai-research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 ---
 
-### 2. Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
+### 3. Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
 
 **Source:** Hacker News
 
@@ -35,30 +52,27 @@
 **Description:**
 <p>Article URL: <a href="https://weirdware.io/aurora/cyberpunk-performance.html">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960211">https://news.ycombinator.com/item?id=50960211</a></p>
-<p>Points: 33</p>
-<p># Comments: 13</p>
+<p>Points: 106</p>
+<p># Comments: 68</p>
 
 🔗 **Read more:** [https://weirdware.io/aurora/cyberpunk-performance.html](https://weirdware.io/aurora/cyberpunk-performance.html)
 
 ---
 
-### 3. Muse Video 2
+### 4. Cambridge chancellor denies misconduct towards students after university investigation
 
-**Source:** Hacker News
+**Source:** BBC
 
-**Category:** technology
+**Category:** world
 
 **Description:**
-<p>Article URL: <a href="https://dev.meta.ai/models/muse-video">https://dev.meta.ai/models/muse-video</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960160">https://news.ycombinator.com/item?id=50960160</a></p>
-<p>Points: 34</p>
-<p># Comments: 18</p>
+The university says it has investigated Labour peer Lord Chris Smith over "inappropriate staff-student relationships", claims he denies.
 
-🔗 **Read more:** [https://dev.meta.ai/models/muse-video](https://dev.meta.ai/models/muse-video)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
+### 5. Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 
 **Source:** BBC
 
@@ -71,7 +85,7 @@ Before the sentence, Brian Thompson's family offered tearful testimony and Mangi
 
 ---
 
-### 5. Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
+### 6. Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
 
 **Source:** BBC
 
@@ -84,55 +98,42 @@ Luigi Mangione was sentenced to more than 35 years in prison after admitting to 
 
 ---
 
-### 6. Married at First Sight UK cast members urge Ofcom to investigate show
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Belgian inmates stage prison break worthy of cinema
+### 7. Hezbollah supporters launch fireworks toward govt headquarters
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.
+Hezbollah supporters launch fireworks toward govt headquarters
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss)
 
 ---
 
-### 8. Death toll from mudslide in Peruvian Andes rises to 21
+### 8. UN to appoint caretaker leader after failing to pick new secretary-general
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.
+Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres&#039;s term ends on December 31.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss)
 
 ---
 
-### 9. Trump threatens to pull US troops in meeting with South Korean leader
+### 9. Bolivian teachers clash with police at rally against education reforms
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump threatens to pull US troops in meeting with South Korean leader
+Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss)
 
 ---
 
