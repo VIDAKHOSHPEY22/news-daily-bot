@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-19T19:17:17+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/mark_k/status/2134189805395120497\">https://twitter.com/mark_k/status/2134189805395120497</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965083\">https://news.ycombinator.com/item?id=50965083</a></p>\n<p>Points: 139</p>\n<p># Comments: 47</p>",
+            "url": "https://twitter.com/mark_k/status/2134189805395120497",
+            "published": "Sat, 19 Dec 2026 14:06:24 +0000",
+            "fetched": "2026-12-19T19:17:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+            "description": "<p>Article URL: <a href=\"https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety\">https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964854\">https://news.ycombinator.com/item?id=50964854</a></p>\n<p>Points: 69</p>\n<p># Comments: 55</p>",
+            "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+            "published": "Sat, 19 Dec 2026 13:39:22 +0000",
+            "fetched": "2026-12-19T19:17:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Wastefulness of Tech",
+            "description": "<p>Article URL: <a href=\"https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\">https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964784\">https://news.ycombinator.com/item?id=50964784</a></p>\n<p>Points: 180</p>\n<p># Comments: 100</p>",
+            "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+            "published": "Sat, 19 Dec 2026 13:30:02 +0000",
+            "fetched": "2026-12-19T19:17:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+            "description": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+            "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 15:05:05 GMT",
+            "fetched": "2026-12-19T19:17:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 14:49:15 GMT",
+            "fetched": "2026-12-19T19:17:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+            "description": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.",
+            "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 12:59:24 GMT",
+            "fetched": "2026-12-19T19:17:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+            "description": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 15:11:58 +0000",
+            "fetched": "2026-12-19T19:17:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+            "description": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 15:11:18 +0000",
+            "fetched": "2026-12-19T19:17:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+            "description": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+            "published": "Sat, 19 Dec 2026 14:30:00 +0000",
+            "fetched": "2026-12-19T19:17:17+03:30"
+        }
+    ]
+}
