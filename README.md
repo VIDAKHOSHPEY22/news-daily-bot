@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-19 03:00:59
+**Last Update:** 2026-12-19 05:53:11
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Immich v4.0
+### 1. Expanding our safeguards on AI research
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://immich.app/blog/v4.0.0-release">https://immich.app/blog/v4.0.0-release</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957839">https://news.ycombinator.com/item?id=50957839</a></p>
-<p>Points: 74</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960304">https://news.ycombinator.com/item?id=50960304</a></p>
+<p>Points: 18</p>
+<p># Comments: 7</p>
 
-🔗 **Read more:** [https://immich.app/blog/v4.0.0-release](https://immich.app/blog/v4.0.0-release)
+🔗 **Read more:** [https://www.anthropic.com/news/expanding-safeguards-ai-research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
 ---
 
-### 2. GTA VI Now Playable at 30 FPS on Linux
+### 2. Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://portwatch-vi.xyz/">https://portwatch-vi.xyz/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957790">https://news.ycombinator.com/item?id=50957790</a></p>
-<p>Points: 98</p>
-<p># Comments: 53</p>
+<p>Article URL: <a href="https://weirdware.io/aurora/cyberpunk-performance.html">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960211">https://news.ycombinator.com/item?id=50960211</a></p>
+<p>Points: 33</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://portwatch-vi.xyz/](https://portwatch-vi.xyz/)
+🔗 **Read more:** [https://weirdware.io/aurora/cyberpunk-performance.html](https://weirdware.io/aurora/cyberpunk-performance.html)
 
 ---
 
-### 3. Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO
+### 3. Muse Video 2
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/">https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957554">https://news.ycombinator.com/item?id=50957554</a></p>
-<p>Points: 144</p>
-<p># Comments: 173</p>
+<p>Article URL: <a href="https://dev.meta.ai/models/muse-video">https://dev.meta.ai/models/muse-video</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960160">https://news.ycombinator.com/item?id=50960160</a></p>
+<p>Points: 34</p>
+<p># Comments: 18</p>
 
-🔗 **Read more:** [https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
+🔗 **Read more:** [https://dev.meta.ai/models/muse-video](https://dev.meta.ai/models/muse-video)
 
 ---
 
@@ -65,74 +65,74 @@
 **Category:** world
 
 **Description:**
-The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.
+Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Britain can't be a 'museum state', says Burnham on Lords plans
+### 5. Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a "distraction".
+Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?
+### 6. Married at First Sight UK cast members urge Ofcom to investigate show
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.
+The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Mourners honour Brooklyn subway station assault victim “Jacky”
+### 7. Belgian inmates stage prison break worthy of cinema
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mourners gathered at a Brooklyn funeral home to remember &quot;Jacky&quot; Liang Jie Cai, Chinese chef killed in a subway assault.
+Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss)
 
 ---
 
-### 8. Cuba’s GDP collapses, US imposes new sanctions: What we know
+### 8. Death toll from mudslide in Peruvian Andes rises to 21
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.
+Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.
 
-🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss](https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss)
 
 ---
 
-### 9. How UNESCO’s intangible heritage list became a political flashpoint
+### 9. Trump threatens to pull US troops in meeting with South Korean leader
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.
+Trump threatens to pull US troops in meeting with South Korean leader
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss](https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss)
 
 ---
 
