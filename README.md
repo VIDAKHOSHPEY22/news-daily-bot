@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 02:25:13
+**Last Update:** 2026-12-20 04:41:40
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Don't Pay Claude API Rates
+### 1. Finding a zero-day RCE in Zoom's custom video codec
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://mrbruh.com/zoom/#exploitation">https://mrbruh.com/zoom/#exploitation</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971585">https://news.ycombinator.com/item?id=50971585</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://mrbruh.com/zoom/#exploitation](https://mrbruh.com/zoom/#exploitation)
+
+---
+
+### 2. Don't pay Claude API rates
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971112">https://news.ycombinator.com/item?id=50971112</a></p>
-<p>Points: 18</p>
-<p># Comments: 0</p>
+<p>Points: 310</p>
+<p># Comments: 158</p>
 
 🔗 **Read more:** [https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
 
 ---
 
-### 2. SSHush – a policy-aware SSH agent
+### 3. SSHush – a policy-aware SSH agent
 
 **Source:** Hacker News
 
@@ -35,43 +51,40 @@
 **Description:**
 <p>Article URL: <a href="https://sshu.sh/">https://sshu.sh/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50970919">https://news.ycombinator.com/item?id=50970919</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Points: 20</p>
+<p># Comments: 8</p>
 
 🔗 **Read more:** [https://sshu.sh/](https://sshu.sh/)
 
 ---
 
-### 3. Signal Desktop Retains Contact Info After You Delete a Chat
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/">https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50969998">https://news.ycombinator.com/item?id=50969998</a></p>
-<p>Points: 9</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
-
----
-
-### 4. Romania accuses Russia of attacking three cargo ships in Nato country's waters
+### 4. Briefings against King over Lords plan must stop, says No 10
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Concern has been growing across Europe over Russian moves against countries backing Ukraine.
+The Conservatives had called for an investigation after an unnamed government source criticised the monarch.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
+### 5. Police officers injured as Israel anti-government protests turn violent
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 
 ---
 
-### 6. Strictly Come Dancing crowns its latest winner
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Arsenal vs Manchester United: Premier League – teams, prediction, lineups
+### 7. Iraqi militias protest government disarmament order
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.
+Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss)
 
 ---
 
-### 8. Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests
+### 8. Jordan to execute three men for deadly church attack, state media say
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.
+The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss)
 
 ---
 
-### 9. Police fire tear gas as anti-government protests sweep France
+### 9. Cuban president warns of ‘Hell on Earth’ if US invades
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Police fired tear gas and arrested hundreds as anti-government protests swept across France.
+Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss)
 
 ---
 

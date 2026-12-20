@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-20T04:41:40+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Finding a zero-day RCE in Zoom's custom video codec",
+            "description": "<p>Article URL: <a href=\"https://mrbruh.com/zoom/#exploitation\">https://mrbruh.com/zoom/#exploitation</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971585\">https://news.ycombinator.com/item?id=50971585</a></p>\n<p>Points: 6</p>\n<p># Comments: 1</p>",
+            "url": "https://mrbruh.com/zoom/#exploitation",
+            "published": "Sat, 19 Dec 2026 23:40:53 +0000",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Don't pay Claude API rates",
+            "description": "<p>Article URL: <a href=\"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971112\">https://news.ycombinator.com/item?id=50971112</a></p>\n<p>Points: 310</p>\n<p># Comments: 158</p>",
+            "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+            "published": "Sat, 19 Dec 2026 22:47:07 +0000",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "SSHush – a policy-aware SSH agent",
+            "description": "<p>Article URL: <a href=\"https://sshu.sh/\">https://sshu.sh/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50970919\">https://news.ycombinator.com/item?id=50970919</a></p>\n<p>Points: 20</p>\n<p># Comments: 8</p>",
+            "url": "https://sshu.sh/",
+            "published": "Sat, 19 Dec 2026 22:27:57 +0000",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Briefings against King over Lords plan must stop, says No 10",
+            "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 23:21:26 GMT",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police officers injured as Israel anti-government protests turn violent",
+            "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 00:05:23 GMT",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+            "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 20:38:17 GMT",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraqi militias protest government disarmament order",
+            "description": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 01:00:05 +0000",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jordan to execute three men for deadly church attack, state media say",
+            "description": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 00:54:42 +0000",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+            "description": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 00:05:33 +0000",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T04:41:40+03:30"
+        }
+    ]
+}
