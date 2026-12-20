@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 02:06:25
+**Last Update:** 2026-12-21 02:49:27
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
@@ -19,7 +19,7 @@
 **Description:**
 <p>Article URL: <a href="https://thejpster.org.uk/blog/blog-2026-12-16/">https://thejpster.org.uk/blog/blog-2026-12-16/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50981693">https://news.ycombinator.com/item?id=50981693</a></p>
-<p>Points: 7</p>
+<p>Points: 12</p>
 <p># Comments: 0</p>
 
 🔗 **Read more:** [https://thejpster.org.uk/blog/blog-2026-12-16/](https://thejpster.org.uk/blog/blog-2026-12-16/)
@@ -35,26 +35,26 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/wojfil/iskierka">https://github.com/wojfil/iskierka</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50981562">https://news.ycombinator.com/item?id=50981562</a></p>
-<p>Points: 21</p>
-<p># Comments: 0</p>
+<p>Points: 29</p>
+<p># Comments: 2</p>
 
 🔗 **Read more:** [https://github.com/wojfil/iskierka](https://github.com/wojfil/iskierka)
 
 ---
 
-### 3. My Thoughts on the Rust Rewrite of Postgres
+### 3. I got a live feed of everyone's Gemini chat titles
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres">https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50981108">https://news.ycombinator.com/item?id=50981108</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">https://paul.koeck.dev/writeups/gemini-chat-titles</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50980867">https://news.ycombinator.com/item?id=50980867</a></p>
+<p>Points: 226</p>
+<p># Comments: 63</p>
 
-🔗 **Read more:** [https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres](https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres)
+🔗 **Read more:** [https://paul.koeck.dev/writeups/gemini-chat-titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
 
 ---
 
@@ -97,7 +97,20 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 7. What will the end of the UN mission in Lebanon mean?
+### 7. Indian mine blast death toll rises to 50 as rescue enters final phase
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss)
+
+---
+
+### 8. What will the end of the UN mission in Lebanon mean?
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the
 
 ---
 
-### 8. Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war
+### 9. Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war
 
 **Source:** Al Jazeera
 
@@ -120,19 +133,6 @@ United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the
 Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss)
-
----
-
-### 9. Local New York governments sue Trump over Lake Ontario name change
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss)
 
 ---
 

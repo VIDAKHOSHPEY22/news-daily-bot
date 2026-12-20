@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-21T02:49:27+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "An Unneccessary Number of Alphas",
+            "description": "<p>Article URL: <a href=\"https://thejpster.org.uk/blog/blog-2026-12-16/\">https://thejpster.org.uk/blog/blog-2026-12-16/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50981693\">https://news.ycombinator.com/item?id=50981693</a></p>\n<p>Points: 12</p>\n<p># Comments: 0</p>",
+            "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+            "published": "Sun, 20 Dec 2026 21:04:16 +0000",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Iskierka – programming language for synthetic data generation",
+            "description": "<p>Article URL: <a href=\"https://github.com/wojfil/iskierka\">https://github.com/wojfil/iskierka</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50981562\">https://news.ycombinator.com/item?id=50981562</a></p>\n<p>Points: 29</p>\n<p># Comments: 2</p>",
+            "url": "https://github.com/wojfil/iskierka",
+            "published": "Sun, 20 Dec 2026 20:53:11 +0000",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I got a live feed of everyone's Gemini chat titles",
+            "description": "<p>Article URL: <a href=\"https://paul.koeck.dev/writeups/gemini-chat-titles\">https://paul.koeck.dev/writeups/gemini-chat-titles</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50980867\">https://news.ycombinator.com/item?id=50980867</a></p>\n<p>Points: 226</p>\n<p># Comments: 63</p>",
+            "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+            "published": "Sun, 20 Dec 2026 19:52:05 +0000",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+            "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+            "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 17:57:08 GMT",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+            "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+            "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 16:23:27 GMT",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Briefings against King over Lords plan must stop, says No 10",
+            "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 19:08:49 GMT",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+            "description": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 22:28:58 +0000",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What will the end of the UN mission in Lebanon mean?",
+            "description": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 21:16:55 +0000",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+            "description": "Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 20:47:08 +0000",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg B22A",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_2736",
+            "published": "2011-08-30T00:00:00Z",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg A76C",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359",
+            "published": "2021-05-28T00:00:00Z",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Iceberg D32",
+            "description": "Natural event: Sea and Lake Ice",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288",
+            "published": "2022-10-21T00:00:00Z",
+            "fetched": "2026-12-21T02:49:27+03:30"
+        }
+    ]
+}
