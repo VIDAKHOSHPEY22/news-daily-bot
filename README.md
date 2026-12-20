@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 22:43:31
+**Last Update:** 2026-12-21 02:06:25
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. 3FS: High Performance Distributed Filesystem
+### 1. An Unneccessary Number of Alphas
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/deepseek-ai/3fs">https://github.com/deepseek-ai/3fs</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979897">https://news.ycombinator.com/item?id=50979897</a></p>
-<p>Points: 53</p>
-<p># Comments: 15</p>
+<p>Article URL: <a href="https://thejpster.org.uk/blog/blog-2026-12-16/">https://thejpster.org.uk/blog/blog-2026-12-16/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50981693">https://news.ycombinator.com/item?id=50981693</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/deepseek-ai/3fs](https://github.com/deepseek-ai/3fs)
+🔗 **Read more:** [https://thejpster.org.uk/blog/blog-2026-12-16/](https://thejpster.org.uk/blog/blog-2026-12-16/)
 
 ---
 
-### 2. A 17 year old macOS bug
+### 2. Iskierka – programming language for synthetic data generation
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979750">https://news.ycombinator.com/item?id=50979750</a></p>
-<p>Points: 14</p>
+<p>Article URL: <a href="https://github.com/wojfil/iskierka">https://github.com/wojfil/iskierka</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50981562">https://news.ycombinator.com/item?id=50981562</a></p>
+<p>Points: 21</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+🔗 **Read more:** [https://github.com/wojfil/iskierka](https://github.com/wojfil/iskierka)
 
 ---
 
-### 3. Luxir: Open-source, Full-text, vector and faceted search with analytics engine
+### 3. My Thoughts on the Rust Rewrite of Postgres
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://luxir.org/">https://luxir.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979538">https://news.ycombinator.com/item?id=50979538</a></p>
-<p>Points: 13</p>
+<p>Article URL: <a href="https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres">https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50981108">https://news.ycombinator.com/item?id=50981108</a></p>
+<p>Points: 5</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://luxir.org/](https://luxir.org/)
+🔗 **Read more:** [https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres](https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres)
 
 ---
 
@@ -97,81 +97,81 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 7. More than 60 Palestinians arrested in Israeli raids on occupied West Bank
+### 7. What will the end of the UN mission in Lebanon mean?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The arrests coincided with a string of settler attacks across the territory, as France condemns &#039;acts of terror&#039;.
+United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss)
 
 ---
 
-### 8. Manchester United go bottom of Premier League table after defeat to Arsenal
+### 8. Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino&#039;s side sink.
+Jerusalem&#039;s Latin Patriarch Cardinal Pizzaballa led Gaza&#039;s pre-Christmas Mass.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss)
 
 ---
 
-### 9. Jerusalem Daily: Israeli protests against Eisenkot government intensify
+### 9. Local New York governments sue Trump over Lake Ontario name change
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.
+The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss)
 
 ---
 
-### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 10. Iceberg B22A
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_2736](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_2736)
 
 ---
 
-### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+### 11. Iceberg A76C
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359)
 
 ---
 
-### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+### 12. Iceberg D32
 
 **Source:** NASA
 
 **Category:** nature
 
 **Description:**
-Natural event: Wildfires
+Natural event: Sea and Lake Ice
 
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288)
 
 ---
 
