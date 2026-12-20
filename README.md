@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 17:05:32
+**Last Update:** 2026-12-20 17:48:34
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/LEXUGE/robotic">https://github.com/LEXUGE/robotic</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50976255">https://news.ycombinator.com/item?id=50976255</a></p>
-<p>Points: 195</p>
-<p># Comments: 91</p>
+<p>Points: 324</p>
+<p># Comments: 171</p>
 
 🔗 **Read more:** [https://github.com/LEXUGE/robotic](https://github.com/LEXUGE/robotic)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975635">https://news.ycombinator.com/item?id=50975635</a></p>
-<p>Points: 145</p>
-<p># Comments: 82</p>
+<p>Points: 188</p>
+<p># Comments: 114</p>
 
 🔗 **Read more:** [https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975457">https://news.ycombinator.com/item?id=50975457</a></p>
-<p>Points: 84</p>
-<p># Comments: 30</p>
+<p>Points: 109</p>
+<p># Comments: 50</p>
 
 🔗 **Read more:** [https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
 
@@ -97,7 +97,20 @@ The vice-president was speaking at AmericaFest, put on by Turning Point USA, the
 
 ---
 
-### 7. Arsenal vs Manchester United LIVE: Premier League
+### 7. US border security chief vows to ramp up ICE arrests next year
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss)
+
+---
+
+### 8. Arsenal vs Manchester United LIVE: Premier League
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ Follow updates, with live buildup and team news coverage from our text commentar
 
 ---
 
-### 8. Trump admin moves to deport Somali refugees: Why has it raised alarm?
+### 9. Trump admin moves to deport Somali refugees: Why has it raised alarm?
 
 **Source:** Al Jazeera
 
@@ -123,16 +136,42 @@ The move could affect more than 4,400 Somalis who entered the country as refugee
 
 ---
 
-### 9. Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again
+### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
-**Source:** Al Jazeera
+**Source:** NASA
 
-**Category:** world
+**Category:** nature
 
 **Description:**
-Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.
+Natural event: Wildfires
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss)
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+
+---
+
+### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+
+---
+
+### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
 
 ---
 
