@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-20T17:05:32+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Block Anthropic traffic from your websites",
+            "description": "<p>Article URL: <a href=\"https://github.com/LEXUGE/robotic\">https://github.com/LEXUGE/robotic</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50976255\">https://news.ycombinator.com/item?id=50976255</a></p>\n<p>Points: 195</p>\n<p># Comments: 91</p>",
+            "url": "https://github.com/LEXUGE/robotic",
+            "published": "Sun, 20 Dec 2026 12:37:23 +0000",
+            "fetched": "2026-12-20T17:05:32+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+            "description": "<p>Article URL: <a href=\"https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975635\">https://news.ycombinator.com/item?id=50975635</a></p>\n<p>Points: 145</p>\n<p># Comments: 82</p>",
+            "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+            "published": "Sun, 20 Dec 2026 11:13:15 +0000",
+            "fetched": "2026-12-20T17:05:32+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+            "description": "<p>Article URL: <a href=\"https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388\">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975457\">https://news.ycombinator.com/item?id=50975457</a></p>\n<p>Points: 84</p>\n<p># Comments: 30</p>",
+            "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+            "published": "Sun, 20 Dec 2026 10:44:11 +0000",
+            "fetched": "2026-12-20T17:05:32+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Briefings against King over Lords plan must stop, says No 10",
+            "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 11:56:22 GMT",
+            "fetched": "2026-12-20T17:05:32+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+            "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 11:14:22 GMT",
+            "fetched": "2026-12-20T17:05:32+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+            "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+            "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 04:15:07 GMT",
+            "fetched": "2026-12-20T17:05:32+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Arsenal vs Manchester United LIVE: Premier League",
+            "description": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
+            "url": "https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 13:24:25 +0000",
+            "fetched": "2026-12-20T17:05:32+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+            "description": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 13:13:48 +0000",
+            "fetched": "2026-12-20T17:05:32+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+            "description": "Zelenskyy says Russia struck targets in seven regions overnight, including the railway in the southern city of Nikopol.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 13:05:44 +0000",
+            "fetched": "2026-12-20T17:05:32+03:30"
+        }
+    ]
+}
