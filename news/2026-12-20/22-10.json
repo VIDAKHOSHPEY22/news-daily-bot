@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-20T22:10:00+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "3FS: High Performance Distributed Filesystem",
+            "description": "<p>Article URL: <a href=\"https://github.com/deepseek-ai/3fs\">https://github.com/deepseek-ai/3fs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979897\">https://news.ycombinator.com/item?id=50979897</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/deepseek-ai/3fs",
+            "published": "Sun, 20 Dec 2026 18:22:56 +0000",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+            "description": "<p>Article URL: <a href=\"https://luxir.org/\">https://luxir.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979538\">https://news.ycombinator.com/item?id=50979538</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://luxir.org/",
+            "published": "Sun, 20 Dec 2026 17:54:24 +0000",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Lode Runner 2099 (now with online vs/coop play)",
+            "description": "<p>Article URL: <a href=\"https://loderunner2099.techpique.com\">https://loderunner2099.techpique.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979374\">https://news.ycombinator.com/item?id=50979374</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://loderunner2099.techpique.com",
+            "published": "Sun, 20 Dec 2026 17:41:43 +0000",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+            "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+            "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 17:57:08 GMT",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+            "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+            "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 16:23:27 GMT",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Briefings against King over Lords plan must stop, says No 10",
+            "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 16:20:24 GMT",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+            "description": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino&#039;s side sink.",
+            "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 18:33:17 +0000",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+            "description": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 18:25:29 +0000",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Chile suspends Anglo American copper mine after toxic river spill",
+            "description": "Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 18:09:55 +0000",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T22:10:00+03:30"
+        }
+    ]
+}

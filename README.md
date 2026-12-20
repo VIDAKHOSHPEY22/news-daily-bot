@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 17:48:34
+**Last Update:** 2026-12-20 22:10:00
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Block Anthropic traffic from your websites
+### 1. 3FS: High Performance Distributed Filesystem
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/LEXUGE/robotic">https://github.com/LEXUGE/robotic</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50976255">https://news.ycombinator.com/item?id=50976255</a></p>
-<p>Points: 324</p>
-<p># Comments: 171</p>
+<p>Article URL: <a href="https://github.com/deepseek-ai/3fs">https://github.com/deepseek-ai/3fs</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979897">https://news.ycombinator.com/item?id=50979897</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/LEXUGE/robotic](https://github.com/LEXUGE/robotic)
+🔗 **Read more:** [https://github.com/deepseek-ai/3fs](https://github.com/deepseek-ai/3fs)
 
 ---
 
-### 2. Cloudflare blocks users who try to avoid being fingerprinted
+### 2. Luxir: Open-source, Full-text, vector and faceted search with analytics engine
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975635">https://news.ycombinator.com/item?id=50975635</a></p>
-<p>Points: 188</p>
-<p># Comments: 114</p>
+<p>Article URL: <a href="https://luxir.org/">https://luxir.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979538">https://news.ycombinator.com/item?id=50979538</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
+🔗 **Read more:** [https://luxir.org/](https://luxir.org/)
 
 ---
 
-### 3. US found forever chemicals, sewage sludge in milk, beef; downplayed risk
+### 3. Lode Runner 2099 (now with online vs/coop play)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50975457">https://news.ycombinator.com/item?id=50975457</a></p>
-<p>Points: 109</p>
-<p># Comments: 50</p>
+<p>Article URL: <a href="https://loderunner2099.techpique.com">https://loderunner2099.techpique.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979374">https://news.ycombinator.com/item?id=50979374</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
+🔗 **Read more:** [https://loderunner2099.techpique.com](https://loderunner2099.techpique.com)
 
 ---
 
-### 4. Briefings against King over Lords plan must stop, says No 10
+### 4. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Watch: BBC reports from Hezbollah protest in Beirut
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Briefings against King over Lords plan must stop, says No 10
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 5. Israeli PM Eisenkot says government 'will not surrender' as protests turn violent
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. 'Get yourself up here!': Vance calls out heckler after being booed during speech
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. US border security chief vows to ramp up ICE arrests next year
+### 7. Manchester United go bottom of Premier League table after defeat to Arsenal
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US ‘border czar’ Tom Homan has vowed to intensify the ICE-led immigration crackdown in the new year.
+Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino&#039;s side sink.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss)
 
 ---
 
-### 8. Arsenal vs Manchester United LIVE: Premier League
+### 8. Jerusalem Daily: Israeli protests against Eisenkot government intensify
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.
+Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/liveblog/2026/12/20/arsenal-vs-manchester-united-live-english-premier-league?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss)
 
 ---
 
-### 9. Trump admin moves to deport Somali refugees: Why has it raised alarm?
+### 9. Chile suspends Anglo American copper mine after toxic river spill
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.
+Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss)
 
 ---
 
