@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 10:10:51
+**Last Update:** 2026-12-20 11:23:11
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50973175">https://news.ycombinator.com/item?id=50973175</a></p>
-<p>Points: 34</p>
-<p># Comments: 0</p>
+<p>Points: 44</p>
+<p># Comments: 7</p>
 
 🔗 **Read more:** [https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://compute.cheap/models/deepseek-v4-1-flash">https://compute.cheap/models/deepseek-v4-1-flash</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972876">https://news.ycombinator.com/item?id=50972876</a></p>
-<p>Points: 205</p>
-<p># Comments: 91</p>
+<p>Points: 280</p>
+<p># Comments: 118</p>
 
 🔗 **Read more:** [https://compute.cheap/models/deepseek-v4-1-flash](https://compute.cheap/models/deepseek-v4-1-flash)
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/gianklug/esp-dect">https://github.com/gianklug/esp-dect</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972864">https://news.ycombinator.com/item?id=50972864</a></p>
-<p>Points: 41</p>
-<p># Comments: 5</p>
+<p>Points: 50</p>
+<p># Comments: 9</p>
 
 🔗 **Read more:** [https://github.com/gianklug/esp-dect](https://github.com/gianklug/esp-dect)
 
@@ -97,42 +97,42 @@ The vice-president was speaking at AmericaFest, put on by Turning Point USA, the
 
 ---
 
-### 7. Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka
+### 7. Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.
+Barcelona romps to a 3-0 win over Real Sociedad despite playing more than half the game with 10 men.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss)
 
 ---
 
-### 8. ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
+### 8. Africa is not poor, but much of its wealth goes uncounted
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Police across Uttar Pradesh shoot the accused in &#039;half encounters&#039; as part of a pattern of extrajudicial punishment.
+The global rush for Congo’s minerals risks overlooking the need to pay artisanal miners fairly.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss](https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss)
 
 ---
 
-### 9. US strike on alleged drug boat in Caribbean kills four
+### 9. Mexico’s Zapatistas join march for the country’s disappeared
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.
+More than 1,500 members of the EZLN marched with families of the disappeared demanding more action and accountability.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss)
 
 ---
 
