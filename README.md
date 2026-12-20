@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 05:17:09
+**Last Update:** 2026-12-20 10:10:51
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ
+### 1. AMD's Venice SoC: Navigating the Data Canals
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026">https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972351">https://news.ycombinator.com/item?id=50972351</a></p>
-<p>Points: 14</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50973175">https://news.ycombinator.com/item?id=50973175</a></p>
+<p>Points: 34</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026)
+🔗 **Read more:** [https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
 
 ---
 
-### 2. The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q
+### 2. Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture">https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972208">https://news.ycombinator.com/item?id=50972208</a></p>
-<p>Points: 8</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://compute.cheap/models/deepseek-v4-1-flash">https://compute.cheap/models/deepseek-v4-1-flash</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972876">https://news.ycombinator.com/item?id=50972876</a></p>
+<p>Points: 205</p>
+<p># Comments: 91</p>
 
-🔗 **Read more:** [https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
+🔗 **Read more:** [https://compute.cheap/models/deepseek-v4-1-flash](https://compute.cheap/models/deepseek-v4-1-flash)
 
 ---
 
-### 3. Finding a zero-day RCE in Zoom's custom video codec
+### 3. Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mrbruh.com/zoom/#exploitation">https://mrbruh.com/zoom/#exploitation</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971585">https://news.ycombinator.com/item?id=50971585</a></p>
-<p>Points: 10</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://github.com/gianklug/esp-dect">https://github.com/gianklug/esp-dect</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972864">https://news.ycombinator.com/item?id=50972864</a></p>
+<p>Points: 41</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://mrbruh.com/zoom/#exploitation](https://mrbruh.com/zoom/#exploitation)
+🔗 **Read more:** [https://github.com/gianklug/esp-dect](https://github.com/gianklug/esp-dect)
 
 ---
 
@@ -71,7 +71,7 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 5. Police officers injured as Israel anti-government protests turn violent
+### 5. Dozens injured as Israel anti-government protests turn violent
 
 **Source:** BBC
 
@@ -84,55 +84,94 @@ Thousands took to the streets in Tel Aviv following calls from the former prime 
 
 ---
 
-### 6. First Lady Melania Trump calls Republican's Epstein allegations 'lies'
+### 6. Vance calls out hecklers as he's booed at conservative conference
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.
+The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Why are US servicemen leaving the military?
+### 7. Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.
+India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss)
 
 ---
 
-### 8. Iraqi militias protest government disarmament order
+### 8. ‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.
+Police across Uttar Pradesh shoot the accused in &#039;half encounters&#039; as part of a pattern of extrajudicial punishment.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss](https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss)
 
 ---
 
-### 9. Jordan to execute three men for deadly church attack, state media say
+### 9. US strike on alleged drug boat in Caribbean kills four
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.
+The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss)
+
+---
+
+### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+
+---
+
+### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+
+---
+
+### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
 
 ---
 

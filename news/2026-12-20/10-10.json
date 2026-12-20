@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-20T10:10:51+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AMD's Venice SoC: Navigating the Data Canals",
+            "description": "<p>Article URL: <a href=\"https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973175\">https://news.ycombinator.com/item?id=50973175</a></p>\n<p>Points: 34</p>\n<p># Comments: 0</p>",
+            "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+            "published": "Sun, 20 Dec 2026 03:36:13 +0000",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+            "description": "<p>Article URL: <a href=\"https://compute.cheap/models/deepseek-v4-1-flash\">https://compute.cheap/models/deepseek-v4-1-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972876\">https://news.ycombinator.com/item?id=50972876</a></p>\n<p>Points: 205</p>\n<p># Comments: 91</p>",
+            "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+            "published": "Sun, 20 Dec 2026 02:44:21 +0000",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+            "description": "<p>Article URL: <a href=\"https://github.com/gianklug/esp-dect\">https://github.com/gianklug/esp-dect</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972864\">https://news.ycombinator.com/item?id=50972864</a></p>\n<p>Points: 41</p>\n<p># Comments: 5</p>",
+            "url": "https://github.com/gianklug/esp-dect",
+            "published": "Sun, 20 Dec 2026 02:43:03 +0000",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Briefings against King over Lords plan must stop, says No 10",
+            "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 23:21:26 GMT",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Dozens injured as Israel anti-government protests turn violent",
+            "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 05:48:41 GMT",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Vance calls out hecklers as he's booed at conservative conference",
+            "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+            "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 04:15:07 GMT",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+            "description": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+            "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 05:44:55 +0000",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+            "description": "Police across Uttar Pradesh shoot the accused in &#039;half encounters&#039; as part of a pattern of extrajudicial punishment.",
+            "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 05:17:46 +0000",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US strike on alleged drug boat in Caribbean kills four",
+            "description": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 04:32:33 +0000",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-20T10:10:51+03:30"
+        }
+    ]
+}
