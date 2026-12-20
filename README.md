@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 22:10:00
+**Last Update:** 2026-12-20 22:43:31
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
@@ -19,14 +19,30 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/deepseek-ai/3fs">https://github.com/deepseek-ai/3fs</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979897">https://news.ycombinator.com/item?id=50979897</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+<p>Points: 53</p>
+<p># Comments: 15</p>
 
 🔗 **Read more:** [https://github.com/deepseek-ai/3fs](https://github.com/deepseek-ai/3fs)
 
 ---
 
-### 2. Luxir: Open-source, Full-text, vector and faceted search with analytics engine
+### 2. A 17 year old macOS bug
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979750">https://news.ycombinator.com/item?id=50979750</a></p>
+<p>Points: 14</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+
+---
+
+### 3. Luxir: Open-source, Full-text, vector and faceted search with analytics engine
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://luxir.org/">https://luxir.org/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979538">https://news.ycombinator.com/item?id=50979538</a></p>
-<p>Points: 5</p>
+<p>Points: 13</p>
 <p># Comments: 0</p>
 
 🔗 **Read more:** [https://luxir.org/](https://luxir.org/)
-
----
-
-### 3. Lode Runner 2099 (now with online vs/coop play)
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://loderunner2099.techpique.com">https://loderunner2099.techpique.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979374">https://news.ycombinator.com/item?id=50979374</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://loderunner2099.techpique.com](https://loderunner2099.techpique.com)
 
 ---
 
@@ -97,7 +97,20 @@ The Conservatives had called for an investigation after an unnamed government so
 
 ---
 
-### 7. Manchester United go bottom of Premier League table after defeat to Arsenal
+### 7. More than 60 Palestinians arrested in Israeli raids on occupied West Bank
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+The arrests coincided with a string of settler attacks across the territory, as France condemns &#039;acts of terror&#039;.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss)
+
+---
+
+### 8. Manchester United go bottom of Premier League table after defeat to Arsenal
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league
 
 ---
 
-### 8. Jerusalem Daily: Israeli protests against Eisenkot government intensify
+### 9. Jerusalem Daily: Israeli protests against Eisenkot government intensify
 
 **Source:** Al Jazeera
 
@@ -120,19 +133,6 @@ Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league
 Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss)
-
----
-
-### 9. Chile suspends Anglo American copper mine after toxic river spill
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Chile ordered Anglo American&#039;s Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss)
 
 ---
 
