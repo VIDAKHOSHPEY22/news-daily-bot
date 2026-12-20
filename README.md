@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-20 04:41:40
+**Last Update:** 2026-12-20 05:17:09
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Finding a zero-day RCE in Zoom's custom video codec
+### 1. OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026">https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972351">https://news.ycombinator.com/item?id=50972351</a></p>
+<p>Points: 14</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026)
+
+---
+
+### 2. The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture">https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50972208">https://news.ycombinator.com/item?id=50972208</a></p>
+<p>Points: 8</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
+
+---
+
+### 3. Finding a zero-day RCE in Zoom's custom video codec
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://mrbruh.com/zoom/#exploitation">https://mrbruh.com/zoom/#exploitation</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971585">https://news.ycombinator.com/item?id=50971585</a></p>
-<p>Points: 6</p>
+<p>Points: 10</p>
 <p># Comments: 1</p>
 
 🔗 **Read more:** [https://mrbruh.com/zoom/#exploitation](https://mrbruh.com/zoom/#exploitation)
-
----
-
-### 2. Don't pay Claude API rates
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50971112">https://news.ycombinator.com/item?id=50971112</a></p>
-<p>Points: 310</p>
-<p># Comments: 158</p>
-
-🔗 **Read more:** [https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
-
----
-
-### 3. SSHush – a policy-aware SSH agent
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://sshu.sh/">https://sshu.sh/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50970919">https://news.ycombinator.com/item?id=50970919</a></p>
-<p>Points: 20</p>
-<p># Comments: 8</p>
-
-🔗 **Read more:** [https://sshu.sh/](https://sshu.sh/)
 
 ---
 
@@ -97,7 +97,20 @@ Thomas Massie had accused Donald Trump of resisting allowing files relating to J
 
 ---
 
-### 7. Iraqi militias protest government disarmament order
+### 7. Why are US servicemen leaving the military?
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss)
+
+---
+
+### 8. Iraqi militias protest government disarmament order
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government is
 
 ---
 
-### 8. Jordan to execute three men for deadly church attack, state media say
+### 9. Jordan to execute three men for deadly church attack, state media say
 
 **Source:** Al Jazeera
 
@@ -120,58 +133,6 @@ Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government is
 The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.
 
 🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss](https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss)
-
----
-
-### 9. Cuban president warns of ‘Hell on Earth’ if US invades
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss)
-
----
-
-### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
-
----
-
-### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
-
----
-
-### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
 
 ---
 

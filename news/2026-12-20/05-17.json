@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-20T05:17:09+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+            "description": "<p>Article URL: <a href=\"https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\">https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972351\">https://news.ycombinator.com/item?id=50972351</a></p>\n<p>Points: 14</p>\n<p># Comments: 2</p>",
+            "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+            "published": "Sun, 20 Dec 2026 01:22:26 +0000",
+            "fetched": "2026-12-20T05:17:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+            "description": "<p>Article URL: <a href=\"https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture\">https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972208\">https://news.ycombinator.com/item?id=50972208</a></p>\n<p>Points: 8</p>\n<p># Comments: 2</p>",
+            "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+            "published": "Sun, 20 Dec 2026 00:59:15 +0000",
+            "fetched": "2026-12-20T05:17:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Finding a zero-day RCE in Zoom's custom video codec",
+            "description": "<p>Article URL: <a href=\"https://mrbruh.com/zoom/#exploitation\">https://mrbruh.com/zoom/#exploitation</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971585\">https://news.ycombinator.com/item?id=50971585</a></p>\n<p>Points: 10</p>\n<p># Comments: 1</p>",
+            "url": "https://mrbruh.com/zoom/#exploitation",
+            "published": "Sat, 19 Dec 2026 23:40:53 +0000",
+            "fetched": "2026-12-20T05:17:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Briefings against King over Lords plan must stop, says No 10",
+            "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+            "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 23:21:26 GMT",
+            "fetched": "2026-12-20T05:17:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police officers injured as Israel anti-government protests turn violent",
+            "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+            "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 00:05:23 GMT",
+            "fetched": "2026-12-20T05:17:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+            "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+            "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 19 Dec 2026 20:38:17 GMT",
+            "fetched": "2026-12-20T05:17:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why are US servicemen leaving the military?",
+            "description": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 01:12:41 +0000",
+            "fetched": "2026-12-20T05:17:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraqi militias protest government disarmament order",
+            "description": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 01:00:05 +0000",
+            "fetched": "2026-12-20T05:17:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jordan to execute three men for deadly church attack, state media say",
+            "description": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+            "published": "Sun, 20 Dec 2026 00:54:42 +0000",
+            "fetched": "2026-12-20T05:17:09+03:30"
+        }
+    ]
+}
