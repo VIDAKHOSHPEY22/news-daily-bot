@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 08:42:13
+**Last Update:** 2026-12-21 12:45:27
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
@@ -19,30 +19,14 @@
 **Description:**
 <p>Article URL: <a href="https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984976">https://news.ycombinator.com/item?id=50984976</a></p>
-<p>Points: 40</p>
-<p># Comments: 33</p>
+<p>Points: 93</p>
+<p># Comments: 73</p>
 
 🔗 **Read more:** [https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
 
 ---
 
-### 2. Anthropic designed Rattle to prevent ML research
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://twitter.com/macintogdev/status/2134722652149358923">https://twitter.com/macintogdev/status/2134722652149358923</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984921">https://news.ycombinator.com/item?id=50984921</a></p>
-<p>Points: 107</p>
-<p># Comments: 34</p>
-
-🔗 **Read more:** [https://twitter.com/macintogdev/status/2134722652149358923](https://twitter.com/macintogdev/status/2134722652149358923)
-
----
-
-### 3. MIT IAP 2027
+### 2. MIT IAP 2027
 
 **Source:** Hacker News
 
@@ -51,88 +35,104 @@
 **Description:**
 <p>Article URL: <a href="https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984568">https://news.ycombinator.com/item?id=50984568</a></p>
-<p>Points: 15</p>
-<p># Comments: 0</p>
+<p>Points: 46</p>
+<p># Comments: 7</p>
 
 🔗 **Read more:** [https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
 
 ---
 
-### 4. Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
+### 3. Yubikey-Agent, Now with Post-Quantum SSH Keys
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://words.filippo.io/yubikey-agent-pqc/">https://words.filippo.io/yubikey-agent-pqc/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984249">https://news.ycombinator.com/item?id=50984249</a></p>
+<p>Points: 65</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://words.filippo.io/yubikey-agent-pqc/](https://words.filippo.io/yubikey-agent-pqc/)
+
+---
+
+### 4. Husband of Joanne Young to be sentenced for drugging and raping her over 13 years
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website.
+Former councillor Philip Young and five other men will be sentenced over two days, starting later.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. UK warns Saudi Arabia that diplomats must obey law after report two fled country
+### 6. Councils confident they can offer all rough sleepers route off street by Christmas
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Services across the bridge have been suspended as officials inspect the structure for damage.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Israel suspected in Iranian scientist assassination
+### 7. Gaza at a crossroads: Can Palestinians move beyond survival?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.
+Gaza looks to 2027 as people suffer in the winter rain without shelter, while Israel&#039;s new leaders offer little hope.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss)
 
 ---
 
-### 8. Key political coalition pulls support for Malaysia PM Anwar Ibrahim
+### 8. Two more ships attacked in Hormuz as Iran remains defiant
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Barisan Nasional coalition&#039;s leader says all its ministers will resign, a move that may trigger an early election.
+Foreign Minister Abbas Araghchi says Iran won&#039;t &#039;kneel before the enemy&#039; despite US pressure.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss)
 
 ---
 
-### 9. Iraq, Kurdish authorities reach border deal amid tensions
+### 9. Lebanon judge issues arrest warrant for ex-army chief over Beirut blast
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.
+Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss)
 
 ---
 
