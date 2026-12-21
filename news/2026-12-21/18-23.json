@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-21T18:23:12+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+            "description": "<p>Article URL: <a href=\"https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/\">https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50991112\">https://news.ycombinator.com/item?id=50991112</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+            "published": "Mon, 21 Dec 2026 14:31:34 +0000",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenAI Voyager announced",
+            "description": "<p>Article URL: <a href=\"https://openai.com/index/voyager/\">https://openai.com/index/voyager/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50990681\">https://news.ycombinator.com/item?id=50990681</a></p>\n<p>Points: 120</p>\n<p># Comments: 80</p>",
+            "url": "https://openai.com/index/voyager/",
+            "published": "Mon, 21 Dec 2026 13:58:01 +0000",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+            "description": "<p>Article URL: <a href=\"https://openai.com/index/gpt-ada-physics/\">https://openai.com/index/gpt-ada-physics/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50990663\">https://news.ycombinator.com/item?id=50990663</a></p>\n<p>Points: 18</p>\n<p># Comments: 3</p>",
+            "url": "https://openai.com/index/gpt-ada-physics/",
+            "published": "Mon, 21 Dec 2026 13:56:21 +0000",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+            "description": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+            "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 13:03:48 GMT",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "PM vows to take action after anonymous briefings against the King",
+            "description": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
+            "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 12:58:47 GMT",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+            "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+            "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 10:22:56 GMT",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+            "description": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 14:34:22 +0000",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Football match in Benin halted after swarm of bees invades pitch",
+            "description": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 14:01:14 +0000",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+            "description": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 13:40:58 +0000",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T18:23:12+03:30"
+        }
+    ]
+}
