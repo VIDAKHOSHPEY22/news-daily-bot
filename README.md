@@ -1,16 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 22:45:15
+**Last Update:** 2026-12-22 01:58:49
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
+### 1. Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months">https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50998128">https://news.ycombinator.com/item?id=50998128</a></p>
+<p>Points: 14</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)
+
+---
+
+### 2. Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://pluto.security/blog/ai-ides-zero-click-rce/">https://pluto.security/blog/ai-ides-zero-click-rce/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50997945">https://news.ycombinator.com/item?id=50997945</a></p>
+<p>Points: 8</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://pluto.security/blog/ai-ides-zero-click-rce/](https://pluto.security/blog/ai-ides-zero-click-rce/)
+
+---
+
+### 3. Starship Flight 16
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.spacex.com/launches/starship-flight-16">https://www.spacex.com/launches/starship-flight-16</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50997451">https://news.ycombinator.com/item?id=50997451</a></p>
+<p>Points: 120</p>
+<p># Comments: 39</p>
+
+🔗 **Read more:** [https://www.spacex.com/launches/starship-flight-16](https://www.spacex.com/launches/starship-flight-16)
+
+---
+
+### 4. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
 
 **Source:** BBC
 
@@ -23,7 +71,7 @@ Philip Young has been handed a minimum 25-year term for drugging and raping his 
 
 ---
 
-### 2. 'There is hope and there is a life after this' - Joanne Young speaks after sentencing
+### 5. 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
 
 **Source:** BBC
 
@@ -36,59 +84,72 @@ Joanne Young speaks outside court after her husband and four other men were sent
 
 ---
 
-### 3. PM vows to take action after anonymous briefings against the King
+### 6. Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.
+Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 4. Will Benjamin Netanyahu be able to make a comeback?
+### 7. Boat carrying ‘over a dozen migrants’ reaches San Diego beach
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel’s former prime minister calls on supporters to demonstrate.
+A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss)
 
 ---
 
-### 5. Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails
+### 8. US House votes to tighten AI chip exports to China amid Nvidia scandal
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.
+The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss)
 
 ---
 
-### 6. Sudan gold mine collapse kills at least 30 people
+### 9. Famine threatens South Sudan as millions face worsening hunger
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.
+A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss)
 
 ---
 
-### 7. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -101,7 +162,7 @@ Natural event: Wildfires
 
 ---
 
-### 8. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
 
 **Source:** NASA
 
@@ -111,19 +172,6 @@ Natural event: Wildfires
 Natural event: Wildfires
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
-
----
-
-### 9. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-22T01:58:49+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+            "description": "<p>Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months\">https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50998128\">https://news.ycombinator.com/item?id=50998128</a></p>\n<p>Points: 14</p>\n<p># Comments: 1</p>",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+            "published": "Mon, 21 Dec 2026 22:00:36 +0000",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+            "description": "<p>Article URL: <a href=\"https://pluto.security/blog/ai-ides-zero-click-rce/\">https://pluto.security/blog/ai-ides-zero-click-rce/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50997945\">https://news.ycombinator.com/item?id=50997945</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
+            "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+            "published": "Mon, 21 Dec 2026 21:46:34 +0000",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Starship Flight 16",
+            "description": "<p>Article URL: <a href=\"https://www.spacex.com/launches/starship-flight-16\">https://www.spacex.com/launches/starship-flight-16</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50997451\">https://news.ycombinator.com/item?id=50997451</a></p>\n<p>Points: 120</p>\n<p># Comments: 39</p>",
+            "url": "https://www.spacex.com/launches/starship-flight-16",
+            "published": "Mon, 21 Dec 2026 21:10:34 +0000",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+            "description": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 19:25:27 GMT",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+            "description": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+            "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 17:07:34 GMT",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+            "description": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+            "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 21:13:41 GMT",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+            "description": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 22:07:32 +0000",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+            "description": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 21:55:59 +0000",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Famine threatens South Sudan as millions face worsening hunger",
+            "description": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 21:41:29 +0000",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-22T01:58:49+03:30"
+        }
+    ]
+}
