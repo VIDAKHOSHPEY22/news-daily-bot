@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-21T22:45:15+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+            "description": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 18:31:14 GMT",
+            "fetched": "2026-12-21T22:45:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
+            "description": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+            "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 17:07:34 GMT",
+            "fetched": "2026-12-21T22:45:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "PM vows to take action after anonymous briefings against the King",
+            "description": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
+            "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 12:58:47 GMT",
+            "fetched": "2026-12-21T22:45:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Will Benjamin Netanyahu be able to make a comeback?",
+            "description": "Israel’s former prime minister calls on supporters to demonstrate.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 18:41:17 +0000",
+            "fetched": "2026-12-21T22:45:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+            "description": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 18:26:21 +0000",
+            "fetched": "2026-12-21T22:45:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sudan gold mine collapse kills at least 30 people",
+            "description": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 17:32:06 +0000",
+            "fetched": "2026-12-21T22:45:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-21T22:45:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T22:45:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T22:45:15+03:30"
+        }
+    ]
+}

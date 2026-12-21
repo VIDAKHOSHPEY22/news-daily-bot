@@ -1,77 +1,42 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 18:23:12
+**Last Update:** 2026-12-21 22:45:15
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. A Protein-Folding Expert Would Like a Word with Mathematicians
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/">https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50991112">https://news.ycombinator.com/item?id=50991112</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
-
----
-
-### 2. OpenAI Voyager announced
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://openai.com/index/voyager/">https://openai.com/index/voyager/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50990681">https://news.ycombinator.com/item?id=50990681</a></p>
-<p>Points: 120</p>
-<p># Comments: 80</p>
-
-🔗 **Read more:** [https://openai.com/index/voyager/](https://openai.com/index/voyager/)
-
----
-
-### 3. GPT‑Ada helps physicists make progress on decades-old problems
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://openai.com/index/gpt-ada-physics/">https://openai.com/index/gpt-ada-physics/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50990663">https://news.ycombinator.com/item?id=50990663</a></p>
-<p>Points: 18</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://openai.com/index/gpt-ada-physics/](https://openai.com/index/gpt-ada-physics/)
-
----
-
-### 4. Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
+### 1. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. PM vows to take action after anonymous briefings against the King
+### 2. 'There is hope and there is a life after this' - Joanne Young speaks after sentencing
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 3. PM vows to take action after anonymous briefings against the King
 
 **Source:** BBC
 
@@ -84,59 +49,46 @@ Over the weekend an unnamed government figure criticised the King for intervenin
 
 ---
 
-### 6. OpenAI shuts down AI model after it created virtual world for 'wedding'
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Russia rejects links to Serbia blast as EU investigators launch probe
+### 4. Will Benjamin Netanyahu be able to make a comeback?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.
+Israel’s former prime minister calls on supporters to demonstrate.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss)
 
 ---
 
-### 8. Football match in Benin halted after swarm of bees invades pitch
+### 5. Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.
+US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss)
 
 ---
 
-### 9. Killing of Pakistani man by India border forces deepens diplomatic tensions
+### 6. Sudan gold mine collapse kills at least 30 people
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.
+The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss)
 
 ---
 
-### 10. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 7. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -149,7 +101,7 @@ Natural event: Wildfires
 
 ---
 
-### 11. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+### 8. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
 
 **Source:** NASA
 
@@ -162,7 +114,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
+### 9. Prescribed Fire BRR Brood Pond RX, Matagorda, Texas
 
 **Source:** NASA
 
