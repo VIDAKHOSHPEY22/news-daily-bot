@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-21 05:53:13
+**Last Update:** 2026-12-21 08:42:13
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. OpenAI halts AI experiment after agents begin pursuing own goals
+### 1. Multiple Bangladeshi banks suspend digital services to address cyberattack risks
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984133">https://news.ycombinator.com/item?id=50984133</a></p>
-<p>Points: 20</p>
-<p># Comments: 7</p>
+<p>Article URL: <a href="https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984976">https://news.ycombinator.com/item?id=50984976</a></p>
+<p>Points: 40</p>
+<p># Comments: 33</p>
 
-🔗 **Read more:** [https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
+🔗 **Read more:** [https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
 
 ---
 
-### 2. Anthropic to block Claude from being used to pretrain new AI models
+### 2. Anthropic designed Rattle to prevent ML research
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984048">https://news.ycombinator.com/item?id=50984048</a></p>
-<p>Points: 32</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://twitter.com/macintogdev/status/2134722652149358923">https://twitter.com/macintogdev/status/2134722652149358923</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984921">https://news.ycombinator.com/item?id=50984921</a></p>
+<p>Points: 107</p>
+<p># Comments: 34</p>
 
-🔗 **Read more:** [https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+🔗 **Read more:** [https://twitter.com/macintogdev/status/2134722652149358923](https://twitter.com/macintogdev/status/2134722652149358923)
 
 ---
 
-### 3. Anthropic's developer backlash has officially broken a GitHub record
+### 3. MIT IAP 2027
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/hanoverr56/status/2134663585133412667">https://twitter.com/hanoverr56/status/2134663585133412667</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50983734">https://news.ycombinator.com/item?id=50983734</a></p>
-<p>Points: 121</p>
-<p># Comments: 73</p>
+<p>Article URL: <a href="https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50984568">https://news.ycombinator.com/item?id=50984568</a></p>
+<p>Points: 15</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://twitter.com/hanoverr56/status/2134663585133412667](https://twitter.com/hanoverr56/status/2134663585133412667)
+🔗 **Read more:** [https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
 
 ---
 
-### 4. Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+### 4. Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. UK warns Saudi Arabia that diplomats must obey law after report two fled country
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ Services across the bridge have been suspended as officials inspect the structur
 
 ---
 
-### 5. Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. William drags Christmas tree as family laugh in festive photos
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. US Senate passes chip export controls amid Nvidia scandal
+### 7. Israel suspected in Iranian scientist assassination
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips.
+Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss)
 
 ---
 
-### 8. US Senate confirms more than 100 Trump nominees before GOP loses majority
+### 8. Key political coalition pulls support for Malaysia PM Anwar Ibrahim
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Republican-majority Senate races to fill positions before Democrats take control of Congress in January.
+The Barisan Nasional coalition&#039;s leader says all its ministers will resign, a move that may trigger an early election.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss)
 
 ---
 
-### 9. Hezbollah chief Naim Qassem says 10,000 killed by Israel
+### 9. Iraq, Kurdish authorities reach border deal amid tensions
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.
+Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss)
 
 ---
 

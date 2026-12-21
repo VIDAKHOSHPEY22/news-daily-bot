@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-21T08:42:13+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+            "description": "<p>Article URL: <a href=\"https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661\">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50984976\">https://news.ycombinator.com/item?id=50984976</a></p>\n<p>Points: 40</p>\n<p># Comments: 33</p>",
+            "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+            "published": "Mon, 21 Dec 2026 03:14:44 +0000",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic designed Rattle to prevent ML research",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/macintogdev/status/2134722652149358923\">https://twitter.com/macintogdev/status/2134722652149358923</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50984921\">https://news.ycombinator.com/item?id=50984921</a></p>\n<p>Points: 107</p>\n<p># Comments: 34</p>",
+            "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+            "published": "Mon, 21 Dec 2026 03:09:08 +0000",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "MIT IAP 2027",
+            "description": "<p>Article URL: <a href=\"https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/\">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50984568\">https://news.ycombinator.com/item?id=50984568</a></p>\n<p>Points: 15</p>\n<p># Comments: 0</p>",
+            "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+            "published": "Mon, 21 Dec 2026 02:36:01 +0000",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
+            "description": "The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website.",
+            "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 05:02:06 GMT",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+            "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+            "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 21:06:14 GMT",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+            "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 20 Dec 2026 22:19:15 GMT",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel suspected in Iranian scientist assassination",
+            "description": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 04:47:03 +0000",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+            "description": "The Barisan Nasional coalition&#039;s leader says all its ministers will resign, a move that may trigger an early election.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 04:34:18 +0000",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+            "description": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+            "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+            "published": "Mon, 21 Dec 2026 03:41:30 +0000",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-21T08:42:13+03:30"
+        }
+    ]
+}
