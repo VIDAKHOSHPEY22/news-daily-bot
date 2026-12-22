@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-22T12:45:12+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "ASML Statement on Match Act",
+            "description": "<p>Article URL: <a href=\"https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act\">https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002999\">https://news.ycombinator.com/item?id=51002999</a></p>\n<p>Points: 48</p>\n<p># Comments: 28</p>",
+            "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+            "published": "Tue, 22 Dec 2026 07:36:41 +0000",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I'm canceling my Anthropic Max subscription",
+            "description": "<p>In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002983\">https://news.ycombinator.com/item?id=51002983</a></p>\n<p>Points: 153</p>\n<p># Comments: 19</p>",
+            "url": "https://news.ycombinator.com/item?id=51002983",
+            "published": "Tue, 22 Dec 2026 07:34:38 +0000",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Where did you move to from Claude Code",
+            "description": "<p>For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002896\">https://news.ycombinator.com/item?id=51002896</a></p>\n<p>Points: 196</p>\n<p># Comments: 100</p>",
+            "url": "https://news.ycombinator.com/item?id=51002896",
+            "published": "Tue, 22 Dec 2026 07:21:28 +0000",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "description": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 06:54:51 GMT",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
+            "description": "The boy will be sentenced next year after being found guilty of Lilly Jones' murder.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 06:15:16 GMT",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Silence isn't an option': Joanne Young urges men to speak up after ex-husband jailed for life",
+            "description": "Philip Young is handed a minimum 25-year term for drugging and raping his now ex-wife and four other men are jailed for their involvement.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 19:25:27 GMT",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "The German government risks losing the public on foreign policy",
+            "description": "The political centre has lost the language of peace to the fringes on the right and left.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 08:18:29 +0000",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+            "description": "Iran&#039;s Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 08:14:20 +0000",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "MERS cases confirmed in China: Here’s what you need to know",
+            "description": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 07:55:59 +0000",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-22T12:45:12+03:30"
+        }
+    ]
+}
