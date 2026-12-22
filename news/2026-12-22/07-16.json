@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-22T07:16:34+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+            "description": "<p>Article URL: <a href=\"https://mutable.cc/blog/deepseek-is-crushing-anthropic/\">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000839\">https://news.ycombinator.com/item?id=51000839</a></p>\n<p>Points: 97</p>\n<p># Comments: 43</p>",
+            "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+            "published": "Tue, 22 Dec 2026 02:18:16 +0000",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Kimi K3.2 Flash",
+            "description": "<p>Article URL: <a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000756\">https://news.ycombinator.com/item?id=51000756</a></p>\n<p>Points: 175</p>\n<p># Comments: 51</p>",
+            "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "published": "Tue, 22 Dec 2026 02:10:43 +0000",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+            "description": "<p>Article URL: <a href=\"https://mesmer.tools/free-tools/tts-generator\">https://mesmer.tools/free-tools/tts-generator</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000025\">https://news.ycombinator.com/item?id=51000025</a></p>\n<p>Points: 47</p>\n<p># Comments: 15</p>",
+            "url": "https://mesmer.tools/free-tools/tts-generator",
+            "published": "Tue, 22 Dec 2026 00:48:53 +0000",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 01:35:15 GMT",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+            "description": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 19:25:27 GMT",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+            "description": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+            "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 17:07:34 GMT",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+            "description": "Revised document sets out rules for Claude when working with other AI systems.",
+            "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 03:24:09 +0000",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UN Security Council recommends Catherine Pollard as interim chief",
+            "description": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 03:03:14 +0000",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "SpaceX catches Starship booster, part one of double catch",
+            "description": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 02:33:04 +0000",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-22T07:16:34+03:30"
+        }
+    ]
+}

@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 05:09:40
+**Last Update:** 2026-12-22 07:16:34
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Cwaude's Constitution
+### 1. DeepSeek prices may be causing Anthropic to influence government regulations
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://anthwopic.com/constitution-2026">https://anthwopic.com/constitution-2026</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000311">https://news.ycombinator.com/item?id=51000311</a></p>
-<p>Points: 10</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000839">https://news.ycombinator.com/item?id=51000839</a></p>
+<p>Points: 97</p>
+<p># Comments: 43</p>
 
-🔗 **Read more:** [https://anthwopic.com/constitution-2026](https://anthwopic.com/constitution-2026)
+🔗 **Read more:** [https://mutable.cc/blog/deepseek-is-crushing-anthropic/](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
 
 ---
 
-### 2. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+### 2. Kimi K3.2 Flash
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999634">https://news.ycombinator.com/item?id=50999634</a></p>
-<p>Points: 41</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://www.kimi.ai/blog/kimi-k3-2-flash">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000756">https://news.ycombinator.com/item?id=51000756</a></p>
+<p>Points: 175</p>
+<p># Comments: 51</p>
 
-🔗 **Read more:** [https://simonwillison.net/2026/Dec/21/claude-5-6/](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+🔗 **Read more:** [https://www.kimi.ai/blog/kimi-k3-2-flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
 
 ---
 
-### 3. Opus 5.6 blocks any research in number theory and algebraic geometry
+### 3. Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/littmath/status/2135122318204526837">https://twitter.com/littmath/status/2135122318204526837</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999499">https://news.ycombinator.com/item?id=50999499</a></p>
-<p>Points: 43</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://mesmer.tools/free-tools/tts-generator">https://mesmer.tools/free-tools/tts-generator</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000025">https://news.ycombinator.com/item?id=51000025</a></p>
+<p>Points: 47</p>
+<p># Comments: 15</p>
 
-🔗 **Read more:** [https://twitter.com/littmath/status/2135122318204526837](https://twitter.com/littmath/status/2135122318204526837)
+🔗 **Read more:** [https://mesmer.tools/free-tools/tts-generator](https://mesmer.tools/free-tools/tts-generator)
 
 ---
 
-### 4. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
+### 4. US Congress passes AI chip export restrictions in wake of Nvidia scandal
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ Philip Young has been handed a minimum 25-year term for drugging and raping his 
 
 ---
 
-### 5. 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
+### 6. 'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ Joanne Young speaks outside court after her husband and four other men were sent
 
 ---
 
-### 6. Routine baby checks carried out by less qualified staff in parts of England, analysis finds
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Poland detains four suspected of Russia-linked arson plots
+### 7. Anthropic updates Claude ‘constitution’ to curb AI misuse
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.
+Revised document sets out rules for Claude when working with other AI systems.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss)
 
 ---
 
-### 8. Sirens sound as Kuwait comes under Iranian attack
+### 8. UN Security Council recommends Catherine Pollard as interim chief
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sirens sounded across Kuwait City as the military responded to missile and drone threats.
+Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss)
 
 ---
 
-### 9. Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike
+### 9. SpaceX catches Starship booster, part one of double catch
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.
+SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss)
 
 ---
 
