@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-22T14:47:52+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A Little Gift: Inboxctl",
+            "description": "<p>Article URL: <a href=\"https://xlii.space/eng/little-gift-inboxctl/\">https://xlii.space/eng/little-gift-inboxctl/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51004507\">https://news.ycombinator.com/item?id=51004507</a></p>\n<p>Points: 12</p>\n<p># Comments: 6</p>",
+            "url": "https://xlii.space/eng/little-gift-inboxctl/",
+            "published": "Tue, 22 Dec 2026 10:27:33 +0000",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
+            "description": "<p>Article URL: <a href=\"https://github.com/AdamBoulton/dacia-api\">https://github.com/AdamBoulton/dacia-api</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51004284\">https://news.ycombinator.com/item?id=51004284</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/AdamBoulton/dacia-api",
+            "published": "Tue, 22 Dec 2026 10:00:21 +0000",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Astra Refuses to Write Code",
+            "description": "<p>This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver.\nIt refused.\nAfter four months of working together, this is where we are today.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51004152\">https://news.ycombinator.com/item?id=51004152</a></p>\n<p>Points: 19</p>\n<p># Comments: 4</p>",
+            "url": "https://news.ycombinator.com/item?id=51004152",
+            "published": "Tue, 22 Dec 2026 09:46:26 +0000",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sixth man jailed for sexual abuse of Joanne Young",
+            "description": "Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
+            "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 11:03:09 GMT",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cases like Joanne Young 'more common than previously thought', rape charity says",
+            "description": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 11:15:34 GMT",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "description": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 06:54:51 GMT",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+            "description": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq&#039;s prime minister orders an investigation.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 10:54:11 +0000",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+            "description": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 10:24:45 +0000",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+            "description": "Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 10:18:30 +0000",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-22T14:47:52+03:30"
+        }
+    ]
+}
