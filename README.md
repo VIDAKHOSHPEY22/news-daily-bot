@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 01:58:49
+**Last Update:** 2026-12-22 05:09:40
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known
+### 1. Cwaude's Constitution
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months">https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50998128">https://news.ycombinator.com/item?id=50998128</a></p>
-<p>Points: 14</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)
-
----
-
-### 2. Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://pluto.security/blog/ai-ides-zero-click-rce/">https://pluto.security/blog/ai-ides-zero-click-rce/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50997945">https://news.ycombinator.com/item?id=50997945</a></p>
-<p>Points: 8</p>
+<p>Article URL: <a href="https://anthwopic.com/constitution-2026">https://anthwopic.com/constitution-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000311">https://news.ycombinator.com/item?id=51000311</a></p>
+<p>Points: 10</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://pluto.security/blog/ai-ides-zero-click-rce/](https://pluto.security/blog/ai-ides-zero-click-rce/)
+🔗 **Read more:** [https://anthwopic.com/constitution-2026](https://anthwopic.com/constitution-2026)
 
 ---
 
-### 3. Starship Flight 16
+### 2. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.spacex.com/launches/starship-flight-16">https://www.spacex.com/launches/starship-flight-16</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50997451">https://news.ycombinator.com/item?id=50997451</a></p>
-<p>Points: 120</p>
-<p># Comments: 39</p>
+<p>Article URL: <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999634">https://news.ycombinator.com/item?id=50999634</a></p>
+<p>Points: 41</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://www.spacex.com/launches/starship-flight-16](https://www.spacex.com/launches/starship-flight-16)
+🔗 **Read more:** [https://simonwillison.net/2026/Dec/21/claude-5-6/](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+
+---
+
+### 3. Opus 5.6 blocks any research in number theory and algebraic geometry
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://twitter.com/littmath/status/2135122318204526837">https://twitter.com/littmath/status/2135122318204526837</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50999499">https://news.ycombinator.com/item?id=50999499</a></p>
+<p>Points: 43</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://twitter.com/littmath/status/2135122318204526837](https://twitter.com/littmath/status/2135122318204526837)
 
 ---
 
@@ -84,55 +84,55 @@ Joanne Young speaks outside court after her husband and four other men were sent
 
 ---
 
-### 6. Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'
+### 6. Routine baby checks carried out by less qualified staff in parts of England, analysis finds
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.
+Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Boat carrying ‘over a dozen migrants’ reaches San Diego beach
+### 7. Poland detains four suspected of Russia-linked arson plots
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.
+Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss)
 
 ---
 
-### 8. US House votes to tighten AI chip exports to China amid Nvidia scandal
+### 8. Sirens sound as Kuwait comes under Iranian attack
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.
+Sirens sounded across Kuwait City as the military responded to missile and drone threats.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss)
 
 ---
 
-### 9. Famine threatens South Sudan as millions face worsening hunger
+### 9. Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.
+IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss)
 
 ---
 

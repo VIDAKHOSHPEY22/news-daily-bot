@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-22T05:09:40+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cwaude's Constitution",
+            "description": "<p>Article URL: <a href=\"https://anthwopic.com/constitution-2026\">https://anthwopic.com/constitution-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51000311\">https://news.ycombinator.com/item?id=51000311</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
+            "url": "https://anthwopic.com/constitution-2026",
+            "published": "Tue, 22 Dec 2026 01:20:32 +0000",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+            "description": "<p>Article URL: <a href=\"https://simonwillison.net/2026/Dec/21/claude-5-6/\">https://simonwillison.net/2026/Dec/21/claude-5-6/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999634\">https://news.ycombinator.com/item?id=50999634</a></p>\n<p>Points: 41</p>\n<p># Comments: 4</p>",
+            "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+            "published": "Tue, 22 Dec 2026 00:09:39 +0000",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/littmath/status/2135122318204526837\">https://twitter.com/littmath/status/2135122318204526837</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50999499\">https://news.ycombinator.com/item?id=50999499</a></p>\n<p>Points: 43</p>\n<p># Comments: 4</p>",
+            "url": "https://twitter.com/littmath/status/2135122318204526837",
+            "published": "Mon, 21 Dec 2026 23:59:00 +0000",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+            "description": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 19:25:27 GMT",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+            "description": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+            "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 21 Dec 2026 17:07:34 GMT",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+            "description": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+            "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 00:08:36 GMT",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Poland detains four suspected of Russia-linked arson plots",
+            "description": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 01:12:23 +0000",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sirens sound as Kuwait comes under Iranian attack",
+            "description": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 00:20:07 +0000",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+            "description": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 00:00:00 +0000",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-22T05:09:40+03:30"
+        }
+    ]
+}
