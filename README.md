@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 22:36:09
+**Last Update:** 2026-12-23 01:43:44
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: Are you going to stop using Claude at work?
+### 1. Post-Millennium Problems
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior.<p>If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage.<p>If you've cancelled Claude for yourself, are you planning to try this out, too?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51010756">https://news.ycombinator.com/item?id=51010756</a></p>
-<p>Points: 39</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/">https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014113">https://news.ycombinator.com/item?id=51014113</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51010756](https://news.ycombinator.com/item?id=51010756)
+🔗 **Read more:** [https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
 
 ---
 
-### 2. Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments
+### 2. BOOX Picco
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://japannews.yomiuri.co.jp/business/companies/20261211-363556/">https://japannews.yomiuri.co.jp/business/companies/20261211-363556/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51010736">https://news.ycombinator.com/item?id=51010736</a></p>
-<p>Points: 33</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://shop.boox.com/products/picco">https://shop.boox.com/products/picco</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014069">https://news.ycombinator.com/item?id=51014069</a></p>
+<p>Points: 6</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://japannews.yomiuri.co.jp/business/companies/20261211-363556/](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
+🔗 **Read more:** [https://shop.boox.com/products/picco](https://shop.boox.com/products/picco)
 
 ---
 
-### 3. Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?
+### 3. The NSF wants to fast-track PhDs
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.garygitton.com/notes/rattle-lineage-audit">https://www.garygitton.com/notes/rattle-lineage-audit</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51010508">https://news.ycombinator.com/item?id=51010508</a></p>
-<p>Points: 118</p>
-<p># Comments: 44</p>
+<p>Article URL: <a href="https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12">https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014014">https://news.ycombinator.com/item?id=51014014</a></p>
+<p>Points: 21</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.garygitton.com/notes/rattle-lineage-audit](https://www.garygitton.com/notes/rattle-lineage-audit)
+🔗 **Read more:** [https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
 
 ---
 
@@ -72,68 +71,68 @@ Police are still trying to identify an unknown seventh suspect as part of their 
 
 ---
 
-### 5. Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+### 5. What we know about Ukraine's new ballistic missile
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Man convicted of threatening Andrew Mountbatten-Windsor
+### 6. Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
+Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US Red Cross decries $25m sale of historic headquarters to Trump family org
+### 7. More than 70 quarantined in Swiss border city after measles outbreak
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation &#039;corrupt&#039;.
+More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss)
 
 ---
 
-### 8. France’s Macron proposes new multinational force in Lebanon
+### 8. Maradona’s medical team sentenced over football legend’s death
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo
+A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss)
 
 ---
 
-### 9. ‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’
+### 9. Father tries to build a life in Spain after Israel killed his wife and son
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.
+Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss)
 
 ---
 

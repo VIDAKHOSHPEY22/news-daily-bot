@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-23T01:43:44+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Post-Millennium Problems",
+            "description": "<p>Article URL: <a href=\"https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/\">https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51014113\">https://news.ycombinator.com/item?id=51014113</a></p>\n<p>Points: 6</p>\n<p># Comments: 1</p>",
+            "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+            "published": "Tue, 22 Dec 2026 21:39:26 +0000",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "BOOX Picco",
+            "description": "<p>Article URL: <a href=\"https://shop.boox.com/products/picco\">https://shop.boox.com/products/picco</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51014069\">https://news.ycombinator.com/item?id=51014069</a></p>\n<p>Points: 6</p>\n<p># Comments: 2</p>",
+            "url": "https://shop.boox.com/products/picco",
+            "published": "Tue, 22 Dec 2026 21:37:04 +0000",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The NSF wants to fast-track PhDs",
+            "description": "<p>Article URL: <a href=\"https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12\">https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51014014\">https://news.ycombinator.com/item?id=51014014</a></p>\n<p>Points: 21</p>\n<p># Comments: 1</p>",
+            "url": "https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12",
+            "published": "Tue, 22 Dec 2026 21:34:35 +0000",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police hunt seventh suspect in Joanne Young case",
+            "description": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+            "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 19:01:53 GMT",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know about Ukraine's new ballistic missile",
+            "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+            "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+            "description": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+            "url": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 21:55:49 GMT",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+            "description": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 22:06:12 +0000",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Maradona’s medical team sentenced over football legend’s death",
+            "description": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 21:34:26 +0000",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+            "description": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 21:31:52 +0000",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-23T01:43:44+03:30"
+        }
+    ]
+}
