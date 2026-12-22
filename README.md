@@ -1,87 +1,87 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 20:30:04
+**Last Update:** 2026-12-22 22:36:09
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. ICE is building a surveillance system to track US drivers in real time
+### 1. Ask HN: Are you going to stop using Claude at work?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html">https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51008815">https://news.ycombinator.com/item?id=51008815</a></p>
-<p>Points: 17</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html](https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html)
-
----
-
-### 2. Mistral Discovery: Frontier AI in the hands of scientists
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://mistral.ai/news/mistral-discovery/">https://mistral.ai/news/mistral-discovery/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51008586">https://news.ycombinator.com/item?id=51008586</a></p>
-<p>Points: 75</p>
-<p># Comments: 7</p>
-
-🔗 **Read more:** [https://mistral.ai/news/mistral-discovery/](https://mistral.ai/news/mistral-discovery/)
-
----
-
-### 3. Show HN: Native macOS Immich App
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free.</p>
+<p>It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior.<p>If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage.<p>If you've cancelled Claude for yourself, are you planning to try this out, too?</p>
 <hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51008514">https://news.ycombinator.com/item?id=51008514</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51010756">https://news.ycombinator.com/item?id=51010756</a></p>
+<p>Points: 39</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://semblense.ricobeck.de](https://semblense.ricobeck.de)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51010756](https://news.ycombinator.com/item?id=51010756)
 
 ---
 
-### 4. Sixth man jailed for sexual abuse of Joanne Young
+### 2. Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://japannews.yomiuri.co.jp/business/companies/20261211-363556/">https://japannews.yomiuri.co.jp/business/companies/20261211-363556/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51010736">https://news.ycombinator.com/item?id=51010736</a></p>
+<p>Points: 33</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://japannews.yomiuri.co.jp/business/companies/20261211-363556/](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)
+
+---
+
+### 3. Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.garygitton.com/notes/rattle-lineage-audit">https://www.garygitton.com/notes/rattle-lineage-audit</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51010508">https://news.ycombinator.com/item?id=51010508</a></p>
+<p>Points: 118</p>
+<p># Comments: 44</p>
+
+🔗 **Read more:** [https://www.garygitton.com/notes/rattle-lineage-audit](https://www.garygitton.com/notes/rattle-lineage-audit)
+
+---
+
+### 4. Police hunt seventh suspect in Joanne Young case
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.
+Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Burnham says men and boys need to call out abuse after Joanne Young case
+### 5. Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".
+The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -98,42 +98,81 @@ Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava n
 
 ---
 
-### 7. Maradona doctors given prison terms of up to 10 years over his death
+### 7. US Red Cross decries $25m sale of historic headquarters to Trump family org
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Six members of the Argentinean football legend&#039;s medical team were convicted on charges related to his death in 2020.
+Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation &#039;corrupt&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss)
 
 ---
 
-### 8. Mystery drone attack kills one Iraqi and three Iranians: What do we know?
+### 8. France’s Macron proposes new multinational force in Lebanon
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.
+Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss)
 
 ---
 
-### 9. Diego Maradona: The people’s anti-colonial footballer
+### 9. ‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.
+Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone 08P
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

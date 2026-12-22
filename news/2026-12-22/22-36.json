@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-22T22:36:09+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Are you going to stop using Claude at work?",
+            "description": "<p>It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior.<p>If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage.<p>If you've cancelled Claude for yourself, are you planning to try this out, too?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51010756\">https://news.ycombinator.com/item?id=51010756</a></p>\n<p>Points: 39</p>\n<p># Comments: 8</p>",
+            "url": "https://news.ycombinator.com/item?id=51010756",
+            "published": "Tue, 22 Dec 2026 18:13:58 +0000",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+            "description": "<p>Article URL: <a href=\"https://japannews.yomiuri.co.jp/business/companies/20261211-363556/\">https://japannews.yomiuri.co.jp/business/companies/20261211-363556/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51010736\">https://news.ycombinator.com/item?id=51010736</a></p>\n<p>Points: 33</p>\n<p># Comments: 3</p>",
+            "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+            "published": "Tue, 22 Dec 2026 18:13:00 +0000",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+            "description": "<p>Article URL: <a href=\"https://www.garygitton.com/notes/rattle-lineage-audit\">https://www.garygitton.com/notes/rattle-lineage-audit</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51010508\">https://news.ycombinator.com/item?id=51010508</a></p>\n<p>Points: 118</p>\n<p># Comments: 44</p>",
+            "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+            "published": "Tue, 22 Dec 2026 17:56:45 +0000",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police hunt seventh suspect in Joanne Young case",
+            "description": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+            "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 19:01:53 GMT",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+            "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+            "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 15:18:27 GMT",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+            "description": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
+            "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 16:02:27 GMT",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+            "description": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation &#039;corrupt&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 18:34:17 +0000",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "France’s Macron proposes new multinational force in Lebanon",
+            "description": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+            "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 18:29:48 +0000",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+            "description": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 17:50:37 +0000",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-22T22:36:09+03:30"
+        }
+    ]
+}
