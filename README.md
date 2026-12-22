@@ -1,63 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-22 14:47:52
+**Last Update:** 2026-12-22 20:30:04
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. A Little Gift: Inboxctl
+### 1. ICE is building a surveillance system to track US drivers in real time
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://xlii.space/eng/little-gift-inboxctl/">https://xlii.space/eng/little-gift-inboxctl/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51004507">https://news.ycombinator.com/item?id=51004507</a></p>
-<p>Points: 12</p>
-<p># Comments: 6</p>
+<p>Article URL: <a href="https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html">https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51008815">https://news.ycombinator.com/item?id=51008815</a></p>
+<p>Points: 17</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://xlii.space/eng/little-gift-inboxctl/](https://xlii.space/eng/little-gift-inboxctl/)
+🔗 **Read more:** [https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html](https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html)
 
 ---
 
-### 2. Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI
+### 2. Mistral Discovery: Frontier AI in the hands of scientists
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/AdamBoulton/dacia-api">https://github.com/AdamBoulton/dacia-api</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51004284">https://news.ycombinator.com/item?id=51004284</a></p>
-<p>Points: 8</p>
+<p>Article URL: <a href="https://mistral.ai/news/mistral-discovery/">https://mistral.ai/news/mistral-discovery/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51008586">https://news.ycombinator.com/item?id=51008586</a></p>
+<p>Points: 75</p>
+<p># Comments: 7</p>
+
+🔗 **Read more:** [https://mistral.ai/news/mistral-discovery/](https://mistral.ai/news/mistral-discovery/)
+
+---
+
+### 3. Show HN: Native macOS Immich App
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51008514">https://news.ycombinator.com/item?id=51008514</a></p>
+<p>Points: 3</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/AdamBoulton/dacia-api](https://github.com/AdamBoulton/dacia-api)
-
----
-
-### 3. Astra Refuses to Write Code
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver.
-It refused.
-After four months of working together, this is where we are today.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51004152">https://news.ycombinator.com/item?id=51004152</a></p>
-<p>Points: 19</p>
-<p># Comments: 4</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51004152](https://news.ycombinator.com/item?id=51004152)
+🔗 **Read more:** [https://semblense.ricobeck.de](https://semblense.ricobeck.de)
 
 ---
 
@@ -74,7 +72,7 @@ Mohammed Hassan was one of the men who attacked Joanne Young after she was drugg
 
 ---
 
-### 5. Cases like Joanne Young 'more common than previously thought', rape charity says
+### 5. Burnham says men and boys need to call out abuse after Joanne Young case
 
 **Source:** BBC
 
@@ -87,94 +85,55 @@ Rape Crisis warns that cases where women are drugged and abused are "significant
 
 ---
 
-### 6. US Congress passes AI chip export restrictions in wake of Nvidia scandal
+### 6. Man convicted of threatening Andrew Mountbatten-Windsor
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Iran blames US for Iraq strike that killed three Iranians and an Iraqi
+### 7. Maradona doctors given prison terms of up to 10 years over his death
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq&#039;s prime minister orders an investigation.
+Six members of the Argentinean football legend&#039;s medical team were convicted on charges related to his death in 2020.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss)
 
 ---
 
-### 8. Is Japan’s $410bn defence overhaul aimed at countering China?
+### 8. Mystery drone attack kills one Iraqi and three Iranians: What do we know?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.
+Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.
 
-🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss)
 
 ---
 
-### 9. Iran to refer UAE to UN Security Council over official’s claim on strikes
+### 9. Diego Maradona: The people’s anti-colonial footballer
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Spokesman for Iran&#039;s foreign ministry says Tehran has also formally conveyed its protest to the UAE government.
+Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss)
-
----
-
-### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
-
----
-
-### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss)
 
 ---
 

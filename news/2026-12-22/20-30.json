@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-22T20:30:04+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "ICE is building a surveillance system to track US drivers in real time",
+            "description": "<p>Article URL: <a href=\"https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html\">https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008815\">https://news.ycombinator.com/item?id=51008815</a></p>\n<p>Points: 17</p>\n<p># Comments: 1</p>",
+            "url": "https://www.independent.co.uk/news/world/americas/ice-intelligence-surveillance-system-trump-b3106364.html",
+            "published": "Tue, 22 Dec 2026 16:12:04 +0000",
+            "fetched": "2026-12-22T20:30:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "description": "<p>Article URL: <a href=\"https://mistral.ai/news/mistral-discovery/\">https://mistral.ai/news/mistral-discovery/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008586\">https://news.ycombinator.com/item?id=51008586</a></p>\n<p>Points: 75</p>\n<p># Comments: 7</p>",
+            "url": "https://mistral.ai/news/mistral-discovery/",
+            "published": "Tue, 22 Dec 2026 15:58:09 +0000",
+            "fetched": "2026-12-22T20:30:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Native macOS Immich App",
+            "description": "<p>I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51008514\">https://news.ycombinator.com/item?id=51008514</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://semblense.ricobeck.de",
+            "published": "Tue, 22 Dec 2026 15:53:08 +0000",
+            "fetched": "2026-12-22T20:30:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Sixth man jailed for sexual abuse of Joanne Young",
+            "description": "Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
+            "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 14:15:43 GMT",
+            "fetched": "2026-12-22T20:30:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
+            "description": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
+            "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 15:40:31 GMT",
+            "fetched": "2026-12-22T20:30:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+            "description": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
+            "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 16:02:27 GMT",
+            "fetched": "2026-12-22T20:30:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Maradona doctors given prison terms of up to 10 years over his death",
+            "description": "Six members of the Argentinean football legend&#039;s medical team were convicted on charges related to his death in 2020.",
+            "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 16:40:36 +0000",
+            "fetched": "2026-12-22T20:30:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+            "description": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 16:35:18 +0000",
+            "fetched": "2026-12-22T20:30:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Diego Maradona: The people’s anti-colonial footballer",
+            "description": "Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 16:03:58 +0000",
+            "fetched": "2026-12-22T20:30:04+03:30"
+        }
+    ]
+}
