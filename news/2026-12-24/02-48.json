@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-24T02:48:22+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Tragedy of WebRTC",
+            "description": "<p>Article URL: <a href=\"https://pion.ly/blog/the-tragedy-of-webrtc/\">https://pion.ly/blog/the-tragedy-of-webrtc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029680\">https://news.ycombinator.com/item?id=51029680</a></p>\n<p>Points: 9</p>\n<p># Comments: 1</p>",
+            "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+            "published": "Wed, 23 Dec 2026 22:12:22 +0000",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ironies of Automation [pdf]",
+            "description": "<p>Article URL: <a href=\"https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf\">https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029408\">https://news.ycombinator.com/item?id=51029408</a></p>\n<p>Points: 20</p>\n<p># Comments: 2</p>",
+            "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+            "published": "Wed, 23 Dec 2026 21:53:41 +0000",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+            "description": "<p>Article URL: <a href=\"https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e\">https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029028\">https://news.ycombinator.com/item?id=51029028</a></p>\n<p>Points: 36</p>\n<p># Comments: 11</p>",
+            "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+            "published": "Wed, 23 Dec 2026 21:18:15 +0000",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+            "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 21:51:27 GMT",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+            "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+            "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 14:08:12 GMT",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+            "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+            "description": "Anglo American executives face legal scrutiny over the country&#039;s &#039;greatest environmental tragedy&#039;.",
+            "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 22:32:54 +0000",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+            "description": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 21:54:24 +0000",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "South Korean students protest ousting of Supreme Court chief justice",
+            "description": "Thousands of South Korean students protest the government&#039;s push to oust the Supreme Court chief justice.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 21:43:40 +0000",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-24T02:48:22+03:30"
+        }
+    ]
+}
