@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-24T00:42:54+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Ukraine and Russia two-day Christmas ceasefire period begins",
+            "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 21:02:40 GMT",
+            "fetched": "2026-12-24T00:42:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+            "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+            "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 14:08:12 GMT",
+            "fetched": "2026-12-24T00:42:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+            "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+            "fetched": "2026-12-24T00:42:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+            "description": "Canada summons Moscow&#039;s ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 20:42:49 +0000",
+            "fetched": "2026-12-24T00:42:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Is Iran’s influence in the Middle East waning?",
+            "description": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 20:29:35 +0000",
+            "fetched": "2026-12-24T00:42:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Toyflation’ hits Christmas gift prices in US",
+            "description": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 20:01:07 +0000",
+            "fetched": "2026-12-24T00:42:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-24T00:42:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-24T00:42:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-24T00:42:54+03:30"
+        }
+    ]
+}
