@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-23T03:49:00+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A woman who mapped the moon",
+            "description": "<p>Article URL: <a href=\"https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/\">https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016173\">https://news.ycombinator.com/item?id=51016173</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+            "published": "Wed, 23 Dec 2026 00:08:06 +0000",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I love you, William Morris",
+            "description": "<p>Article URL: <a href=\"https://www.deadlanguagesociety.com/p/i-love-you-william-morris\">https://www.deadlanguagesociety.com/p/i-love-you-william-morris</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016158\">https://news.ycombinator.com/item?id=51016158</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+            "published": "Wed, 23 Dec 2026 00:06:52 +0000",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+            "description": "<p>Article URL: <a href=\"https://www.cia.gov/legacy/museum/artifact/insectothopter/\">https://www.cia.gov/legacy/museum/artifact/insectothopter/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51015578\">https://news.ycombinator.com/item?id=51015578</a></p>\n<p>Points: 14</p>\n<p># Comments: 2</p>",
+            "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+            "published": "Tue, 22 Dec 2026 23:19:13 +0000",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police hunt seventh suspect in Joanne Young case",
+            "description": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+            "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 19:01:53 GMT",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know about Ukraine's new ballistic missile",
+            "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+            "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+            "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 22 Dec 2026 23:41:27 GMT",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+            "description": "Iran&#039;s IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a &#039;harsh response&#039;.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 00:00:00 +0000",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+            "description": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 22:55:17 +0000",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+            "description": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+            "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+            "published": "Tue, 22 Dec 2026 22:36:31 +0000",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-23T03:49:00+03:30"
+        }
+    ]
+}

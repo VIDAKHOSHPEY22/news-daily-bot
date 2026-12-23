@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-23 01:43:44
+**Last Update:** 2026-12-23 03:49:00
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Post-Millennium Problems
+### 1. A woman who mapped the moon
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/">https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014113">https://news.ycombinator.com/item?id=51014113</a></p>
-<p>Points: 6</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/">https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016173">https://news.ycombinator.com/item?id=51016173</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/)
+🔗 **Read more:** [https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
 
 ---
 
-### 2. BOOX Picco
+### 2. I love you, William Morris
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://shop.boox.com/products/picco">https://shop.boox.com/products/picco</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014069">https://news.ycombinator.com/item?id=51014069</a></p>
-<p>Points: 6</p>
+<p>Article URL: <a href="https://www.deadlanguagesociety.com/p/i-love-you-william-morris">https://www.deadlanguagesociety.com/p/i-love-you-william-morris</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016158">https://news.ycombinator.com/item?id=51016158</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.deadlanguagesociety.com/p/i-love-you-william-morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
+
+---
+
+### 3. Insectothopter, a tiny robot from the 70s by the CIA
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.cia.gov/legacy/museum/artifact/insectothopter/">https://www.cia.gov/legacy/museum/artifact/insectothopter/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51015578">https://news.ycombinator.com/item?id=51015578</a></p>
+<p>Points: 14</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://shop.boox.com/products/picco](https://shop.boox.com/products/picco)
-
----
-
-### 3. The NSF wants to fast-track PhDs
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12">https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51014014">https://news.ycombinator.com/item?id=51014014</a></p>
-<p>Points: 21</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)
+🔗 **Read more:** [https://www.cia.gov/legacy/museum/artifact/insectothopter/](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
 
 ---
 
@@ -84,55 +84,55 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 
 ---
 
-### 6. Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
+### 6. Trump confirms deal to sell historic building near White House to his library foundation
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
+Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. More than 70 quarantined in Swiss border city after measles outbreak
+### 7. Iran war live: IRGC says four Iranians killed in Iraq attack, vows response
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.
+Iran&#039;s IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a &#039;harsh response&#039;.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss)
 
 ---
 
-### 8. Maradona’s medical team sentenced over football legend’s death
+### 8. Eisenkot arrives at Mar-a-Lago for first meeting with Trump
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.
+Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss)
 
 ---
 
-### 9. Father tries to build a life in Spain after Israel killed his wife and son
+### 9. US approves $12bn ballistic warning system for Saudi Arabia: What we know
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.
+The State Department said the proposed sale would advance US foreign policy and national security goals.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss)
 
 ---
 
