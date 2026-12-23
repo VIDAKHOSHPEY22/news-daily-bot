@@ -1,0 +1,112 @@
+{
+    "update_time": "2026-12-23T21:29:46+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 11,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Inference Engineering for Decision Models",
+            "description": "<p>Article URL: <a href=\"https://www.baseten.co/blog/inference-engineering-for-decision-models/\">https://www.baseten.co/blog/inference-engineering-for-decision-models/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51025904\">https://news.ycombinator.com/item?id=51025904</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+            "published": "Wed, 23 Dec 2026 17:15:15 +0000",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Shellvetica",
+            "description": "<p>Article URL: <a href=\"https://eieio.games/shellvetica/\">https://eieio.games/shellvetica/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51025885\">https://news.ycombinator.com/item?id=51025885</a></p>\n<p>Points: 96</p>\n<p># Comments: 15</p>",
+            "url": "https://eieio.games/shellvetica/",
+            "published": "Wed, 23 Dec 2026 17:13:48 +0000",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OSS Scanner: Early results and updates",
+            "description": "<p>Article URL: <a href=\"https://www.anthropic.com/research/oss-scanner-dec-2026\">https://www.anthropic.com/research/oss-scanner-dec-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51025439\">https://news.ycombinator.com/item?id=51025439</a></p>\n<p>Points: 20</p>\n<p># Comments: 7</p>",
+            "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+            "published": "Wed, 23 Dec 2026 16:41:44 +0000",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+            "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 13:37:26 GMT",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+            "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+            "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 14:08:12 GMT",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+            "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Argentina approves tax breaks to attract AI data centre investment",
+            "description": "Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.",
+            "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 17:36:55 +0000",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+            "description": "NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
+            "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 17:00:00 +0000",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "People in Lebanon adapt to protests and road closures",
+            "description": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 16:38:11 +0000",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T21:29:46+03:30"
+        }
+    ]
+}
