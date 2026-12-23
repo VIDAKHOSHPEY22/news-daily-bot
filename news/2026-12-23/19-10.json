@@ -1,0 +1,84 @@
+{
+    "update_time": "2026-12-23T19:10:54+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 8,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+            "description": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 12:30:29 GMT",
+            "fetched": "2026-12-23T19:10:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+            "description": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
+            "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 15:16:52 GMT",
+            "fetched": "2026-12-23T19:10:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+            "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+            "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 14:08:12 GMT",
+            "fetched": "2026-12-23T19:10:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
+            "description": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.",
+            "url": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 15:05:33 +0000",
+            "fetched": "2026-12-23T19:10:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+            "description": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 15:03:08 +0000",
+            "fetched": "2026-12-23T19:10:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Argentine president mocks opposition members of parliament",
+            "description": "Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 14:39:57 +0000",
+            "fetched": "2026-12-23T19:10:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T19:10:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T19:10:54+03:30"
+        }
+    ]
+}
