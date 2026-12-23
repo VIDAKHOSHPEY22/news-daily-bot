@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-23T10:31:29+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Update: Google took down the blog post on AI search and traffic declines",
+            "description": "<p>Article URL: <a href=\"https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/\">https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019267\">https://news.ycombinator.com/item?id=51019267</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
+            "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+            "published": "Wed, 23 Dec 2026 06:40:41 +0000",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+            "description": "<p>Article URL: <a href=\"https://metr.org/blog/2026-12-22-anthropic-control-assessment/\">https://metr.org/blog/2026-12-22-anthropic-control-assessment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019266\">https://news.ycombinator.com/item?id=51019266</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+            "published": "Wed, 23 Dec 2026 06:40:37 +0000",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Happy Birthday, London Underground",
+            "description": "<p>Article URL: <a href=\"https://plus.maths.org/happy-birthday-london-underground\">https://plus.maths.org/happy-birthday-london-underground</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019090\">https://news.ycombinator.com/item?id=51019090</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://plus.maths.org/happy-birthday-london-underground",
+            "published": "Wed, 23 Dec 2026 06:14:19 +0000",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+            "description": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+            "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 05:21:15 GMT",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+            "description": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 03:54:52 GMT",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+            "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Mexican fisherman says SpaceX is hurting his catch",
+            "description": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 06:43:04 +0000",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+            "description": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 06:18:09 +0000",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why ancient Greece and Rome still matter to the European far right",
+            "description": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
+            "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 06:14:47 +0000",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-23T10:31:29+03:30"
+        }
+    ]
+}
