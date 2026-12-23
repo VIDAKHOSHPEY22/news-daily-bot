@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-23T06:08:59+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Clint Eastwood Dead at 96",
+            "description": "<p>Article URL: <a href=\"https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\">https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51017091\">https://news.ycombinator.com/item?id=51017091</a></p>\n<p>Points: 109</p>\n<p># Comments: 16</p>",
+            "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+            "published": "Wed, 23 Dec 2026 01:42:43 +0000",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tiny Hat Linux – the new distro for old computers",
+            "description": "<p>Article URL: <a href=\"https://github.com/xyproto/tinyhat\">https://github.com/xyproto/tinyhat</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016887\">https://news.ycombinator.com/item?id=51016887</a></p>\n<p>Points: 10</p>\n<p># Comments: 2</p>",
+            "url": "https://github.com/xyproto/tinyhat",
+            "published": "Wed, 23 Dec 2026 01:16:36 +0000",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+            "description": "<p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/\" rel=\"nofollow\">https://web.archive.org/web/20261208220914/https://www.cloud...</a><p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p><a href=\"https://web.archive.org/web/20261215162727/https://www.cloudflare.com/trust-hub/responsible-ai/\" rel=\"nofollow\">https://web.archive.org/web/20261215162727/https://www.cloud...</a><p>Does anyone know what LLMs they're now training on customers' data?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016411\">https://news.ycombinator.com/item?id=51016411</a></p>\n<p>Points: 141</p>\n<p># Comments: 13</p>",
+            "url": "https://news.ycombinator.com/item?id=51016411",
+            "published": "Wed, 23 Dec 2026 00:28:03 +0000",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Clint Eastwood: gunslinging Hollywood giant turned Oscar-winning director",
+            "description": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+            "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 02:27:39 GMT",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+            "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+            "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 01:08:35 GMT",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+            "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
+            "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 00:36:26 GMT",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+            "description": "US president meets Israel&#039;s Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 01:49:45 +0000",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Anti-Eisenkot government protests in Israel",
+            "description": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 01:48:47 +0000",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+            "description": "Israel&#039;s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump&#039;s support.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 01:20:45 +0000",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-23T06:08:59+03:30"
+        }
+    ]
+}
