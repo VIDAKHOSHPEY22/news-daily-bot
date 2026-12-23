@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-23T14:01:56+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The PhD System in Mathematics",
+            "description": "<p>Article URL: <a href=\"https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/\">https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51020661\">https://news.ycombinator.com/item?id=51020661</a></p>\n<p>Points: 15</p>\n<p># Comments: 0</p>",
+            "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+            "published": "Wed, 23 Dec 2026 09:36:47 +0000",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+            "description": "<p>I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.<p>AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side.  It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface.<p>Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains!<p>But I can also see that the good intentions of \"AI safety\" could be paving the way to a dystopian future. It's interesting how safety often leads to more centralization and control.<p>Let's imagine the industry comes up with a DMCA-style setup where only a blessed class of \"safe\" AI models get to run as the interface / OS on your devices.<p>Now only the \"safe\" AI models are allowed to mediate all of your tools and interactions by default, and you have no real choice. And why not? It'll be amazingly convenient anyway, too convenient not to go along with this in the long run.<p>But over time AI safety is sure to get more and more rigorous... the guardrails are sure to get more and more strict...<p>And suddenly you're in a world where you can't message your friend a slightly raunchy joke, or swear out loud after stubbing your toe. If you do, your AI/OS will switch to full refusal mode and you'll be locked out of your device for hours.<p>Refusals in chat will eventually become refusals of access to computers and the internet.<p>When and if AI ever becomes our primary interface with tech (and the world), what happens when AI's safety policies and guardrails become constraints on our freedom of thought and expression? What happens when AI safety shifts from governing AI behavior to governing human behavior?<p>I wonder what we can do besides supporting a future of open weights and open source models - will AI safety itself have limits? Will we eventually consider AI safety & guardrails a breach of the duty of carriage?<p>If AI is the speaker or the medium, restrictions on its speech may eventually become restrictions on our intellectual freedom.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51020354\">https://news.ycombinator.com/item?id=51020354</a></p>\n<p>Points: 55</p>\n<p># Comments: 32</p>",
+            "url": "https://news.ycombinator.com/item?id=51020354",
+            "published": "Wed, 23 Dec 2026 08:57:45 +0000",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Rarewords – How rare is your voacbulary?",
+            "description": "<p>Article URL: <a href=\"https://pzlgames.com/games/rarewords/\">https://pzlgames.com/games/rarewords/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51020168\">https://news.ycombinator.com/item?id=51020168</a></p>\n<p>Points: 20</p>\n<p># Comments: 8</p>",
+            "url": "https://pzlgames.com/games/rarewords/",
+            "published": "Wed, 23 Dec 2026 08:34:17 +0000",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+            "description": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+            "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 05:21:15 GMT",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+            "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+            "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 10:15:38 GMT",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+            "description": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
+            "url": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 09:28:19 GMT",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Are the US and Israel shifting strategy in the war on Iran?",
+            "description": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 10:07:28 +0000",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+            "description": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
+            "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 10:06:54 +0000",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+            "description": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+            "published": "Wed, 23 Dec 2026 09:22:23 +0000",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-23T14:01:56+03:30"
+        }
+    ]
+}
