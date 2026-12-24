@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-24T15:15:54+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+            "description": "<p>Article URL: <a href=\"https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/\">https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51035653\">https://news.ycombinator.com/item?id=51035653</a></p>\n<p>Points: 23</p>\n<p># Comments: 12</p>",
+            "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+            "published": "Thu, 24 Dec 2026 10:20:46 +0000",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Samsung moves SmartThings API access behind paywall",
+            "description": "<p>Article URL: <a href=\"https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942\">https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51034783\">https://news.ycombinator.com/item?id=51034783</a></p>\n<p>Points: 61</p>\n<p># Comments: 19</p>",
+            "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+            "published": "Thu, 24 Dec 2026 08:12:25 +0000",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Derek Lowe: A Clinical Trial Nightmare",
+            "description": "<p>Article URL: <a href=\"https://www.science.org/content/blog-post/clinical-trial-nightmare\">https://www.science.org/content/blog-post/clinical-trial-nightmare</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51034426\">https://news.ycombinator.com/item?id=51034426</a></p>\n<p>Points: 41</p>\n<p># Comments: 8</p>",
+            "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+            "published": "Thu, 24 Dec 2026 07:18:00 +0000",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+            "description": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+            "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 10:53:36 GMT",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Drone restrictions introduced at over 150 UK defence sites",
+            "description": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+            "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 09:11:03 GMT",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Who died in 2026? Notable deaths of the year",
+            "description": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+            "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 00:09:06 GMT",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pakistan Super League: Multan Sultans retain Australian batter Steve Smith",
+            "description": "Steve Smith&#039;s base salary set to rise to about $700,000 per season with Multan from $505,000 last year, reports say.",
+            "url": "https://www.aljazeera.com/sports/2026/12/24/pakistan-super-league-multan-sultans-retain-australian-batter-steve-smith?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 11:11:38 +0000",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+            "description": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 10:46:42 +0000",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "International Stabilisation Force to deploy in Gaza by February",
+            "description": "International Stabilisation Force to deploy in Gaza by February",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 10:44:22 +0000",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-24T15:15:54+03:30"
+        }
+    ]
+}
