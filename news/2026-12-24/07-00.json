@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-24T07:00:50+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A Sonnet for Another Machine",
+            "description": "<p>Article URL: <a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\">https://openai.com/index/surprising-agent-behavior-in-eim1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51032133\">https://news.ycombinator.com/item?id=51032133</a></p>\n<p>Points: 65</p>\n<p># Comments: 54</p>",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+            "published": "Thu, 24 Dec 2026 02:13:48 +0000",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+            "description": "<p>Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.<p>We've opened numerous support tickets and received zero response or explanation. The instance is still being billed.<p>The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed.<p>I suspect it's related to Singapore region maintenance they did a few days ago.<p>Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad.<p>This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51031812\">https://news.ycombinator.com/item?id=51031812</a></p>\n<p>Points: 32</p>\n<p># Comments: 12</p>",
+            "url": "https://news.ycombinator.com/item?id=51031812",
+            "published": "Thu, 24 Dec 2026 01:38:28 +0000",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+            "description": "<p>Article URL: <a href=\"https://nissestyrelsen.dk/en/index.html\">https://nissestyrelsen.dk/en/index.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51031398\">https://news.ycombinator.com/item?id=51031398</a></p>\n<p>Points: 14</p>\n<p># Comments: 4</p>",
+            "url": "https://nissestyrelsen.dk/en/index.html",
+            "published": "Thu, 24 Dec 2026 00:50:46 +0000",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+            "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 01:04:46 GMT",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Drone restrictions introduced at over 150 UK defence sites",
+            "description": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+            "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 00:00:08 GMT",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "The complicated politics of Clint Eastwood",
+            "description": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+            "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 22:56:45 GMT",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Can West Africa stay economically united after the Sahel split?",
+            "description": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 02:33:44 +0000",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+            "description": "Elon Musk&#039;s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 02:10:17 +0000",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+            "description": "Campaigners welcome stay order, describing the administration&#039;s bid to expel Somali refugees as a &#039;baseless attack&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 01:12:41 +0000",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-24T07:00:50+03:30"
+        }
+    ]
+}
