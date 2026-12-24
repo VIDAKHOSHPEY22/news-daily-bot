@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-25T02:12:41+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+            "description": "<p>Article URL: <a href=\"https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf\">https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043481\">https://news.ycombinator.com/item?id=51043481</a></p>\n<p>Points: 54</p>\n<p># Comments: 9</p>",
+            "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+            "published": "Thu, 24 Dec 2026 22:16:21 +0000",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Merry Christmas",
+            "description": "<p>If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), now is it.<p>What a crazy year it has been. Regardless of our individual stances on AI, I think we've all been caught up quite a bit in the AI news cycle. Now is a great time to step back and think about the things that truly matter.<p>Whatever you are doing this holiday season, please make time for family, friends, or even just yourself. Step away from the screen, reflect on life. Find somebody or something to really love.<p>Merry Christmas HN, and thanks for another year of interesting conversation.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51042923\">https://news.ycombinator.com/item?id=51042923</a></p>\n<p>Points: 86</p>\n<p># Comments: 8</p>",
+            "url": "https://news.ycombinator.com/item?id=51042923",
+            "published": "Thu, 24 Dec 2026 21:21:53 +0000",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Roc is sans-io",
+            "description": "<p>Article URL: <a href=\"https://arjunbajaj.com/roc-is-sans-io/\">https://arjunbajaj.com/roc-is-sans-io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51042528\">https://news.ycombinator.com/item?id=51042528</a></p>\n<p>Points: 55</p>\n<p># Comments: 12</p>",
+            "url": "https://arjunbajaj.com/roc-is-sans-io/",
+            "published": "Thu, 24 Dec 2026 20:40:16 +0000",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+            "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+            "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 17:14:35 GMT",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+            "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+            "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+            "description": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+            "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 22:28:24 GMT",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What’s behind the record $1 trillion US holiday shopping spree?",
+            "description": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+            "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 22:08:21 +0000",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+            "description": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 21:29:16 +0000",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+            "description": "Palestinians mark a muted Christmas Eve under occupation.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 20:30:39 +0000",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-25T02:12:41+03:30"
+        }
+    ]
+}
