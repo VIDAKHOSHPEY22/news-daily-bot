@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-24T05:52:00+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+            "description": "<p>Article URL: <a href=\"https://nissestyrelsen.dk/en/index.html\">https://nissestyrelsen.dk/en/index.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51031398\">https://news.ycombinator.com/item?id=51031398</a></p>\n<p>Points: 7</p>\n<p># Comments: 2</p>",
+            "url": "https://nissestyrelsen.dk/en/index.html",
+            "published": "Thu, 24 Dec 2026 00:50:46 +0000",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+            "description": "<p>Article URL: <a href=\"https://micjm.com/blog/opus-5.6-most-condescending/\">https://micjm.com/blog/opus-5.6-most-condescending/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51030873\">https://news.ycombinator.com/item?id=51030873</a></p>\n<p>Points: 219</p>\n<p># Comments: 124</p>",
+            "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+            "published": "Wed, 23 Dec 2026 23:53:32 +0000",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+            "description": "<p>Article URL: <a href=\"https://devin.ai/blog/neon-vs-opus\">https://devin.ai/blog/neon-vs-opus</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51030851\">https://news.ycombinator.com/item?id=51030851</a></p>\n<p>Points: 97</p>\n<p># Comments: 33</p>",
+            "url": "https://devin.ai/blog/neon-vs-opus",
+            "published": "Wed, 23 Dec 2026 23:51:07 +0000",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+            "description": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 01:04:46 GMT",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Drone restrictions introduced at over 150 UK defence sites",
+            "description": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+            "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 00:00:08 GMT",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+            "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+            "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+            "description": "Campaigners welcome stay order, describing the administration&#039;s bid to expel Somali refugees as a &#039;baseless attack&#039;.",
+            "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 01:12:41 +0000",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+            "description": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 00:40:39 +0000",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US and China extend trade truce by 6 months, Trump administration says",
+            "description": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+            "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+            "published": "Thu, 24 Dec 2026 00:30:20 +0000",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-24T05:52:00+03:30"
+        }
+    ]
+}
