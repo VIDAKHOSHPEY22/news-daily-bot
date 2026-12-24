@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 02:12:41
+**Last Update:** 2026-12-25 03:08:03
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]
+### 1. Ombrine – a web browser written from scratch in Go
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf">https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043481">https://news.ycombinator.com/item?id=51043481</a></p>
-<p>Points: 54</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://github.com/ombrine/ombrine">https://github.com/ombrine/ombrine</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043687">https://news.ycombinator.com/item?id=51043687</a></p>
+<p>Points: 12</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf)
+🔗 **Read more:** [https://github.com/ombrine/ombrine](https://github.com/ombrine/ombrine)
 
 ---
 
-### 2. Tell HN: Merry Christmas
+### 2. Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>If you're in some parts of the world like me, Christmas is here! If there was ever a time to "touch grass" (or perhaps even a real Christmas tree), now is it.<p>What a crazy year it has been. Regardless of our individual stances on AI, I think we've all been caught up quite a bit in the AI news cycle. Now is a great time to step back and think about the things that truly matter.<p>Whatever you are doing this holiday season, please make time for family, friends, or even just yourself. Step away from the screen, reflect on life. Find somebody or something to really love.<p>Merry Christmas HN, and thanks for another year of interesting conversation.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51042923">https://news.ycombinator.com/item?id=51042923</a></p>
-<p>Points: 86</p>
-<p># Comments: 8</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51042923](https://news.ycombinator.com/item?id=51042923)
-
----
-
-### 3. Roc is sans-io
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://arjunbajaj.com/roc-is-sans-io/">https://arjunbajaj.com/roc-is-sans-io/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51042528">https://news.ycombinator.com/item?id=51042528</a></p>
+<p>Article URL: <a href="https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/">https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043296">https://news.ycombinator.com/item?id=51043296</a></p>
 <p>Points: 55</p>
-<p># Comments: 12</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://arjunbajaj.com/roc-is-sans-io/](https://arjunbajaj.com/roc-is-sans-io/)
+🔗 **Read more:** [https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
+
+---
+
+### 3. A full 0-click AirDrop chain from a TLS bug
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://calif.io/research/airdrop">https://calif.io/research/airdrop</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043148">https://news.ycombinator.com/item?id=51043148</a></p>
+<p>Points: 60</p>
+<p># Comments: 6</p>
+
+🔗 **Read more:** [https://calif.io/research/airdrop](https://calif.io/research/airdrop)
 
 ---
 
@@ -98,7 +97,20 @@ Alex Millington-Cotes describes the "very emotional" moment he sees the explorer
 
 ---
 
-### 7. What’s behind the record $1 trillion US holiday shopping spree?
+### 7. Libya’s eastern commander hands military command to son in succession move
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss)
+
+---
+
+### 8. What’s behind the $1 trillion US holiday shopping spree?
 
 **Source:** Al Jazeera
 
@@ -111,7 +123,7 @@ US spending surges 5 percent this holiday season despite persistent concerns abo
 
 ---
 
-### 8. The UN’s blue helmets: Who risks their lives to keep the peace?
+### 9. The UN’s blue helmets: Who risks their lives to keep the peace?
 
 **Source:** Al Jazeera
 
@@ -121,19 +133,6 @@ US spending surges 5 percent this holiday season despite persistent concerns abo
 The top ten contributors to UN peacekeeping missions are all countries from the Global South.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss)
-
----
-
-### 9. Jerusalem Daily: Palestinians mark a muted Christmas Eve
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Palestinians mark a muted Christmas Eve under occupation.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss)
 
 ---
 
