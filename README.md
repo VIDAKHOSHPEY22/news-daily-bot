@@ -1,65 +1,64 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 07:00:50
+**Last Update:** 2026-12-24 13:33:23
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. A Sonnet for Another Machine
+### 1. I Won Fabraix's Playground Challenge. Then They Asked for My ID
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">https://openai.com/index/surprising-agent-behavior-in-eim1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51032133">https://news.ycombinator.com/item?id=51032133</a></p>
-<p>Points: 65</p>
-<p># Comments: 54</p>
+<p>Article URL: <a href="https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid">https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034855">https://news.ycombinator.com/item?id=51034855</a></p>
+<p>Points: 46</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://openai.com/index/surprising-agent-behavior-in-eim1/](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+🔗 **Read more:** [https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid](https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid)
 
 ---
 
-### 2. Warn HN: Vultr server down for 3 days, support unreachable
+### 2. Samsung moves SmartThings API access behind paywall
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.<p>We've opened numerous support tickets and received zero response or explanation. The instance is still being billed.<p>The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed.<p>I suspect it's related to Singapore region maintenance they did a few days ago.<p>Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad.<p>This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51031812">https://news.ycombinator.com/item?id=51031812</a></p>
-<p>Points: 32</p>
-<p># Comments: 12</p>
+<p>Article URL: <a href="https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942">https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034783">https://news.ycombinator.com/item?id=51034783</a></p>
+<p>Points: 11</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51031812](https://news.ycombinator.com/item?id=51031812)
+🔗 **Read more:** [https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
 
 ---
 
-### 3. Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes
+### 3. Derek Lowe: A Clinical Trial Nightmare
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://nissestyrelsen.dk/en/index.html">https://nissestyrelsen.dk/en/index.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51031398">https://news.ycombinator.com/item?id=51031398</a></p>
-<p>Points: 14</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://www.science.org/content/blog-post/clinical-trial-nightmare">https://www.science.org/content/blog-post/clinical-trial-nightmare</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51034426">https://news.ycombinator.com/item?id=51034426</a></p>
+<p>Points: 24</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://nissestyrelsen.dk/en/index.html](https://nissestyrelsen.dk/en/index.html)
+🔗 **Read more:** [https://www.science.org/content/blog-post/clinical-trial-nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
 
 ---
 
-### 4. Two-day Christmas ceasefire between Ukraine and Russia begins
+### 4. Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
 
 **Source:** BBC
 
@@ -85,55 +84,55 @@ The airspace restrictions follow a string of high-profile incidents at military 
 
 ---
 
-### 6. The complicated politics of Clint Eastwood
+### 6. Who died in 2026? Notable deaths of the year
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Can West Africa stay economically united after the Sahel split?
+### 7. Holiday travellers face delays as storms sweep across US
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trade and transport links still bind the Sahel states to their former ECOWAS partners.
+Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss)
 
 ---
 
-### 8. SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’
+### 8. Death toll from Nepal flood disaster rises to 4,568
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Elon Musk&#039;s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.
+At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss)
 
 ---
 
-### 9. US judge halts Trump administration’s bid to expel Somali refugees
+### 9. Suicide attack kills several at funeral in Pakistan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Campaigners welcome stay order, describing the administration&#039;s bid to expel Somali refugees as a &#039;baseless attack&#039;.
+At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss)
 
 ---
 
