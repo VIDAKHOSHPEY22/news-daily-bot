@@ -1,145 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-24 21:07:42
+**Last Update:** 2026-12-24 22:30:11
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?
+### 1. NitroUI builds native iOS and Android apps with React and TypeScript
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision.<p>The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing.<p>Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it's likely that these high power machines will depreciate in value at a much slower rate.<p>The setup is capable of running  4-7 1M context Muse Spark Glimmer models concurrently, so comfortably powering a swarm of agents. It also has enough processing and memory for fine tuning experimentation with smaller models. I get that it's not frontier intelligence but the models its capable of running will only get more powerful over the 3 years.<p>So for $224.16 a month I get plenty of compute for open weight tokenmaxxing, enough power to fine tune some of the models to my own tasks, and at the end of 36 months I can spend ~$3000 more to own the hardware. Then I'm free to resell it if I want to further reduce my effective monthly costs. What am I missing? Please talk me out of getting this lease!</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51039208">https://news.ycombinator.com/item?id=51039208</a></p>
-<p>Points: 65</p>
-<p># Comments: 66</p>
+<p>Article URL: <a href="https://github.com/margelo/nitro-ui">https://github.com/margelo/nitro-ui</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51041036">https://news.ycombinator.com/item?id=51041036</a></p>
+<p>Points: 6</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51039208](https://news.ycombinator.com/item?id=51039208)
+🔗 **Read more:** [https://github.com/margelo/nitro-ui](https://github.com/margelo/nitro-ui)
 
 ---
 
-### 2. Merry Christmas!
+### 2. How A Solar Storm Early Warning System Will Alert Earth
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p><p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)
-  Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes'
-  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)
+<p>Article URL: <a href="https://spectrum.ieee.org/guarding-from-solar-storms">https://spectrum.ieee.org/guarding-from-solar-storms</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51040449">https://news.ycombinator.com/item?id=51040449</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-  w00: 000100  START/loop code             
-  w01: 011100  E5  eighth                  Jingle Bells
-  w02: 011100  E5  eighth                  
-  w03: 011101  E5  quarter                 
-  w04: 011100  E5  eighth                  
-  w05: 011100  E5  eighth                  
-  w06: 011101  E5  quarter                 
-  w07: 011100  E5  eighth                  
-  w08: 100100  G5  eighth                  
-  w09: 010100  C5  eighth                  
-  w10: 011000  D5  eighth                  
-  w11: 011110  E5  half                    
-  w12: 100000  F5  eighth                  
-  w13: 100000  F5  eighth                  
-  w14: 100000  F5  eighth                  
-  w15: 100001  F5  quarter                 
-  w16: 100000  F5  eighth                  
-  w17: 011100  E5  eighth                  
-  w18: 011101  E5  quarter                 
-  w19: 011100  E5  eighth                  
-  w20: 011000  D5  eighth                  
-  w21: 011001  D5  quarter                 
-  w22: 011100  E5  eighth                  
-  w23: 011001  D5  quarter                 
-  w24: 100110  G5  half                    
-
-  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town
-  w26: 001000  G4  eighth                  
-  w27: 011100  E5  eighth                  
-  w28: 100000  F5  eighth                  
-  w29: 100101  G5  quarter                 
-  w30: 001100  A4  eighth                  
-  w31: 001100  A4  eighth                  
-  w32: 100000  F5  eighth                  
-  w33: 100100  G5  eighth                  
-  w34: 101001  A5  quarter                 
-  w35: 010000  B4  eighth                  
-  w36: 010000  B4  eighth                  
-  w37: 100100  G5  eighth                  
-  w38: 101000  A5  eighth                  
-  w39: 101101  B5  quarter                 
-  w40: 110010  C6  half                    
-
-  w41: 010101  C5  quarter                 We Wish You a Merry Christmas
-  w42: 100000  F5  eighth                  
-  w43: 100000  F5  eighth                  
-  w44: 100100  G5  eighth                  
-  w45: 100000  F5  eighth                  
-  w46: 011100  E5  eighth                  
-  w47: 011001  D5  quarter                 
-  w48: 011001  D5  quarter                 
-  w49: 010101  C5  quarter                 
-  w50: 100000  F5  eighth                  
-  w51: 100000  F5  eighth                  
-  w52: 100100  G5  eighth                  
-  w53: 100000  F5  eighth                  
-  w54: 011100  E5  eighth                  
-  w55: 011101  E5  quarter                 
-  w56: 011101  E5  quarter                 
-  w57: 100100  G5  eighth                  
-  w58: 100100  G5  eighth                  
-  w59: 101000  A5  eighth                  
-  w60: 100100  G5  eighth                  
-  w61: 100000  F5  eighth                  
-  w62: 011110  E5  half                    
-  w63: 000100  START/loop code             (loop back)
-
-  Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N):
-    code  note     start    N    f_out  cents off
-  000010    G4 1001010   84   390.1      -8.4
-  000011    A4 0000101   74   442.8     +11.0
-  000100    B4 0100011   66   496.5      +9.1
-  000101    C5 0100100   63   520.1     -10.4
-  000110    D5 0110110   56   585.1      -6.5
-  000111    E5 1011010   50   655.4     -10.3
-  001000    F5 1111011   47   697.2      -3.1
-  001001    G5 0011011   42   780.2      -8.4
-  001010    A5 1011000   37   885.6     +11.0
-  001011    B5 0100101   33   993.0      +9.1
-  001100    C6 1101001   31  1057.0     +17.3</code></pre></p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51039205">https://news.ycombinator.com/item?id=51039205</a></p>
-<p>Points: 231</p>
-<p># Comments: 50</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51039205](https://news.ycombinator.com/item?id=51039205)
+🔗 **Read more:** [https://spectrum.ieee.org/guarding-from-solar-storms](https://spectrum.ieee.org/guarding-from-solar-storms)
 
 ---
 
-### 3. The Hackintosh Is Back
+### 3. The CIA Station in Mexico: The Last JFK Assassination Records Secrets
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51039008">https://news.ycombinator.com/item?id=51039008</a></p>
-<p>Points: 150</p>
-<p># Comments: 63</p>
+<p>Article URL: <a href="https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records">https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51040075">https://news.ycombinator.com/item?id=51040075</a></p>
+<p>Points: 58</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+🔗 **Read more:** [https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
 
 ---
 
@@ -169,55 +84,55 @@ Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears
 
 ---
 
-### 6. Drone restrictions introduced at over 150 UK defence sites
+### 6. Flu cases in hospital ease ahead of Christmas but numbers remain high
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
+Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Manchester United need ‘warriors’ in January transfer window: Pochettino
+### 7. Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.
+Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss)
 
 ---
 
-### 8. Dutch court orders Meta to halt sales of smart glasses over privacy fears
+### 8. Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Meta says it will appeal after court finds smart glasses enable covert filming.
+Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss](https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss)
 
 ---
 
-### 9. Can India challenge China’s manufacturing dominance?
+### 9. Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-India&#039;s trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.
+Sri Lanka stumble in pursuit of India&#039;s 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss](https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss)
 
 ---
 
