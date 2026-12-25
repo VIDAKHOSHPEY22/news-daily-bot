@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-25T10:04:55+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/wufang40615703/status/2136311263143874671\">https://twitter.com/wufang40615703/status/2136311263143874671</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51046440\">https://news.ycombinator.com/item?id=51046440</a></p>\n<p>Points: 86</p>\n<p># Comments: 16</p>",
+            "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+            "published": "Fri, 25 Dec 2026 05:34:38 +0000",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+            "description": "<p>Article URL: <a href=\"https://github.com/Ionavel/WPSplinter-askey\">https://github.com/Ionavel/WPSplinter-askey</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51045685\">https://news.ycombinator.com/item?id=51045685</a></p>\n<p>Points: 13</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/Ionavel/WPSplinter-askey",
+            "published": "Fri, 25 Dec 2026 03:09:24 +0000",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anacron was backdoored, what now",
+            "description": "<p>Article URL: <a href=\"https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/\">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51045657\">https://news.ycombinator.com/item?id=51045657</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
+            "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+            "published": "Fri, 25 Dec 2026 03:05:17 +0000",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+            "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 05:56:40 GMT",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
+            "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+            "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Royal Family to attend traditional service at Sandringham",
+            "description": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+            "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 01:59:32 GMT",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Moment building collapses in Egypt’s Assiut governorate",
+            "description": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 06:17:18 +0000",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+            "description": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
+            "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 05:55:39 +0000",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "A Ukrainian soldier prays for peace on Christmas",
+            "description": "A 37-year-old Ukrainian soldier with the callsign &quot;Loki&quot; says his greatest Christmas wish is for the war to end.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 05:47:58 +0000",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-25T10:04:55+03:30"
+        }
+    ]
+}

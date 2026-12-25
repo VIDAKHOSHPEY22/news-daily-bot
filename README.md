@@ -1,77 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 06:28:17
+**Last Update:** 2026-12-25 10:04:55
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Meta's legal exposure for spammy ads isn't going away quickly
+### 1. Opus had silently removed full protein sequences from our mutation SFT data
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm">https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51044928">https://news.ycombinator.com/item?id=51044928</a></p>
-<p>Points: 18</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://twitter.com/wufang40615703/status/2136311263143874671">https://twitter.com/wufang40615703/status/2136311263143874671</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046440">https://news.ycombinator.com/item?id=51046440</a></p>
+<p>Points: 86</p>
+<p># Comments: 16</p>
 
-🔗 **Read more:** [https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
+🔗 **Read more:** [https://twitter.com/wufang40615703/status/2136311263143874671](https://twitter.com/wufang40615703/status/2136311263143874671)
 
 ---
 
-### 2. Ombrine – a web browser written from scratch in Go
+### 2. Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/ombrine/ombrine">https://github.com/ombrine/ombrine</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043687">https://news.ycombinator.com/item?id=51043687</a></p>
-<p>Points: 61</p>
-<p># Comments: 45</p>
+<p>Article URL: <a href="https://github.com/Ionavel/WPSplinter-askey">https://github.com/Ionavel/WPSplinter-askey</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51045685">https://news.ycombinator.com/item?id=51045685</a></p>
+<p>Points: 13</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/ombrine/ombrine](https://github.com/ombrine/ombrine)
+🔗 **Read more:** [https://github.com/Ionavel/WPSplinter-askey](https://github.com/Ionavel/WPSplinter-askey)
 
 ---
 
-### 3. Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation
+### 3. Anacron was backdoored, what now
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/">https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043296">https://news.ycombinator.com/item?id=51043296</a></p>
-<p>Points: 184</p>
-<p># Comments: 50</p>
+<p>Article URL: <a href="https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/">https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51045657">https://news.ycombinator.com/item?id=51045657</a></p>
+<p>Points: 9</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
+🔗 **Read more:** [https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
 
 ---
 
-### 4. Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
+### 4. Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
+The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins
+### 5. 'We're on constant combat alert': Unease near front line as ceasefire begins
 
 **Source:** BBC
 
@@ -84,7 +84,7 @@ Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appea
 
 ---
 
-### 6. Royal Family to attend traditional Christmas service at Sandringham
+### 6. Royal Family to attend traditional service at Sandringham
 
 **Source:** BBC
 
@@ -97,42 +97,42 @@ The royals will greet crowds as they gather to attend the annual service at the 
 
 ---
 
-### 7. Crowds block city entrances amid threat of protest at Arab lawmaker’s home
+### 7. Moment building collapses in Egypt’s Assiut governorate
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi&#039;s home.
+A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss)
 
 ---
 
-### 8. ‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest
+### 8. Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.
+YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss)
 
 ---
 
-### 9. Can Libya overcome its divisions and build a unified army?
+### 9. A Ukrainian soldier prays for peace on Christmas
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Saddam Haftar&#039;s appointment raises new questions about Washington&#039;s push to unite the country&#039;s rival forces.
+A 37-year-old Ukrainian soldier with the callsign &quot;Loki&quot; says his greatest Christmas wish is for the war to end.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss)
 
 ---
 
