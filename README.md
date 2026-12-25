@@ -1,65 +1,91 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 18:26:37
+**Last Update:** 2026-12-25 21:05:59
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera, NASA
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Coinbase Hack – $80M+ Stolen
+### 1. I think I suffer from what I'd call AGI nihilism
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://crypto.news/coinbase-confirms-corporate-funds-theft/">https://crypto.news/coinbase-confirms-corporate-funds-theft/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51049880">https://news.ycombinator.com/item?id=51049880</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://twitter.com/nicbstme/status/2135928039590805633">https://twitter.com/nicbstme/status/2135928039590805633</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51051239">https://news.ycombinator.com/item?id=51051239</a></p>
+<p>Points: 16</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://crypto.news/coinbase-confirms-corporate-funds-theft/](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
+🔗 **Read more:** [https://twitter.com/nicbstme/status/2135928039590805633](https://twitter.com/nicbstme/status/2135928039590805633)
 
 ---
 
-### 2. Show HN: Swift Native – iOS and Android apps in Swift with hot reload
+### 2. Christmas HN Edition?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.<p>Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.</p>
+<p>I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.</p>
 <hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51049676">https://news.ycombinator.com/item?id=51049676</a></p>
-<p>Points: 11</p>
-<p># Comments: 4</p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050983">https://news.ycombinator.com/item?id=51050983</a></p>
+<p>Points: 34</p>
+<p># Comments: 14</p>
 
-🔗 **Read more:** [https://github.com/cl3m/swift-native](https://github.com/cl3m/swift-native)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51050983](https://news.ycombinator.com/item?id=51050983)
 
 ---
 
-### 3. What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4
+### 3. Inference Cooperative is AI under users' control
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://codewithrails.com/blog/ruby-4-1-whats-new/">https://codewithrails.com/blog/ruby-4-1-whats-new/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51049653">https://news.ycombinator.com/item?id=51049653</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://docs.inference.coop/">https://docs.inference.coop/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050669">https://news.ycombinator.com/item?id=51050669</a></p>
+<p>Points: 50</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://codewithrails.com/blog/ruby-4-1-whats-new/](https://codewithrails.com/blog/ruby-4-1-whats-new/)
+🔗 **Read more:** [https://docs.inference.coop/](https://docs.inference.coop/)
 
 ---
 
-### 4. Camilla misses traditional service at Sandringham due to flu
+### 4. Technology must never eclipse light of humanity, King says in Christmas broadcast
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Watch: The King's Christmas message in full
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Camilla misses traditional service at Sandringham due to flu
 
 **Source:** BBC
 
@@ -72,68 +98,42 @@ Buckingham Palace says Queen Camilla has been advised by doctors to prioritise r
 
 ---
 
-### 5. Watch: Royals attend Christmas Day church service without Queen Camilla
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Where is Santa: How a wrong phone call started a Christmas tradition
+### 7. Suspected AI hack compromises data of 860,000 travellers to South Korea
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.
+Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss)
 
 ---
 
-### 8. Russia says ceasefire holding as both sides report thousands of violations
+### 8. Europe’s far right says it is saving Christmas; but from whom?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.
+From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss)
 
 ---
 
-### 9. Christmas travel disrupted as storms, floods hit US: What’s the latest?
+### 9. Finland says it likely shot down an armed Russian cruise missile
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.
+Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss)
 
 ---
 

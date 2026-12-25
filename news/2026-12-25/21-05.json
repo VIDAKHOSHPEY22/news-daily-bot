@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-25T21:05:59+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I think I suffer from what I'd call AGI nihilism",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/nicbstme/status/2135928039590805633\">https://twitter.com/nicbstme/status/2135928039590805633</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051239\">https://news.ycombinator.com/item?id=51051239</a></p>\n<p>Points: 16</p>\n<p># Comments: 3</p>",
+            "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+            "published": "Fri, 25 Dec 2026 16:47:52 +0000",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Christmas HN Edition?",
+            "description": "<p>I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050983\">https://news.ycombinator.com/item?id=51050983</a></p>\n<p>Points: 34</p>\n<p># Comments: 14</p>",
+            "url": "https://news.ycombinator.com/item?id=51050983",
+            "published": "Fri, 25 Dec 2026 16:21:43 +0000",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Inference Cooperative is AI under users' control",
+            "description": "<p>Article URL: <a href=\"https://docs.inference.coop/\">https://docs.inference.coop/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050669\">https://news.ycombinator.com/item?id=51050669</a></p>\n<p>Points: 50</p>\n<p># Comments: 6</p>",
+            "url": "https://docs.inference.coop/",
+            "published": "Fri, 25 Dec 2026 15:49:54 +0000",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+            "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:33:54 GMT",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: The King's Christmas message in full",
+            "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+            "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:10:04 GMT",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Camilla misses traditional service at Sandringham due to flu",
+            "description": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+            "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 14:18:05 GMT",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+            "description": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+            "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 16:09:27 +0000",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Europe’s far right says it is saving Christmas; but from whom?",
+            "description": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+            "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 15:11:51 +0000",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Finland says it likely shot down an armed Russian cruise missile",
+            "description": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+            "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 15:10:00 +0000",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-25T21:05:59+03:30"
+        }
+    ]
+}
