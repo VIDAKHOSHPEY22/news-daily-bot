@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 03:08:03
+**Last Update:** 2026-12-25 06:28:17
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ombrine – a web browser written from scratch in Go
+### 1. Meta's legal exposure for spammy ads isn't going away quickly
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm">https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51044928">https://news.ycombinator.com/item?id=51044928</a></p>
+<p>Points: 18</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
+
+---
+
+### 2. Ombrine – a web browser written from scratch in Go
 
 **Source:** Hacker News
 
@@ -19,14 +35,14 @@
 **Description:**
 <p>Article URL: <a href="https://github.com/ombrine/ombrine">https://github.com/ombrine/ombrine</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043687">https://news.ycombinator.com/item?id=51043687</a></p>
-<p>Points: 12</p>
-<p># Comments: 13</p>
+<p>Points: 61</p>
+<p># Comments: 45</p>
 
 🔗 **Read more:** [https://github.com/ombrine/ombrine](https://github.com/ombrine/ombrine)
 
 ---
 
-### 2. Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation
+### 3. Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation
 
 **Source:** Hacker News
 
@@ -35,26 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/">https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043296">https://news.ycombinator.com/item?id=51043296</a></p>
-<p>Points: 55</p>
-<p># Comments: 5</p>
+<p>Points: 184</p>
+<p># Comments: 50</p>
 
 🔗 **Read more:** [https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
-
----
-
-### 3. A full 0-click AirDrop chain from a TLS bug
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://calif.io/research/airdrop">https://calif.io/research/airdrop</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043148">https://news.ycombinator.com/item?id=51043148</a></p>
-<p>Points: 60</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://calif.io/research/airdrop](https://calif.io/research/airdrop)
 
 ---
 
@@ -84,55 +84,55 @@ Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appea
 
 ---
 
-### 6. 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling
+### 6. Royal Family to attend traditional Christmas service at Sandringham
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.
+The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Libya’s eastern commander hands military command to son in succession move
+### 7. Crowds block city entrances amid threat of protest at Arab lawmaker’s home
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.
+Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi&#039;s home.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss)
 
 ---
 
-### 8. What’s behind the $1 trillion US holiday shopping spree?
+### 8. ‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.
+A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss)
 
 ---
 
-### 9. The UN’s blue helmets: Who risks their lives to keep the peace?
+### 9. Can Libya overcome its divisions and build a unified army?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The top ten contributors to UN peacekeeping missions are all countries from the Global South.
+Saddam Haftar&#039;s appointment raises new questions about Washington&#039;s push to unite the country&#039;s rival forces.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss)
 
 ---
 

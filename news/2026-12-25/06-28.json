@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-25T06:28:17+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+            "description": "<p>Article URL: <a href=\"https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm\">https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51044928\">https://news.ycombinator.com/item?id=51044928</a></p>\n<p>Points: 18</p>\n<p># Comments: 2</p>",
+            "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+            "published": "Fri, 25 Dec 2026 01:04:56 +0000",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ombrine – a web browser written from scratch in Go",
+            "description": "<p>Article URL: <a href=\"https://github.com/ombrine/ombrine\">https://github.com/ombrine/ombrine</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043687\">https://news.ycombinator.com/item?id=51043687</a></p>\n<p>Points: 61</p>\n<p># Comments: 45</p>",
+            "url": "https://github.com/ombrine/ombrine",
+            "published": "Thu, 24 Dec 2026 22:37:23 +0000",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+            "description": "<p>Article URL: <a href=\"https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/\">https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043296\">https://news.ycombinator.com/item?id=51043296</a></p>\n<p>Points: 184</p>\n<p># Comments: 50</p>",
+            "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+            "published": "Thu, 24 Dec 2026 21:58:46 +0000",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+            "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+            "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 17:14:35 GMT",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+            "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+            "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Royal Family to attend traditional Christmas service at Sandringham",
+            "description": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+            "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 01:59:32 GMT",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+            "description": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi&#039;s home.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 02:37:00 +0000",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+            "description": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 02:30:55 +0000",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Can Libya overcome its divisions and build a unified army?",
+            "description": "Saddam Haftar&#039;s appointment raises new questions about Washington&#039;s push to unite the country&#039;s rival forces.",
+            "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 02:30:16 +0000",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-25T06:28:17+03:30"
+        }
+    ]
+}
