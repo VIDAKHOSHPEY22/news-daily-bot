@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 21:05:59
+**Last Update:** 2026-12-26 00:12:47
 
 **Total News:** 12
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. I think I suffer from what I'd call AGI nihilism
+### 1. I Built a Ruby Compiler
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/nicbstme/status/2135928039590805633">https://twitter.com/nicbstme/status/2135928039590805633</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51051239">https://news.ycombinator.com/item?id=51051239</a></p>
-<p>Points: 16</p>
-<p># Comments: 3</p>
-
-🔗 **Read more:** [https://twitter.com/nicbstme/status/2135928039590805633](https://twitter.com/nicbstme/status/2135928039590805633)
-
----
-
-### 2. Christmas HN Edition?
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050983">https://news.ycombinator.com/item?id=51050983</a></p>
-<p>Points: 34</p>
-<p># Comments: 14</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51050983](https://news.ycombinator.com/item?id=51050983)
-
----
-
-### 3. Inference Cooperative is AI under users' control
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://docs.inference.coop/">https://docs.inference.coop/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51050669">https://news.ycombinator.com/item?id=51050669</a></p>
-<p>Points: 50</p>
+<p>Article URL: <a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053272">https://news.ycombinator.com/item?id=51053272</a></p>
+<p>Points: 13</p>
 <p># Comments: 6</p>
 
-🔗 **Read more:** [https://docs.inference.coop/](https://docs.inference.coop/)
+🔗 **Read more:** [https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+
+---
+
+### 2. Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://twitter.com/_sholtodouglas/status/2136543791209455758">https://twitter.com/_sholtodouglas/status/2136543791209455758</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053188">https://news.ycombinator.com/item?id=51053188</a></p>
+<p>Points: 36</p>
+<p># Comments: 13</p>
+
+🔗 **Read more:** [https://twitter.com/_sholtodouglas/status/2136543791209455758](https://twitter.com/_sholtodouglas/status/2136543791209455758)
+
+---
+
+### 3. Hy4.1 Flash
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">https://github.com/Tencent-Hunyuan/Hy4.1-flash</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053113">https://news.ycombinator.com/item?id=51053113</a></p>
+<p>Points: 10</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://github.com/Tencent-Hunyuan/Hy4.1-flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash)
 
 ---
 
@@ -85,55 +84,55 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 ---
 
-### 6. Camilla misses traditional service at Sandringham due to flu
+### 6. Strictly Come Dancing crowns its Christmas champions
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
+The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Suspected AI hack compromises data of 860,000 travellers to South Korea
+### 7. Ukrainians fear renewed attacks as Christmas ceasefire ends
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.
+Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss)
 
 ---
 
-### 8. Europe’s far right says it is saving Christmas; but from whom?
+### 8. As Trump again threatens Iran, what are the war’s prospects in 2027?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.
+A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.
 
-🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss](https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss)
 
 ---
 
-### 9. Finland says it likely shot down an armed Russian cruise missile
+### 9. Pakistan shuts Al Jazeera bureau in Islamabad
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.
+CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss)
 
 ---
 

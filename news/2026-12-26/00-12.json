@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T00:12:47+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I Built a Ruby Compiler",
+            "description": "<p>Article URL: <a href=\"https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053272\">https://news.ycombinator.com/item?id=51053272</a></p>\n<p>Points: 13</p>\n<p># Comments: 6</p>",
+            "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+            "published": "Fri, 25 Dec 2026 20:05:39 +0000",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\">https://twitter.com/_sholtodouglas/status/2136543791209455758</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053188\">https://news.ycombinator.com/item?id=51053188</a></p>\n<p>Points: 36</p>\n<p># Comments: 13</p>",
+            "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+            "published": "Fri, 25 Dec 2026 19:58:31 +0000",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Hy4.1 Flash",
+            "description": "<p>Article URL: <a href=\"https://github.com/Tencent-Hunyuan/Hy4.1-flash\">https://github.com/Tencent-Hunyuan/Hy4.1-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053113\">https://news.ycombinator.com/item?id=51053113</a></p>\n<p>Points: 10</p>\n<p># Comments: 1</p>",
+            "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+            "published": "Fri, 25 Dec 2026 19:50:33 +0000",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+            "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:33:54 GMT",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: The King's Christmas message in full",
+            "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+            "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:10:04 GMT",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Strictly Come Dancing crowns its Christmas champions",
+            "description": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+            "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 18:38:38 GMT",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+            "description": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 20:18:38 +0000",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+            "description": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+            "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 20:12:52 +0000",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+            "description": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 19:45:43 +0000",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T00:12:47+03:30"
+        }
+    ]
+}
