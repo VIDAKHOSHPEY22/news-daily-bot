@@ -1,60 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 00:12:47
+**Last Update:** 2026-12-26 02:12:30
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** NASA, Al Jazeera, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. I Built a Ruby Compiler
+### 1. Show HN: Zr – Ruby compiler written in Ruby
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053272">https://news.ycombinator.com/item?id=51053272</a></p>
-<p>Points: 13</p>
-<p># Comments: 6</p>
+<p>In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.<p>Merry Christmas!</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054032">https://news.ycombinator.com/item?id=51054032</a></p>
+<p>Points: 5</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
+🔗 **Read more:** [https://github.com/ryanseys/zr](https://github.com/ryanseys/zr)
 
 ---
 
-### 2. Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails
+### 2. /visualize (open-source skill to visualize anything)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/_sholtodouglas/status/2136543791209455758">https://twitter.com/_sholtodouglas/status/2136543791209455758</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053188">https://news.ycombinator.com/item?id=51053188</a></p>
-<p>Points: 36</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://aaryan1524.github.io/Visualize/">https://aaryan1524.github.io/Visualize/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053961">https://news.ycombinator.com/item?id=51053961</a></p>
+<p>Points: 37</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://twitter.com/_sholtodouglas/status/2136543791209455758](https://twitter.com/_sholtodouglas/status/2136543791209455758)
+🔗 **Read more:** [https://aaryan1524.github.io/Visualize/](https://aaryan1524.github.io/Visualize/)
 
 ---
 
-### 3. Hy4.1 Flash
+### 3. Recreation of the EIM-1 wedding alignment incident
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">https://github.com/Tencent-Hunyuan/Hy4.1-flash</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053113">https://news.ycombinator.com/item?id=51053113</a></p>
-<p>Points: 10</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://heartofthelake.art/">https://heartofthelake.art/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053701">https://news.ycombinator.com/item?id=51053701</a></p>
+<p>Points: 14</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://github.com/Tencent-Hunyuan/Hy4.1-flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash)
+🔗 **Read more:** [https://heartofthelake.art/](https://heartofthelake.art/)
 
 ---
 
@@ -84,55 +85,55 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 ---
 
-### 6. Strictly Come Dancing crowns its Christmas champions
+### 6. Christmas truce between Russia and Ukraine ends with no reports of major strikes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
+The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Ukrainians fear renewed attacks as Christmas ceasefire ends
+### 7. Iran threatens US AI infrastructure if war resumes. What is at stake?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.
+Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss)
 
 ---
 
-### 8. As Trump again threatens Iran, what are the war’s prospects in 2027?
+### 8. Analyst criticises closure of Al Jazeera in Pakistan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.
+Analyst criticises closure of Al Jazeera in Pakistan
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss)
 
 ---
 
-### 9. Pakistan shuts Al Jazeera bureau in Islamabad
+### 9. UK homeless remain on streets despite PM’s festive pledge
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.
+People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss)
 
 ---
 

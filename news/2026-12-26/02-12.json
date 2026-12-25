@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T02:12:30+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Zr – Ruby compiler written in Ruby",
+            "description": "<p>In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.<p>Merry Christmas!</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51054032\">https://news.ycombinator.com/item?id=51054032</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/ryanseys/zr",
+            "published": "Fri, 25 Dec 2026 21:17:37 +0000",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "/visualize (open-source skill to visualize anything)",
+            "description": "<p>Article URL: <a href=\"https://aaryan1524.github.io/Visualize/\">https://aaryan1524.github.io/Visualize/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053961\">https://news.ycombinator.com/item?id=51053961</a></p>\n<p>Points: 37</p>\n<p># Comments: 8</p>",
+            "url": "https://aaryan1524.github.io/Visualize/",
+            "published": "Fri, 25 Dec 2026 21:11:10 +0000",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Recreation of the EIM-1 wedding alignment incident",
+            "description": "<p>Article URL: <a href=\"https://heartofthelake.art/\">https://heartofthelake.art/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053701\">https://news.ycombinator.com/item?id=51053701</a></p>\n<p>Points: 14</p>\n<p># Comments: 9</p>",
+            "url": "https://heartofthelake.art/",
+            "published": "Fri, 25 Dec 2026 20:44:57 +0000",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+            "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:33:54 GMT",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: The King's Christmas message in full",
+            "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+            "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:10:04 GMT",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+            "description": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 22:23:34 GMT",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+            "description": "Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+            "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 22:13:39 +0000",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+            "description": "Analyst criticises closure of Al Jazeera in Pakistan",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 21:58:09 +0000",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK homeless remain on streets despite PM’s festive pledge",
+            "description": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 20:56:10 +0000",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T02:12:30+03:30"
+        }
+    ]
+}
