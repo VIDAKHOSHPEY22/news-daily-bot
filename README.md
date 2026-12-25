@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-25 13:45:22
+**Last Update:** 2026-12-25 18:26:37
 
 **Total News:** 12
 
@@ -10,81 +10,56 @@
 
 ## 📰 Latest News
 
-### 1. CollectWise (YC F24) Is Hiring
+### 1. Coinbase Hack – $80M+ Stolen
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure">https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046929">https://news.ycombinator.com/item?id=51046929</a></p>
-<p>Points: 0</p>
+<p>Article URL: <a href="https://crypto.news/coinbase-confirms-corporate-funds-theft/">https://crypto.news/coinbase-confirms-corporate-funds-theft/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51049880">https://news.ycombinator.com/item?id=51049880</a></p>
+<p>Points: 4</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
+🔗 **Read more:** [https://crypto.news/coinbase-confirms-corporate-funds-theft/](https://crypto.news/coinbase-confirms-corporate-funds-theft/)
 
 ---
 
-### 2. Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux
+### 2. Show HN: Swift Native – iOS and Android apps in Swift with hot reload
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://regolith-desktop.com/">https://regolith-desktop.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046821">https://news.ycombinator.com/item?id=51046821</a></p>
-<p>Points: 36</p>
-<p># Comments: 8</p>
+<p>Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.<p>Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51049676">https://news.ycombinator.com/item?id=51049676</a></p>
+<p>Points: 11</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://regolith-desktop.com/](https://regolith-desktop.com/)
+🔗 **Read more:** [https://github.com/cl3m/swift-native](https://github.com/cl3m/swift-native)
 
 ---
 
-### 3. Evenlab, a new color space
+### 3. What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://meetevenlab.vercel.app/">https://meetevenlab.vercel.app/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046539">https://news.ycombinator.com/item?id=51046539</a></p>
-<p>Points: 47</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://codewithrails.com/blog/ruby-4-1-whats-new/">https://codewithrails.com/blog/ruby-4-1-whats-new/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51049653">https://news.ycombinator.com/item?id=51049653</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://meetevenlab.vercel.app/](https://meetevenlab.vercel.app/)
-
----
-
-### 4. Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://codewithrails.com/blog/ruby-4-1-whats-new/](https://codewithrails.com/blog/ruby-4-1-whats-new/)
 
 ---
 
-### 5. 'We're on constant combat alert': Unease near front line as ceasefire begins
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Camilla to miss traditional service at Sandringham due to flu
+### 4. Camilla misses traditional service at Sandringham due to flu
 
 **Source:** BBC
 
@@ -97,42 +72,68 @@ Buckingham Palace says Queen Camilla has been advised by doctors to prioritise r
 
 ---
 
-### 7. The language of Jesus, on the lips of Syria’s children
+### 5. Watch: Royals attend Christmas Day church service without Queen Camilla
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-In Syria&#039;s mountains, Christians and Muslims are striving to keep their shared language alive.
+Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss](https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Syrians celebrate Christmas amid instability
+### 6. Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability
+Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 9. Trump set to sign bill seeking AI chip curbs on China: What we know
+### 7. Where is Santa: How a wrong phone call started a Christmas tradition
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.
+A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss)
+
+---
+
+### 8. Russia says ceasefire holding as both sides report thousands of violations
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss)
+
+---
+
+### 9. Christmas travel disrupted as storms, floods hit US: What’s the latest?
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss)
 
 ---
 

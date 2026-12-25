@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-25T18:26:37+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Coinbase Hack – $80M+ Stolen",
+            "description": "<p>Article URL: <a href=\"https://crypto.news/coinbase-confirms-corporate-funds-theft/\">https://crypto.news/coinbase-confirms-corporate-funds-theft/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51049880\">https://news.ycombinator.com/item?id=51049880</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+            "published": "Fri, 25 Dec 2026 14:24:43 +0000",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+            "description": "<p>Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload.<p>Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51049676\">https://news.ycombinator.com/item?id=51049676</a></p>\n<p>Points: 11</p>\n<p># Comments: 4</p>",
+            "url": "https://github.com/cl3m/swift-native",
+            "published": "Fri, 25 Dec 2026 14:02:29 +0000",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+            "description": "<p>Article URL: <a href=\"https://codewithrails.com/blog/ruby-4-1-whats-new/\">https://codewithrails.com/blog/ruby-4-1-whats-new/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51049653\">https://news.ycombinator.com/item?id=51049653</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+            "published": "Fri, 25 Dec 2026 14:00:12 +0000",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Camilla misses traditional service at Sandringham due to flu",
+            "description": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+            "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 14:18:05 GMT",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Royals attend Christmas Day church service without Queen Camilla",
+            "description": "Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.",
+            "url": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 12:35:46 GMT",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+            "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+            "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 13:03:48 GMT",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+            "description": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 14:15:09 +0000",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russia says ceasefire holding as both sides report thousands of violations",
+            "description": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+            "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 13:23:27 +0000",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+            "description": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+            "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+            "published": "Fri, 25 Dec 2026 12:38:55 +0000",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-25T18:26:37+03:30"
+        }
+    ]
+}
