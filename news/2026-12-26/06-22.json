@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T06:22:08+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+            "description": "<p>Article URL: <a href=\"https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6\">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51056347\">https://news.ycombinator.com/item?id=51056347</a></p>\n<p>Points: 19</p>\n<p># Comments: 16</p>",
+            "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+            "published": "Sat, 26 Dec 2026 01:55:21 +0000",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+            "description": "<p>Article URL: <a href=\"https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\">https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51055742\">https://news.ycombinator.com/item?id=51055742</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+            "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+            "published": "Sat, 26 Dec 2026 00:39:14 +0000",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Dolphin Progress Release 2612",
+            "description": "<p>Article URL: <a href=\"https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\">https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51055724\">https://news.ycombinator.com/item?id=51055724</a></p>\n<p>Points: 46</p>\n<p># Comments: 9</p>",
+            "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+            "published": "Sat, 26 Dec 2026 00:37:41 +0000",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+            "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 02:03:46 GMT",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+            "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:33:54 GMT",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Harry Potter fans and critics give their verdicts on new TV show",
+            "description": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+            "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 17:42:42 GMT",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+            "description": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 01:27:27 +0000",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli military officer tells class to shoot four-year-old children",
+            "description": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 01:08:32 +0000",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iranians mark Christmas amid war and economic hardship",
+            "description": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 01:01:03 +0000",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T06:22:08+03:30"
+        }
+    ]
+}

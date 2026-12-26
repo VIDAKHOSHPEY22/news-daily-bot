@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 04:55:19
+**Last Update:** 2026-12-26 06:22:08
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** BBC, Hacker News, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Bash is the only tool a coding agent needs
+### 1. Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://ytimesy.com/blog/bash-only">https://ytimesy.com/blog/bash-only</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055600">https://news.ycombinator.com/item?id=51055600</a></p>
-<p>Points: 9</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056347">https://news.ycombinator.com/item?id=51056347</a></p>
+<p>Points: 19</p>
+<p># Comments: 16</p>
 
-🔗 **Read more:** [https://ytimesy.com/blog/bash-only](https://ytimesy.com/blog/bash-only)
+🔗 **Read more:** [https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
 
 ---
 
-### 2. Evil Attractor States in LLMs
+### 2. Thin NbP wires outperform copper in computer chips – ASM International
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054983">https://news.ycombinator.com/item?id=51054983</a></p>
-<p>Points: 22</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/">https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055742">https://news.ycombinator.com/item?id=51055742</a></p>
+<p>Points: 8</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
+🔗 **Read more:** [https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
 
 ---
 
-### 3. 150 Years of the Telephone
+### 3. Dolphin Progress Release 2612
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://spectrum.ieee.org/ieee-150-years-telephone">https://spectrum.ieee.org/ieee-150-years-telephone</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054657">https://news.ycombinator.com/item?id=51054657</a></p>
-<p>Points: 43</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/">https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055724">https://news.ycombinator.com/item?id=51055724</a></p>
+<p>Points: 46</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://spectrum.ieee.org/ieee-150-years-telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
+🔗 **Read more:** [https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
 
 ---
 
@@ -84,20 +84,46 @@ This year's traditional Christmas message had a personal feel to it having been 
 
 ---
 
-### 6. Watch: The King's Christmas message in full
+### 6. Harry Potter fans and critics give their verdicts on new TV show
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.
+After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Iranians mark Christmas amid war and economic hardship
+### 7. Russian missile attack hits Kyiv after Christmas truce ends, says mayor
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.
+
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss)
+
+---
+
+### 8. Israeli military officer tells class to shoot four-year-old children
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss)
+
+---
+
+### 9. Iranians mark Christmas amid war and economic hardship
 
 **Source:** Al Jazeera
 
@@ -107,32 +133,6 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss)
-
----
-
-### 8. Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss)
-
----
-
-### 9. King Charles warns of technology’s potential for harm in Christmas message
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech
-
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss)
 
 ---
 
