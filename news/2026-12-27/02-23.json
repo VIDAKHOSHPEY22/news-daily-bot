@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T02:23:09+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Reflections on Gandhi (1949)",
+            "description": "<p>Article URL: <a href=\"https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/\">https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51067022\">https://news.ycombinator.com/item?id=51067022</a></p>\n<p>Points: 11</p>\n<p># Comments: 0</p>",
+            "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+            "published": "Sat, 26 Dec 2026 21:38:21 +0000",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+            "description": "<p>Article URL: <a href=\"https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b\">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066798\">https://news.ycombinator.com/item?id=51066798</a></p>\n<p>Points: 66</p>\n<p># Comments: 13</p>",
+            "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+            "published": "Sat, 26 Dec 2026 21:18:28 +0000",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Embrace the suck",
+            "description": "<p>Article URL: <a href=\"https://arslan.io/2026/12/25/embrace-the-suck/\">https://arslan.io/2026/12/25/embrace-the-suck/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066780\">https://news.ycombinator.com/item?id=51066780</a></p>\n<p>Points: 40</p>\n<p># Comments: 28</p>",
+            "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
+            "published": "Sat, 26 Dec 2026 21:16:53 +0000",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 21:38:10 GMT",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Who are Manchester United’s top five January transfer window targets?",
+            "description": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
+            "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 22:19:57 +0000",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Halal butchery in France faces online Islamophobic attacks",
+            "description": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 21:44:53 +0000",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+            "description": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 21:37:24 +0000",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T02:23:09+03:30"
+        }
+    ]
+}

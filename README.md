@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 00:14:32
+**Last Update:** 2026-12-27 02:23:09
 
 **Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News, NASA
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Proxmox VE flaw lets container console users run commands as root on the host
+### 1. Reflections on Gandhi (1949)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063954">https://news.ycombinator.com/item?id=51063954</a></p>
-<p>Points: 88</p>
-<p># Comments: 21</p>
+<p>Article URL: <a href="https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/">https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067022">https://news.ycombinator.com/item?id=51067022</a></p>
+<p>Points: 11</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
+🔗 **Read more:** [https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
 
 ---
 
-### 2. Ask HN: How are you hoping to build a business in the AI era?
+### 2. Just 56 neurons drive buffer overflow detection in Qwen3-32B
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063812">https://news.ycombinator.com/item?id=51063812</a></p>
-<p>Points: 92</p>
-<p># Comments: 86</p>
+<p>Article URL: <a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066798">https://news.ycombinator.com/item?id=51066798</a></p>
+<p>Points: 66</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51063812](https://news.ycombinator.com/item?id=51063812)
+🔗 **Read more:** [https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
 
 ---
 
-### 3. My blog does not have DNSSEC any more
+### 3. Embrace the suck
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.ralfj.de/blog/2026/12/22/dnssec.html">https://www.ralfj.de/blog/2026/12/22/dnssec.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063338">https://news.ycombinator.com/item?id=51063338</a></p>
-<p>Points: 42</p>
-<p># Comments: 18</p>
+<p>Article URL: <a href="https://arslan.io/2026/12/25/embrace-the-suck/">https://arslan.io/2026/12/25/embrace-the-suck/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066780">https://news.ycombinator.com/item?id=51066780</a></p>
+<p>Points: 40</p>
+<p># Comments: 28</p>
 
-🔗 **Read more:** [https://www.ralfj.de/blog/2026/12/22/dnssec.html](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
+🔗 **Read more:** [https://arslan.io/2026/12/25/embrace-the-suck/](https://arslan.io/2026/12/25/embrace-the-suck/)
 
 ---
 
@@ -85,55 +84,55 @@ Finland's defence minister said it took the "suspected territorial violation" se
 
 ---
 
-### 6. Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels
+### 6. Hezbollah's top military commander targeted in air strike, Israel says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
+It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Iraq on high alert after Kataib Hezbollah threatens US embassy
+### 7. Who are Manchester United’s top five January transfer window targets?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iraq on high alert after Kataib Hezbollah threatens US embassy
+Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss)
 
 ---
 
-### 8. Paraguay announces evacuation of town before anticipated El Nino flooding
+### 8. Halal butchery in France faces online Islamophobic attacks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.
+A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss)
 
 ---
 
-### 9. Can the US block China’s access to AI chips?
+### 9. Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump says he will sign a bill tightening export controls.
+Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss)
 
 ---
 
