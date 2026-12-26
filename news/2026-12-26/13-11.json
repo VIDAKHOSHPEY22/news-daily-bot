@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T13:11:07+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+            "description": "<p>Article URL: <a href=\"https://hardenedvault.com/articles/sonicboom-v0-2-0\">https://hardenedvault.com/articles/sonicboom-v0-2-0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51058253\">https://news.ycombinator.com/item?id=51058253</a></p>\n<p>Points: 30</p>\n<p># Comments: 0</p>",
+            "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+            "published": "Sat, 26 Dec 2026 07:02:46 +0000",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Happy Eyeballs v3 in Firefox",
+            "description": "<p>Article URL: <a href=\"https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00\">https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51058181\">https://news.ycombinator.com/item?id=51058181</a></p>\n<p>Points: 22</p>\n<p># Comments: 12</p>",
+            "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+            "published": "Sat, 26 Dec 2026 06:49:32 +0000",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Bookworm is a 3D PDF reader",
+            "description": "<p>Article URL: <a href=\"https://github.com/resarytrew/bookworm\">https://github.com/resarytrew/bookworm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51058093\">https://news.ycombinator.com/item?id=51058093</a></p>\n<p>Points: 16</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/resarytrew/bookworm",
+            "published": "Sat, 26 Dec 2026 06:32:15 +0000",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+            "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 09:35:19 GMT",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Unlicensed betting sponsors to be banned from Premier League",
+            "description": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 06:07:10 GMT",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Bruce Willis' wife calls for US dementia registry",
+            "description": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 21:01:04 GMT",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Chad says 56 soldiers killed in Boko Haram attack",
+            "description": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 09:08:28 +0000",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+            "description": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 08:46:41 +0000",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+            "description": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 07:55:15 +0000",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T13:11:07+03:30"
+        }
+    ]
+}

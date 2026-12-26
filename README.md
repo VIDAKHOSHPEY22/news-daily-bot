@@ -1,71 +1,71 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 10:57:01
+**Last Update:** 2026-12-26 13:11:07
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, Hacker News, BBC
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. You Are Not Google
+### 1. SonicBoom-v0.2.0, Vulkan and compacted SBoM
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://thiesen.dev/posts/you-are-not-google/">https://thiesen.dev/posts/you-are-not-google/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51057654">https://news.ycombinator.com/item?id=51057654</a></p>
-<p>Points: 32</p>
-<p># Comments: 5</p>
+<p>Article URL: <a href="https://hardenedvault.com/articles/sonicboom-v0-2-0">https://hardenedvault.com/articles/sonicboom-v0-2-0</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51058253">https://news.ycombinator.com/item?id=51058253</a></p>
+<p>Points: 30</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://thiesen.dev/posts/you-are-not-google/](https://thiesen.dev/posts/you-are-not-google/)
+🔗 **Read more:** [https://hardenedvault.com/articles/sonicboom-v0-2-0](https://hardenedvault.com/articles/sonicboom-v0-2-0)
 
 ---
 
-### 2. FTLC is a _fast_ C and C++ compiler
+### 2. Happy Eyeballs v3 in Firefox
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/rysana-os/ftlc">https://github.com/rysana-os/ftlc</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056627">https://news.ycombinator.com/item?id=51056627</a></p>
-<p>Points: 32</p>
-<p># Comments: 20</p>
+<p>Article URL: <a href="https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00">https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51058181">https://news.ycombinator.com/item?id=51058181</a></p>
+<p>Points: 22</p>
+<p># Comments: 12</p>
 
-🔗 **Read more:** [https://github.com/rysana-os/ftlc](https://github.com/rysana-os/ftlc)
+🔗 **Read more:** [https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)
 
 ---
 
-### 3. In-browser STM32 bare metal Arduino-like IDE
+### 3. Bookworm is a 3D PDF reader
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/">https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056331">https://news.ycombinator.com/item?id=51056331</a></p>
-<p>Points: 33</p>
-<p># Comments: 2</p>
+<p>Article URL: <a href="https://github.com/resarytrew/bookworm">https://github.com/resarytrew/bookworm</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51058093">https://news.ycombinator.com/item?id=51058093</a></p>
+<p>Points: 16</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
+🔗 **Read more:** [https://github.com/resarytrew/bookworm](https://github.com/resarytrew/bookworm)
 
 ---
 
-### 4. Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor
+### 4. Russia resumes strikes across Ukraine after ceasefire ends
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.
+One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
 
@@ -84,55 +84,55 @@ Gambling firms not licensed in the UK will be banned from sponsoring sports team
 
 ---
 
-### 6. Harry Potter fans and critics give their verdicts on new TV show
+### 6. Bruce Willis' wife calls for US dementia registry
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
+Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. What the Middle East needs in 2027
+### 7. Chad says 56 soldiers killed in Boko Haram attack
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The region needs states that protect their people, not governments that prioritise their own survival.
+The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss)
 
 ---
 
-### 8. Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history
+### 8. Dutch court bans sales of Meta smart glasses amid growing privacy concerns
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Wembanyama scores 41 of San Antonio&#039;s 93 points as the Jameses become first father and son to face off in NBA.
+Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss)
 
 ---
 
-### 9. Humiliation is a pillar of Zionism
+### 9. Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.
+Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss)
 
 ---
 
