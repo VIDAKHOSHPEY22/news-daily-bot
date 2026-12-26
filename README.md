@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 17:50:29
+**Last Update:** 2026-12-26 19:41:50
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, NASA, BBC
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. StarCraft 2 WannaCry Malware: Map Publishing Disabled
+### 1. Using Opus 5.6? Check your projects/skills with another provider immediately
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305">https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51060935">https://news.ycombinator.com/item?id=51060935</a></p>
-<p>Points: 7</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/">https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51062162">https://news.ycombinator.com/item?id=51062162</a></p>
+<p>Points: 20</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305](https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305)
+🔗 **Read more:** [https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
 
 ---
 
-### 2. Simpler, Faster, Alternative to Nix
+### 2. Superintelligence 1: 72.9M SOTA frontier reasoning language model
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://namios.dev/">https://namios.dev/#</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51060641">https://news.ycombinator.com/item?id=51060641</a></p>
-<p>Points: 41</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://github.com/CyberTofue/Superintelligence-1">https://github.com/CyberTofue/Superintelligence-1</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51062125">https://news.ycombinator.com/item?id=51062125</a></p>
+<p>Points: 35</p>
+<p># Comments: 16</p>
 
-🔗 **Read more:** [https://namios.dev/](https://namios.dev/)
+🔗 **Read more:** [https://github.com/CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1)
 
 ---
 
-### 3. Lost our home in Georgia to eminent domain for a data center
+### 3. Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/Ansleysgarden/status/2135831753877016946">https://twitter.com/Ansleysgarden/status/2135831753877016946</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51060623">https://news.ycombinator.com/item?id=51060623</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51062008">https://news.ycombinator.com/item?id=51062008</a></p>
+<p>Points: 46</p>
+<p># Comments: 17</p>
 
-🔗 **Read more:** [https://twitter.com/Ansleysgarden/status/2135831753877016946](https://twitter.com/Ansleysgarden/status/2135831753877016946)
+🔗 **Read more:** [https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
 
 ---
 
@@ -71,20 +71,7 @@ Levy, who killed two women and raped a third while on bail for other offences, w
 
 ---
 
-### 5. Russia resumes strikes across Ukraine after ceasefire ends
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Finland accuses Russia of new airspace violation, days after shooting down suspected missile
+### 5. Finland accuses Russia of new airspace violation, days after shooting down suspected missile
 
 **Source:** BBC
 
@@ -97,42 +84,55 @@ Finland's defence minister said it took the "suspected territorial violation" se
 
 ---
 
-### 7. South African fitness influencer Sbahle Mpisane found stabbed to death
+### 6. Heavy rain and strong winds to disrupt Boxing Day plans
 
-**Source:** Al Jazeera
+**Source:** BBC
 
 **Category:** world
 
 **Description:**
-South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.
+After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 8. Israeli attacks on Gaza kill at least four Palestinians, wound girl
+### 7. Al Jazeera responds to Pakistan’s closure of its Islamabad bureau
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.
+Al Jazeera responds to Pakistan’s closure of its Islamabad bureau
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss)
 
 ---
 
-### 9. What to expect as Serbia heads to key presidential election?
+### 8. At least 20 dead as Nigeria suffers second Christmas crush in two days
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.
+A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss)
+
+---
+
+### 9. Hezbollah supporters block Beirut airport road as protests resume
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss)
 
 ---
 
