@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T22:28:15+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+            "description": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 35</p>\n<p># Comments: 1</p>",
+            "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+            "published": "Sat, 26 Dec 2026 17:35:31 +0000",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+            "description": "<p>Article URL: <a href=\"https://surgehq.ai/blog/amazon-ergo-coding-benchmarks\">https://surgehq.ai/blog/amazon-ergo-coding-benchmarks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063915\">https://news.ycombinator.com/item?id=51063915</a></p>\n<p>Points: 16</p>\n<p># Comments: 0</p>",
+            "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+            "published": "Sat, 26 Dec 2026 17:32:50 +0000",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: How are you hoping build a business in the AI era?",
+            "description": "<p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063812\">https://news.ycombinator.com/item?id=51063812</a></p>\n<p>Points: 21</p>\n<p># Comments: 13</p>",
+            "url": "https://news.ycombinator.com/item?id=51063812",
+            "published": "Sat, 26 Dec 2026 17:23:59 +0000",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+            "description": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+            "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 16:34:51 GMT",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+            "description": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 17:54:47 +0000",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Peruvians fight on Christmas Day to settle disputes",
+            "description": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 17:24:30 +0000",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+            "description": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 17:05:04 +0000",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T22:28:15+03:30"
+        }
+    ]
+}

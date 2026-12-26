@@ -1,6 +1,6 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 19:41:50
+**Last Update:** 2026-12-26 22:28:15
 
 **Total News:** 12
 
@@ -10,51 +10,52 @@
 
 ## 📰 Latest News
 
-### 1. Using Opus 5.6? Check your projects/skills with another provider immediately
+### 1. Proxmox VE flaw lets container console users run commands as root on the host
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/">https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51062162">https://news.ycombinator.com/item?id=51062162</a></p>
-<p>Points: 20</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
-
----
-
-### 2. Superintelligence 1: 72.9M SOTA frontier reasoning language model
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/CyberTofue/Superintelligence-1">https://github.com/CyberTofue/Superintelligence-1</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51062125">https://news.ycombinator.com/item?id=51062125</a></p>
+<p>Article URL: <a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063954">https://news.ycombinator.com/item?id=51063954</a></p>
 <p>Points: 35</p>
-<p># Comments: 16</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://github.com/CyberTofue/Superintelligence-1](https://github.com/CyberTofue/Superintelligence-1)
+🔗 **Read more:** [https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
 
 ---
 
-### 3. Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna
+### 2. Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna">https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51062008">https://news.ycombinator.com/item?id=51062008</a></p>
-<p>Points: 46</p>
-<p># Comments: 17</p>
+<p>Article URL: <a href="https://surgehq.ai/blog/amazon-ergo-coding-benchmarks">https://surgehq.ai/blog/amazon-ergo-coding-benchmarks</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063915">https://news.ycombinator.com/item?id=51063915</a></p>
+<p>Points: 16</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
+🔗 **Read more:** [https://surgehq.ai/blog/amazon-ergo-coding-benchmarks](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks)
+
+---
+
+### 3. Ask HN: How are you hoping build a business in the AI era?
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063812">https://news.ycombinator.com/item?id=51063812</a></p>
+<p>Points: 21</p>
+<p># Comments: 13</p>
+
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51063812](https://news.ycombinator.com/item?id=51063812)
 
 ---
 
@@ -84,55 +85,55 @@ Finland's defence minister said it took the "suspected territorial violation" se
 
 ---
 
-### 6. Heavy rain and strong winds to disrupt Boxing Day plans
+### 6. Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains
+The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.
 
-🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Al Jazeera responds to Pakistan’s closure of its Islamabad bureau
+### 7. Missile debris kills two women in Riyadh as Yemen fighting intensifies
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera responds to Pakistan’s closure of its Islamabad bureau
+First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss)
 
 ---
 
-### 8. At least 20 dead as Nigeria suffers second Christmas crush in two days
+### 8. Peruvians fight on Christmas Day to settle disputes
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.
+Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss](https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss)
 
 ---
 
-### 9. Hezbollah supporters block Beirut airport road as protests resume
+### 9. Moment landslide crashes down an Indonesian hillside on Christmas Day
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.
+Moment landslide crashes down an Indonesian hillside on Christmas Day
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss)
 
 ---
 
