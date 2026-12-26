@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T00:14:32+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+            "description": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 88</p>\n<p># Comments: 21</p>",
+            "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+            "published": "Sat, 26 Dec 2026 17:35:31 +0000",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: How are you hoping to build a business in the AI era?",
+            "description": "<p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063812\">https://news.ycombinator.com/item?id=51063812</a></p>\n<p>Points: 92</p>\n<p># Comments: 86</p>",
+            "url": "https://news.ycombinator.com/item?id=51063812",
+            "published": "Sat, 26 Dec 2026 17:23:59 +0000",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "My blog does not have DNSSEC any more",
+            "description": "<p>Article URL: <a href=\"https://www.ralfj.de/blog/2026/12/22/dnssec.html\">https://www.ralfj.de/blog/2026/12/22/dnssec.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063338\">https://news.ycombinator.com/item?id=51063338</a></p>\n<p>Points: 42</p>\n<p># Comments: 18</p>",
+            "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+            "published": "Sat, 26 Dec 2026 16:48:44 +0000",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
+            "description": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+            "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 16:34:51 GMT",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+            "description": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 20:22:46 +0000",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+            "description": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 19:31:34 +0000",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Can the US block China’s access to AI chips?",
+            "description": "Trump says he will sign a bill tightening export controls.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 19:04:00 +0000",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T00:14:32+03:30"
+        }
+    ]
+}
