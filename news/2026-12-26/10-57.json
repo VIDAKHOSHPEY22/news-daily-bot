@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T10:57:01+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "You Are Not Google",
+            "description": "<p>Article URL: <a href=\"https://thiesen.dev/posts/you-are-not-google/\">https://thiesen.dev/posts/you-are-not-google/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51057654\">https://news.ycombinator.com/item?id=51057654</a></p>\n<p>Points: 32</p>\n<p># Comments: 5</p>",
+            "url": "https://thiesen.dev/posts/you-are-not-google/",
+            "published": "Sat, 26 Dec 2026 05:10:08 +0000",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "FTLC is a _fast_ C and C++ compiler",
+            "description": "<p>Article URL: <a href=\"https://github.com/rysana-os/ftlc\">https://github.com/rysana-os/ftlc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51056627\">https://news.ycombinator.com/item?id=51056627</a></p>\n<p>Points: 32</p>\n<p># Comments: 20</p>",
+            "url": "https://github.com/rysana-os/ftlc",
+            "published": "Sat, 26 Dec 2026 02:35:56 +0000",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "In-browser STM32 bare metal Arduino-like IDE",
+            "description": "<p>Article URL: <a href=\"https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\">https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51056331\">https://news.ycombinator.com/item?id=51056331</a></p>\n<p>Points: 33</p>\n<p># Comments: 2</p>",
+            "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+            "published": "Sat, 26 Dec 2026 01:53:14 +0000",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+            "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 04:59:12 GMT",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Unlicensed betting sponsors to be banned from Premier League",
+            "description": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+            "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 06:07:10 GMT",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Harry Potter fans and critics give their verdicts on new TV show",
+            "description": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+            "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 17:42:42 GMT",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What the Middle East needs in 2027",
+            "description": "The region needs states that protect their people, not governments that prioritise their own survival.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 07:06:49 +0000",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+            "description": "Wembanyama scores 41 of San Antonio&#039;s 93 points as the Jameses become first father and son to face off in NBA.",
+            "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 07:04:22 +0000",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Humiliation is a pillar of Zionism",
+            "description": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 07:00:34 +0000",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T10:57:01+03:30"
+        }
+    ]
+}
