@@ -1,65 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-26 02:12:30
+**Last Update:** 2026-12-26 04:55:19
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Zr – Ruby compiler written in Ruby
+### 1. Bash is the only tool a coding agent needs
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.<p>Merry Christmas!</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054032">https://news.ycombinator.com/item?id=51054032</a></p>
-<p>Points: 5</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://ytimesy.com/blog/bash-only">https://ytimesy.com/blog/bash-only</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055600">https://news.ycombinator.com/item?id=51055600</a></p>
+<p>Points: 9</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://github.com/ryanseys/zr](https://github.com/ryanseys/zr)
+🔗 **Read more:** [https://ytimesy.com/blog/bash-only](https://ytimesy.com/blog/bash-only)
 
 ---
 
-### 2. /visualize (open-source skill to visualize anything)
+### 2. Evil Attractor States in LLMs
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://aaryan1524.github.io/Visualize/">https://aaryan1524.github.io/Visualize/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053961">https://news.ycombinator.com/item?id=51053961</a></p>
-<p>Points: 37</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054983">https://news.ycombinator.com/item?id=51054983</a></p>
+<p>Points: 22</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://aaryan1524.github.io/Visualize/](https://aaryan1524.github.io/Visualize/)
+🔗 **Read more:** [https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
 
 ---
 
-### 3. Recreation of the EIM-1 wedding alignment incident
+### 3. 150 Years of the Telephone
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://heartofthelake.art/">https://heartofthelake.art/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053701">https://news.ycombinator.com/item?id=51053701</a></p>
-<p>Points: 14</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://spectrum.ieee.org/ieee-150-years-telephone">https://spectrum.ieee.org/ieee-150-years-telephone</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51054657">https://news.ycombinator.com/item?id=51054657</a></p>
+<p>Points: 43</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://heartofthelake.art/](https://heartofthelake.art/)
+🔗 **Read more:** [https://spectrum.ieee.org/ieee-150-years-telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
 
 ---
 
-### 4. Technology must never eclipse light of humanity, King says in Christmas broadcast
+### 4. Russia launches missile attack on Kyiv after Christmas ceasefire expires
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Technology must never eclipse light of humanity, King says in Christmas broadcast
 
 **Source:** BBC
 
@@ -72,7 +84,7 @@ This year's traditional Christmas message had a personal feel to it having been 
 
 ---
 
-### 5. Watch: The King's Christmas message in full
+### 6. Watch: The King's Christmas message in full
 
 **Source:** BBC
 
@@ -85,55 +97,42 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 ---
 
-### 6. Christmas truce between Russia and Ukraine ends with no reports of major strikes
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Iran threatens US AI infrastructure if war resumes. What is at stake?
+### 7. Iranians mark Christmas amid war and economic hardship
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran&#039;s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.
+Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss)
 
 ---
 
-### 8. Analyst criticises closure of Al Jazeera in Pakistan
+### 8. Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Analyst criticises closure of Al Jazeera in Pakistan
+Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss)
 
 ---
 
-### 9. UK homeless remain on streets despite PM’s festive pledge
+### 9. King Charles warns of technology’s potential for harm in Christmas message
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.
+Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss)
 
 ---
 

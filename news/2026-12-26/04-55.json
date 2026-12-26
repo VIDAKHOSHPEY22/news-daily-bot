@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T04:55:19+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Bash is the only tool a coding agent needs",
+            "description": "<p>Article URL: <a href=\"https://ytimesy.com/blog/bash-only\">https://ytimesy.com/blog/bash-only</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51055600\">https://news.ycombinator.com/item?id=51055600</a></p>\n<p>Points: 9</p>\n<p># Comments: 5</p>",
+            "url": "https://ytimesy.com/blog/bash-only",
+            "published": "Sat, 26 Dec 2026 00:25:10 +0000",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Evil Attractor States in LLMs",
+            "description": "<p>Article URL: <a href=\"https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51054983\">https://news.ycombinator.com/item?id=51054983</a></p>\n<p>Points: 22</p>\n<p># Comments: 3</p>",
+            "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+            "published": "Fri, 25 Dec 2026 23:17:07 +0000",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "150 Years of the Telephone",
+            "description": "<p>Article URL: <a href=\"https://spectrum.ieee.org/ieee-150-years-telephone\">https://spectrum.ieee.org/ieee-150-years-telephone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51054657\">https://news.ycombinator.com/item?id=51054657</a></p>\n<p>Points: 43</p>\n<p># Comments: 11</p>",
+            "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+            "published": "Fri, 25 Dec 2026 22:34:07 +0000",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+            "description": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 01:15:47 GMT",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+            "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+            "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:33:54 GMT",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: The King's Christmas message in full",
+            "description": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+            "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 25 Dec 2026 15:10:04 GMT",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iranians mark Christmas amid war and economic hardship",
+            "description": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 01:01:03 +0000",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+            "description": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 00:28:49 +0000",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "King Charles warns of technology’s potential for harm in Christmas message",
+            "description": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 00:19:26 +0000",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T04:55:19+03:30"
+        }
+    ]
+}
