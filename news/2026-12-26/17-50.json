@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-26T17:50:29+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+            "description": "<p>Article URL: <a href=\"https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305\">https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51060935\">https://news.ycombinator.com/item?id=51060935</a></p>\n<p>Points: 7</p>\n<p># Comments: 1</p>",
+            "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+            "published": "Sat, 26 Dec 2026 13:43:39 +0000",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Simpler, Faster, Alternative to Nix",
+            "description": "<p>Article URL: <a href=\"https://namios.dev/\">https://namios.dev/#</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51060641\">https://news.ycombinator.com/item?id=51060641</a></p>\n<p>Points: 41</p>\n<p># Comments: 3</p>",
+            "url": "https://namios.dev/",
+            "published": "Sat, 26 Dec 2026 13:08:10 +0000",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Lost our home in Georgia to eminent domain for a data center",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/Ansleysgarden/status/2135831753877016946\">https://twitter.com/Ansleysgarden/status/2135831753877016946</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51060623\">https://news.ycombinator.com/item?id=51060623</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+            "published": "Sat, 26 Dec 2026 13:05:59 +0000",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+            "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:50:26 GMT",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+            "description": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 13:42:22 +0000",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+            "description": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 13:13:59 +0000",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What to expect as Serbia heads to key presidential election?",
+            "description": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
+            "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+            "published": "Sat, 26 Dec 2026 13:00:57 +0000",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-26T17:50:29+03:30"
+        }
+    ]
+}
