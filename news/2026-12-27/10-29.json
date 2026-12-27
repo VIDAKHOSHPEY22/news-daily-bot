@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T10:29:27+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Europe builds world-class EVs – but will Americans pay the price?",
+            "description": "<p>Article URL: <a href=\"https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs\">https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070619\">https://news.ycombinator.com/item?id=51070619</a></p>\n<p>Points: 26</p>\n<p># Comments: 20</p>",
+            "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+            "published": "Sun, 27 Dec 2026 05:12:31 +0000",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+            "description": "<p>Article URL: <a href=\"https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html\">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070459\">https://news.ycombinator.com/item?id=51070459</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+            "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+            "published": "Sun, 27 Dec 2026 04:46:00 +0000",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+            "description": "<p>Article URL: <a href=\"https://tianxingwu.github.io/pages/WorldFlow/\">https://tianxingwu.github.io/pages/WorldFlow/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070392\">https://news.ycombinator.com/item?id=51070392</a></p>\n<p>Points: 30</p>\n<p># Comments: 2</p>",
+            "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+            "published": "Sun, 27 Dec 2026 04:36:46 +0000",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "England faces more water restrictions this summer unless heavy rain falls",
+            "description": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 05:08:33 GMT",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hezbollah's top military commander killed in Israeli air strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 06:48:17 GMT",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+            "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 00:40:13 GMT",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+            "description": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 06:03:04 +0000",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+            "description": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 05:06:12 +0000",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel releases footage of deadly airstrike in southern Syria",
+            "description": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 04:11:01 +0000",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T10:29:27+03:30"
+        }
+    ]
+}
