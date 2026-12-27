@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-28T01:00:09+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The smallest MNIST classifier (95% in 154 bytes, weights included)",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/MilesCranmer/status/2137236204248764563\">https://twitter.com/MilesCranmer/status/2137236204248764563</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51077889\">https://news.ycombinator.com/item?id=51077889</a></p>\n<p>Points: 14</p>\n<p># Comments: 1</p>",
+            "url": "https://twitter.com/MilesCranmer/status/2137236204248764563",
+            "published": "Sun, 27 Dec 2026 20:32:02 +0000",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The anime girl blocking bots from websites",
+            "description": "<p>Article URL: <a href=\"https://www.keyspace.blog/p/the-anime-girl-protecting-websites\">https://www.keyspace.blog/p/the-anime-girl-protecting-websites</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51077295\">https://news.ycombinator.com/item?id=51077295</a></p>\n<p>Points: 50</p>\n<p># Comments: 59</p>",
+            "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+            "published": "Sun, 27 Dec 2026 19:34:00 +0000",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AI debt insurance cost surges to record level",
+            "description": "<p>Article URL: <a href=\"https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51077249\">https://news.ycombinator.com/item?id=51077249</a></p>\n<p>Points: 74</p>\n<p># Comments: 22</p>",
+            "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+            "published": "Sun, 27 Dec 2026 19:28:49 +0000",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 17:51:10 GMT",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+            "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 19:16:26 GMT",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+            "description": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+            "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 19:07:14 GMT",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Serbia’s student-backed Saicic projected to win presidential election",
+            "description": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 20:50:19 +0000",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+            "description": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 20:45:19 +0000",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+            "description": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 20:37:26 +0000",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-28T01:00:09+03:30"
+        }
+    ]
+}
