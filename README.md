@@ -1,64 +1,65 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 20:57:00
+**Last Update:** 2026-12-27 23:04:23
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, Hacker News, Al Jazeera
+**Sources:** Hacker News, BBC, NASA, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Model_Citizens: 40th Chaos Communication Congress
+### 1. New stool test detects 90% of colorectal cancer cases
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://events.ccc.de/congress/2026/infos/startpage.html">https://events.ccc.de/congress/2026/infos/startpage.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51074580">https://news.ycombinator.com/item?id=51074580</a></p>
-<p>Points: 56</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://www.sciencedaily.com/releases/2026/12/261220230524.htm">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51076855">https://news.ycombinator.com/item?id=51076855</a></p>
+<p>Points: 15</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://events.ccc.de/congress/2026/infos/startpage.html](https://events.ccc.de/congress/2026/infos/startpage.html)
+🔗 **Read more:** [https://www.sciencedaily.com/releases/2026/12/261220230524.htm](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
 
 ---
 
-### 2. Pulling Up the Ladder, Locking Down the Future
+### 2. Tell HN: Dot refuses to run sudo, lies about reason
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51074546">https://news.ycombinator.com/item?id=51074546</a></p>
-<p>Points: 30</p>
-<p># Comments: 9</p>
+<p>Has anyone else run into this issue?<p>Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines.<p>It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it.<p>Mighty annoying to be served Claude when I'm trying to use OpenAI models.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51076681">https://news.ycombinator.com/item?id=51076681</a></p>
+<p>Points: 15</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51076681](https://news.ycombinator.com/item?id=51076681)
 
 ---
 
-### 3. Dedicated Cryptanalysis Safeguards for Gemini
+### 3. Windows 3.1 source code leaked
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51074534">https://news.ycombinator.com/item?id=51074534</a></p>
-<p>Points: 94</p>
-<p># Comments: 116</p>
+<p>Article URL: <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51075782">https://news.ycombinator.com/item?id=51075782</a></p>
+<p>Points: 36</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+🔗 **Read more:** [https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
 
 ---
 
-### 4. Funeral taking place for Hezbollah commander killed in Israeli strike
+### 4. Funeral held for Hezbollah commander killed in Israeli strike
 
 **Source:** BBC
 
@@ -84,55 +85,94 @@ Rail authorities have warned of "severe disruption" on popular routes in norther
 
 ---
 
-### 6. Record Himalayan snow and rain raises threat of avalanches and landslides
+### 6. Two police motorcyclists seriously injured in M40 crash
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.
+Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’
+### 7. Sudan declares Ethiopia an aggressor state over alleged attacks
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.
+Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss](https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss)
 
 ---
 
-### 8. Anti-drone netting installed on Kharkiv’s outdoor ice rink
+### 8. CARICOM offers to mediate between Cuba and the US amid rising tensions
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.
+Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss)
 
 ---
 
-### 9. Gaza’s displaced children share their wishes for 2027
+### 9. Manchester United beat Nottingham Forest 2-0 to move out of relegation zone
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.
+Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone 08P
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

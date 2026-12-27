@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T23:04:23+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "New stool test detects 90% of colorectal cancer cases",
+            "description": "<p>Article URL: <a href=\"https://www.sciencedaily.com/releases/2026/12/261220230524.htm\">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51076855\">https://news.ycombinator.com/item?id=51076855</a></p>\n<p>Points: 15</p>\n<p># Comments: 1</p>",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+            "published": "Sun, 27 Dec 2026 18:46:34 +0000",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+            "description": "<p>Has anyone else run into this issue?<p>Dot suddenly(?) refuses to run sudo on a machine with chatgpt desktop (codex) and Dot on it, but will run sudo on other machines.<p>It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it.<p>Mighty annoying to be served Claude when I'm trying to use OpenAI models.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51076681\">https://news.ycombinator.com/item?id=51076681</a></p>\n<p>Points: 15</p>\n<p># Comments: 13</p>",
+            "url": "https://news.ycombinator.com/item?id=51076681",
+            "published": "Sun, 27 Dec 2026 18:26:01 +0000",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Windows 3.1 source code leaked",
+            "description": "<p>Article URL: <a href=\"https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/\">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51075782\">https://news.ycombinator.com/item?id=51075782</a></p>\n<p>Points: 36</p>\n<p># Comments: 4</p>",
+            "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+            "published": "Sun, 27 Dec 2026 16:58:30 +0000",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 17:51:10 GMT",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+            "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 19:16:26 GMT",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Two police motorcyclists seriously injured in M40 crash",
+            "description": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 19:30:25 GMT",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+            "description": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 19:27:35 +0000",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+            "description": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 19:20:39 +0000",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+            "description": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+            "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 19:04:23 +0000",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T23:04:23+03:30"
+        }
+    ]
+}
