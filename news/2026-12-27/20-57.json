@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-27T20:57:00+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Model_Citizens: 40th Chaos Communication Congress",
+            "description": "<p>Article URL: <a href=\"https://events.ccc.de/congress/2026/infos/startpage.html\">https://events.ccc.de/congress/2026/infos/startpage.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51074580\">https://news.ycombinator.com/item?id=51074580</a></p>\n<p>Points: 56</p>\n<p># Comments: 9</p>",
+            "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+            "published": "Sun, 27 Dec 2026 15:05:27 +0000",
+            "fetched": "2026-12-27T20:57:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Pulling Up the Ladder, Locking Down the Future",
+            "description": "<p>Article URL: <a href=\"https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/\">https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51074546\">https://news.ycombinator.com/item?id=51074546</a></p>\n<p>Points: 30</p>\n<p># Comments: 9</p>",
+            "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+            "published": "Sun, 27 Dec 2026 15:02:38 +0000",
+            "fetched": "2026-12-27T20:57:00+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+            "description": "<p>Article URL: <a href=\"https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51074534\">https://news.ycombinator.com/item?id=51074534</a></p>\n<p>Points: 94</p>\n<p># Comments: 116</p>",
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "published": "Sun, 27 Dec 2026 15:01:07 +0000",
+            "fetched": "2026-12-27T20:57:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 16:28:24 GMT",
+            "fetched": "2026-12-27T20:57:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+            "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 14:00:47 GMT",
+            "fetched": "2026-12-27T20:57:00+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+            "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+            "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 16:00:48 GMT",
+            "fetched": "2026-12-27T20:57:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+            "description": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+            "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 17:00:00 +0000",
+            "fetched": "2026-12-27T20:57:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+            "description": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 16:36:01 +0000",
+            "fetched": "2026-12-27T20:57:00+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gaza’s displaced children share their wishes for 2027",
+            "description": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 16:31:03 +0000",
+            "fetched": "2026-12-27T20:57:00+03:30"
+        }
+    ]
+}
