@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-28T03:09:43+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+            "description": "<p>Article URL: <a href=\"https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20\">https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079241\">https://news.ycombinator.com/item?id=51079241</a></p>\n<p>Points: 43</p>\n<p># Comments: 18</p>",
+            "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+            "published": "Sun, 27 Dec 2026 23:05:55 +0000",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Everything Wrong With Anubis('s default configuration)",
+            "description": "<p>Article URL: <a href=\"https://hackerdude.tech/vault/Anubis/\">https://hackerdude.tech/vault/Anubis/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51078422\">https://news.ycombinator.com/item?id=51078422</a></p>\n<p>Points: 28</p>\n<p># Comments: 4</p>",
+            "url": "https://hackerdude.tech/vault/Anubis/",
+            "published": "Sun, 27 Dec 2026 21:31:43 +0000",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "US AI Compute to More Than Quintuple by 2028",
+            "description": "<p>Article URL: <a href=\"https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028\">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51078365\">https://news.ycombinator.com/item?id=51078365</a></p>\n<p>Points: 42</p>\n<p># Comments: 37</p>",
+            "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+            "published": "Sun, 27 Dec 2026 21:24:28 +0000",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 17:51:10 GMT",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 22:57:46 GMT",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+            "description": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+            "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 23:18:24 GMT",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+            "description": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 23:11:19 +0000",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+            "description": "Kai Havertz opener cancelled out by Axel Disasi&#039;s dramatic equaliser as Premier League leaders and holders frustrated.",
+            "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 23:03:37 +0000",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+            "description": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 22:41:07 +0000",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-28T03:09:43+03:30"
+        }
+    ]
+}
