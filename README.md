@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 04:01:36
+**Last Update:** 2026-12-27 06:10:59
 
 **Total News:** 12
 
-**Sources:** Hacker News, Al Jazeera, BBC, NASA
+**Sources:** Hacker News, BBC, Al Jazeera, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. The Art of the Holzhausen
+### 1. Is by humans, for humans and about humans – statement of purpose
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://sic.pm/about/purpose/">https://sic.pm/about/purpose/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51069310">https://news.ycombinator.com/item?id=51069310</a></p>
+<p>Points: 14</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://sic.pm/about/purpose/](https://sic.pm/about/purpose/)
+
+---
+
+### 2. Toyota says its all-solid-state EV batteries are coming in 2027 or 2028
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/">https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51068653">https://news.ycombinator.com/item?id=51068653</a></p>
+<p>Points: 35</p>
+<p># Comments: 8</p>
+
+🔗 **Read more:** [https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/](https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/)
+
+---
+
+### 3. The Art of the Holzhausen
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html">https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51068052">https://news.ycombinator.com/item?id=51068052</a></p>
-<p>Points: 16</p>
-<p># Comments: 1</p>
+<p>Points: 34</p>
+<p># Comments: 6</p>
 
 🔗 **Read more:** [https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
-
----
-
-### 2. Can AI Do Your Taxes? Not Quite Yet
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://blog.colelabs.dev/posts/irs-solving-part1/">https://blog.colelabs.dev/posts/irs-solving-part1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067754">https://news.ycombinator.com/item?id=51067754</a></p>
-<p>Points: 16</p>
-<p># Comments: 20</p>
-
-🔗 **Read more:** [https://blog.colelabs.dev/posts/irs-solving-part1/](https://blog.colelabs.dev/posts/irs-solving-part1/)
-
----
-
-### 3. State of Obsidian 2026
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://obsidian.md/2026/">https://obsidian.md/2026/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067212">https://news.ycombinator.com/item?id=51067212</a></p>
-<p>Points: 45</p>
-<p># Comments: 22</p>
-
-🔗 **Read more:** [https://obsidian.md/2026/](https://obsidian.md/2026/)
 
 ---
 
@@ -97,42 +97,42 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 7. Arab bus driver attacked by group of yeshiva Jews
+### 7. Could Sudan’s eastern front trigger a wider regional conflict?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.
+Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss)
 
 ---
 
-### 8. Dominican Republic seizes Cuba-bound fuel shipment
+### 8. Beirut airport to suspend flights as Hezbollah stages longest sit-in yet
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.
+Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss)
 
 ---
 
-### 9. Iran war live: Israel claims killing Hezbollah official; Iraq on high alert
+### 9. Clashes erupt at anti-government protests in Israel
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.
+Thousands joined anti-government protests in Tel Aviv on Saturday.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss)
 
 ---
 

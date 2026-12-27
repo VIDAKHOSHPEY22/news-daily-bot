@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T06:10:59+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Is by humans, for humans and about humans – statement of purpose",
+            "description": "<p>Article URL: <a href=\"https://sic.pm/about/purpose/\">https://sic.pm/about/purpose/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069310\">https://news.ycombinator.com/item?id=51069310</a></p>\n<p>Points: 14</p>\n<p># Comments: 1</p>",
+            "url": "https://sic.pm/about/purpose/",
+            "published": "Sun, 27 Dec 2026 01:59:18 +0000",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+            "description": "<p>Article URL: <a href=\"https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/\">https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51068653\">https://news.ycombinator.com/item?id=51068653</a></p>\n<p>Points: 35</p>\n<p># Comments: 8</p>",
+            "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+            "published": "Sun, 27 Dec 2026 00:26:40 +0000",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Art of the Holzhausen",
+            "description": "<p>Article URL: <a href=\"https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\">https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51068052\">https://news.ycombinator.com/item?id=51068052</a></p>\n<p>Points: 34</p>\n<p># Comments: 6</p>",
+            "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+            "published": "Sat, 26 Dec 2026 23:19:56 +0000",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 00:38:41 GMT",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+            "description": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 02:30:37 +0000",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+            "description": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 01:53:44 +0000",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Clashes erupt at anti-government protests in Israel",
+            "description": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 01:37:04 +0000",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T06:10:59+03:30"
+        }
+    ]
+}
