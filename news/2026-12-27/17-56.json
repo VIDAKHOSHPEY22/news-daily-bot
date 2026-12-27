@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T17:56:35+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+            "description": "<p>Intro:<p>Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting.<p>It could be an explanation from mathematics, physics, biology, computer science, economics, human behaviour or any other discipline.<p>What's your favourite explanation of this kind?<p>What makes it particularly beautiful to you? And what do you see differently as a consequence of understanding it?<p>- John Brockman<p>I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.<p>Link to the question on [edge.org](https://edge.org/annual-question/what-is-your-favorite-deep-elegant-or-beautiful-explanation)<p>Previous entries in the series:<p>- December 13th, 2026 | What are you optimistic about? (https://news.ycombinator.com/item?id=50872798)<p>- December 14th, 2026 | What questions are you asking yourself? (https://news.ycombinator.com/item?id=50890738)<p>- December 15th, 2026 | What is the most important invention in the past 2000 years? (https://news.ycombinator.com/item?id=50901285)<p>- December 16th, 2026 | What is today's most important unreported story? (https://news.ycombinator.com/item?id=50918296)<p>- December 17th, 2026 | What Questions Have Dissapeared? (https://news.ycombinator.com/item?id=50937460)<p>- December 18th, 2026 | What Now? (https://news.ycombinator.com/item?id=50951492)<p>- December 19th, 2026 | What is your question? Why? (https://news.ycombinator.com/item?id=50965661)<p>- December 20th, 2026 | What are the most pressing scientific issues facing the world today? (https://news.ycombinator.com/item?id=50976013)<p>- December 21st, 2026 | What's Your Law? (https://news.ycombinator.com/item?id=50988927)<p>- December 22nd, 2026 | What do you believe is true even though you can't prove it? (https://news.ycombinator.com/item?id=51005919)<p>- December 23rd, 2026 | What's Your Dangerous Idea? (https://news.ycombinator.com/item?id=51022680)<p>- December 24th, 2026 | What have you changed your mind about? Why? (https://news.ycombinator.com/item?id=51037542)<p>- December 25th, 2026 | What Will Change Everything? (https://news.ycombinator.com/item?id=51049608)<p>- December 26th, 2026 | What scientific concept would improve everybody's cognitive toolkit? (https://news.ycombinator.com/item?id=51060009)<p>Upcoming:<p>- December 28th, 2026 | What should we be worried about?<p>- December 29th, 2026 | What scientific idea is ready for retirement?<p>- December 30th, 2026 | What do you think about machines that think?<p>- December 31st, 2026 | What scientific term or concept ought to be more widely known?<p>- January   1st, 2027 | What is the last question?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51073273\">https://news.ycombinator.com/item?id=51073273</a></p>\n<p>Points: 16</p>\n<p># Comments: 17</p>",
+            "url": "https://news.ycombinator.com/item?id=51073273",
+            "published": "Sun, 27 Dec 2026 12:48:39 +0000",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Why you should still hire human engineers",
+            "description": "<p>Article URL: <a href=\"https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/\">https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51073219\">https://news.ycombinator.com/item?id=51073219</a></p>\n<p>Points: 30</p>\n<p># Comments: 22</p>",
+            "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+            "published": "Sun, 27 Dec 2026 12:42:29 +0000",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "\"Goodbye, World \" A funeral for coding",
+            "description": "<p>Article URL: <a href=\"https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/\">https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51073170\">https://news.ycombinator.com/item?id=51073170</a></p>\n<p>Points: 59</p>\n<p># Comments: 39</p>",
+            "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+            "published": "Sun, 27 Dec 2026 12:36:53 +0000",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 12:53:59 GMT",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+            "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 14:00:47 GMT",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "England faces more water restrictions this summer unless heavy rain falls",
+            "description": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 05:08:33 GMT",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli forces bombard several areas of southern Syria",
+            "description": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 13:09:16 +0000",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+            "description": "Arrests and Kataib Hezbollah threats leave Iraq&#039;s PM walking a tightrope between disarmament and conflict.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 13:07:15 +0000",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+            "description": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
+            "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 13:03:18 +0000",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T17:56:35+03:30"
+        }
+    ]
+}
