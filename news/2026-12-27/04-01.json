@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T04:01:36+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "Al Jazeera",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The Art of the Holzhausen",
+            "description": "<p>Article URL: <a href=\"https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\">https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51068052\">https://news.ycombinator.com/item?id=51068052</a></p>\n<p>Points: 16</p>\n<p># Comments: 1</p>",
+            "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+            "published": "Sat, 26 Dec 2026 23:19:56 +0000",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Can AI Do Your Taxes? Not Quite Yet",
+            "description": "<p>Article URL: <a href=\"https://blog.colelabs.dev/posts/irs-solving-part1/\">https://blog.colelabs.dev/posts/irs-solving-part1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51067754\">https://news.ycombinator.com/item?id=51067754</a></p>\n<p>Points: 16</p>\n<p># Comments: 20</p>",
+            "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+            "published": "Sat, 26 Dec 2026 22:49:13 +0000",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "State of Obsidian 2026",
+            "description": "<p>Article URL: <a href=\"https://obsidian.md/2026/\">https://obsidian.md/2026/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51067212\">https://news.ycombinator.com/item?id=51067212</a></p>\n<p>Points: 45</p>\n<p># Comments: 22</p>",
+            "url": "https://obsidian.md/2026/",
+            "published": "Sat, 26 Dec 2026 21:54:54 +0000",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+            "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 26 Dec 2026 21:38:10 GMT",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Arab bus driver attacked by group of yeshiva Jews",
+            "description": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 00:12:17 +0000",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+            "description": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 00:00:02 +0000",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+            "description": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 00:00:00 +0000",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T04:01:36+03:30"
+        }
+    ]
+}

@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-27 02:23:09
+**Last Update:** 2026-12-27 04:01:36
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Hacker News, Al Jazeera, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Reflections on Gandhi (1949)
+### 1. The Art of the Holzhausen
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/">https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067022">https://news.ycombinator.com/item?id=51067022</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html">https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51068052">https://news.ycombinator.com/item?id=51068052</a></p>
+<p>Points: 16</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
+🔗 **Read more:** [https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
 
 ---
 
-### 2. Just 56 neurons drive buffer overflow detection in Qwen3-32B
+### 2. Can AI Do Your Taxes? Not Quite Yet
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066798">https://news.ycombinator.com/item?id=51066798</a></p>
-<p>Points: 66</p>
-<p># Comments: 13</p>
+<p>Article URL: <a href="https://blog.colelabs.dev/posts/irs-solving-part1/">https://blog.colelabs.dev/posts/irs-solving-part1/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067754">https://news.ycombinator.com/item?id=51067754</a></p>
+<p>Points: 16</p>
+<p># Comments: 20</p>
 
-🔗 **Read more:** [https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
+🔗 **Read more:** [https://blog.colelabs.dev/posts/irs-solving-part1/](https://blog.colelabs.dev/posts/irs-solving-part1/)
 
 ---
 
-### 3. Embrace the suck
+### 3. State of Obsidian 2026
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://arslan.io/2026/12/25/embrace-the-suck/">https://arslan.io/2026/12/25/embrace-the-suck/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066780">https://news.ycombinator.com/item?id=51066780</a></p>
-<p>Points: 40</p>
-<p># Comments: 28</p>
+<p>Article URL: <a href="https://obsidian.md/2026/">https://obsidian.md/2026/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51067212">https://news.ycombinator.com/item?id=51067212</a></p>
+<p>Points: 45</p>
+<p># Comments: 22</p>
 
-🔗 **Read more:** [https://arslan.io/2026/12/25/embrace-the-suck/](https://arslan.io/2026/12/25/embrace-the-suck/)
+🔗 **Read more:** [https://obsidian.md/2026/](https://obsidian.md/2026/)
 
 ---
 
@@ -97,42 +97,42 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 
 ---
 
-### 7. Who are Manchester United’s top five January transfer window targets?
+### 7. Arab bus driver attacked by group of yeshiva Jews
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.
+An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss)
 
 ---
 
-### 8. Halal butchery in France faces online Islamophobic attacks
+### 8. Dominican Republic seizes Cuba-bound fuel shipment
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.
+Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss)
 
 ---
 
-### 9. Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
+### 9. Iran war live: Israel claims killing Hezbollah official; Iraq on high alert
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon
+Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss)
 
 ---
 
