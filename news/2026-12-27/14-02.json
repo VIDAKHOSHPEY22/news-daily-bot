@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-27T14:02:37+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+            "description": "<p>Article URL: <a href=\"https://www.nippon.com/en/articles/-/58275\">https://www.nippon.com/en/articles/-/58275</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072023\">https://news.ycombinator.com/item?id=51072023</a></p>\n<p>Points: 48</p>\n<p># Comments: 14</p>",
+            "url": "https://www.nippon.com/en/articles/-/58275",
+            "published": "Sun, 27 Dec 2026 09:16:39 +0000",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: Writing a Book",
+            "description": "<p>I'm writing a sci-fi/fantasy book series, I'm 117 pages in. Where would one post it to get feedback?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51071910\">https://news.ycombinator.com/item?id=51071910</a></p>\n<p>Points: 10</p>\n<p># Comments: 9</p>",
+            "url": "https://news.ycombinator.com/item?id=51071910",
+            "published": "Sun, 27 Dec 2026 09:00:01 +0000",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Dav1d 1.6.0 Concorde",
+            "description": "<p>Article URL: <a href=\"https://jbkempf.com/blog/2026/dav1d-1.6.0/\">https://jbkempf.com/blog/2026/dav1d-1.6.0/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51071146\">https://news.ycombinator.com/item?id=51071146</a></p>\n<p>Points: 118</p>\n<p># Comments: 19</p>",
+            "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+            "published": "Sun, 27 Dec 2026 06:48:48 +0000",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "England faces more water restrictions this summer unless heavy rain falls",
+            "description": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+            "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 05:08:33 GMT",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Hezbollah's top military commander killed in Israeli air strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 06:48:17 GMT",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+            "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 09:13:58 GMT",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cuba approves homegrown Alzheimer’s drug",
+            "description": "NeuralCIM is approved as health system struggles under US fuel blockade.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 10:14:17 +0000",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+            "description": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 09:41:08 +0000",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+            "description": "The killing of Bilal Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
+            "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+            "published": "Sun, 27 Dec 2026 09:15:20 +0000",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-27T14:02:37+03:30"
+        }
+    ]
+}
