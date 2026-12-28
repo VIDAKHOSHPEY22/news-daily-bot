@@ -1,73 +1,74 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 04:58:46
+**Last Update:** 2026-12-28 09:25:24
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, NASA, Hacker News, BBC
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'
+### 1. Ask HN: What does AI 2.0 look like?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934">https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080089">https://news.ycombinator.com/item?id=51080089</a></p>
-<p>Points: 36</p>
-<p># Comments: 21</p>
-
-🔗 **Read more:** [https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934)
-
----
-
-### 2. M4 Max on Linux: up to 2.8× the battery life
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://axxzywastaken.github.io/aurora-feed/">https://axxzywastaken.github.io/aurora-feed/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080048">https://news.ycombinator.com/item?id=51080048</a></p>
-<p>Points: 9</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://axxzywastaken.github.io/aurora-feed/](https://axxzywastaken.github.io/aurora-feed/)
-
----
-
-### 3. Ansible Galaxy down over 24 hours, no ETA for recovery
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://status.ansible.community">https://status.ansible.community</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51079983">https://news.ycombinator.com/item?id=51079983</a></p>
+<p>Let's say that this AI bubble pops and the big players either shutdown or pivot drastically, what does the next round of AI look like (software, tools, harnesses, usage, etc..)?<p>I think about the Dot Com bubble. It had a big impact, but it's not like the web faded away, it actually got better. AI isn't going anywhere, but it might take a new shape.<p>Thoughts?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51082303">https://news.ycombinator.com/item?id=51082303</a></p>
 <p>Points: 4</p>
-<p># Comments: 0</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://status.ansible.community](https://status.ansible.community)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51082303](https://news.ycombinator.com/item?id=51082303)
 
 ---
 
-### 4. Funeral held for Hezbollah commander killed in Israeli strike
+### 2. FM Radio Cartridge for Game Boy
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51081936">https://news.ycombinator.com/item?id=51081936</a></p>
+<p>Points: 10</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
+
+---
+
+### 3. University of Arizona Systems Down After Cybersecurity Incident
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://it.arizona.edu/incident">https://it.arizona.edu/incident</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51081476">https://news.ycombinator.com/item?id=51081476</a></p>
+<p>Points: 30</p>
+<p># Comments: 2</p>
+
+🔗 **Read more:** [https://it.arizona.edu/incident](https://it.arizona.edu/incident)
+
+---
+
+### 4. Alcohol-related liver disease surges in over-60s in England, requiring more hospital care
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.
+Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -78,7 +79,7 @@ It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot be
 **Category:** world
 
 **Description:**
-Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.
+Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss)
 
@@ -97,42 +98,42 @@ Ukraine's leader says the country has achieved its goal of putting its home-made
 
 ---
 
-### 7. Key Malaysian political coalition heeds king, agrees to stay in government
+### 7. Red rebellion: Fans protest as United climb off bottom of table
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.
+Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss)
 
 ---
 
-### 8. Serbia’s Saicic set to win presidential vote
+### 8. Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.
+The US president resumes attacks on the central bank, demanding lower interest rates.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss)
 
 ---
 
-### 9. After France, who will shape the Sahel?
+### 9. Japan executes two death-row inmates, local media report
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.
+Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss)
 
 ---
 

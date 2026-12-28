@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-28T09:25:24+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: What does AI 2.0 look like?",
+            "description": "<p>Let's say that this AI bubble pops and the big players either shutdown or pivot drastically, what does the next round of AI look like (software, tools, harnesses, usage, etc..)?<p>I think about the Dot Com bubble. It had a big impact, but it's not like the web faded away, it actually got better. AI isn't going anywhere, but it might take a new shape.<p>Thoughts?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51082303\">https://news.ycombinator.com/item?id=51082303</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
+            "url": "https://news.ycombinator.com/item?id=51082303",
+            "published": "Mon, 28 Dec 2026 05:26:04 +0000",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "FM Radio Cartridge for Game Boy",
+            "description": "<p>Article URL: <a href=\"https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html\">https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51081936\">https://news.ycombinator.com/item?id=51081936</a></p>\n<p>Points: 10</p>\n<p># Comments: 1</p>",
+            "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+            "published": "Mon, 28 Dec 2026 04:39:26 +0000",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "University of Arizona Systems Down After Cybersecurity Incident",
+            "description": "<p>Article URL: <a href=\"https://it.arizona.edu/incident\">https://it.arizona.edu/incident</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51081476\">https://news.ycombinator.com/item?id=51081476</a></p>\n<p>Points: 30</p>\n<p># Comments: 2</p>",
+            "url": "https://it.arizona.edu/incident",
+            "published": "Mon, 28 Dec 2026 03:45:35 +0000",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+            "description": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+            "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 05:25:21 GMT",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 04:52:41 GMT",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+            "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+            "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 23:05:52 GMT",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Red rebellion: Fans protest as United climb off bottom of table",
+            "description": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 05:19:36 +0000",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+            "description": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+            "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 03:55:21 +0000",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Japan executes two death-row inmates, local media report",
+            "description": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 03:41:31 +0000",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-28T09:25:24+03:30"
+        }
+    ]
+}
