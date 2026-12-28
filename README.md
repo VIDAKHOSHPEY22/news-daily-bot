@@ -1,33 +1,49 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 09:25:24
+**Last Update:** 2026-12-28 12:02:48
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: What does AI 2.0 look like?
+### 1. US Launches Strike on Cuba
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Let's say that this AI bubble pops and the big players either shutdown or pivot drastically, what does the next round of AI look like (software, tools, harnesses, usage, etc..)?<p>I think about the Dot Com bubble. It had a big impact, but it's not like the web faded away, it actually got better. AI isn't going anywhere, but it might take a new shape.<p>Thoughts?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51082303">https://news.ycombinator.com/item?id=51082303</a></p>
-<p>Points: 4</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk">https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51083354">https://news.ycombinator.com/item?id=51083354</a></p>
+<p>Points: 163</p>
+<p># Comments: 141</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51082303](https://news.ycombinator.com/item?id=51082303)
+🔗 **Read more:** [https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk)
 
 ---
 
-### 2. FM Radio Cartridge for Game Boy
+### 2. I'm Exhausted
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.<p>It's not just software. Life is changing too. We now talk to AI about everything and ask it for advice. If the baby runs a fever at night, we ask it what to do. We consult it for recipes. We tell it about the problems we have with our friends and get its opinion.<p>But all of this is very tiring, because it isn't natural.<p>I'll have a post on 2026 next week. I don't want to talk about AI and 2026 here, but if I can give a mini spoiler: it completely threw me off.<p>As if the loneliness of remote work wasn't enough, now AI has been added to the mix. We used to ask a coworker, and maybe spend hours looking at the problem together, trying to understand it, racking our brains. Now it's done in seconds. That's perfect, but it isn't natural. It ends relationships. At least I think so.<p>On top of all this, because of the dopamine we release in this speed, we've started working more. And not just me. I see it, I read it, everyone is worn out and bent out of shape. The industry wants this, what can we do. Everyone is shipping apps. Everyone is building something. In this environment, I can't close the computer, take a novel and a coffee, and just sit down. Even while watching a movie, I have app ideas in my head. Even while reading a book, I think maybe I should build a competitor to Goodreads. While eating, a diet app idea; while working out, a fitness app idea.<p>Ugh!<p>I'm very tired. Maybe this chaos and speed make me look productive from the outside. I have projects, ideas, products, but I'm tired. And the absurd part is that this isn't a well-earned kind of tiredness. You know, the kind where you feel satisfied and the fatigue feels sweet? It's not like that. It's plain exhaustion. Really strange. All I can say is that I'm tired. I pointed to AI as the cause, but I don't think it is. The cause is people. Our hunger, and the way we accept everything right away and rush at it as a herd. No creature other than humans is in a hurry. They have no concern other than living. We have plenty of concerns. While AI tries to soothe our troubles, it keeps producing new ones. In short, I'm very tired.<p>How are you?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51083345">https://news.ycombinator.com/item?id=51083345</a></p>
+<p>Points: 21</p>
+<p># Comments: 6</p>
+
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51083345](https://news.ycombinator.com/item?id=51083345)
+
+---
+
+### 3. FM Radio Cartridge for Game Boy
 
 **Source:** Hacker News
 
@@ -36,26 +52,10 @@
 **Description:**
 <p>Article URL: <a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51081936">https://news.ycombinator.com/item?id=51081936</a></p>
-<p>Points: 10</p>
-<p># Comments: 1</p>
+<p>Points: 76</p>
+<p># Comments: 3</p>
 
 🔗 **Read more:** [https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
-
----
-
-### 3. University of Arizona Systems Down After Cybersecurity Incident
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://it.arizona.edu/incident">https://it.arizona.edu/incident</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51081476">https://news.ycombinator.com/item?id=51081476</a></p>
-<p>Points: 30</p>
-<p># Comments: 2</p>
-
-🔗 **Read more:** [https://it.arizona.edu/incident](https://it.arizona.edu/incident)
 
 ---
 
@@ -98,42 +98,42 @@ Ukraine's leader says the country has achieved its goal of putting its home-made
 
 ---
 
-### 7. Red rebellion: Fans protest as United climb off bottom of table
+### 7. Political earthquake: Serbia elects student-backed professor as president
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.
+Anticorruption candidate Radomir Saicic elected Serbia&#039;s president, ending Aleksandar Vucic’s long grip on power.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss)
 
 ---
 
-### 8. Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia
+### 8. Why Netanyahu needs chaos
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The US president resumes attacks on the central bank, demanding lower interest rates.
+The goal is to bring down the new government but not hold new elections.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss)
 
 ---
 
-### 9. Japan executes two death-row inmates, local media report
+### 9. Hezbollah MP says Beirut shoe factory blast was caused by chemical fire
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.
+Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss)
 
 ---
 

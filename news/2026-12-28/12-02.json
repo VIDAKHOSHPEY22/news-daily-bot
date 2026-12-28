@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-28T12:02:48+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "US Launches Strike on Cuba",
+            "description": "<p>Article URL: <a href=\"https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk\">https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51083354\">https://news.ycombinator.com/item?id=51083354</a></p>\n<p>Points: 163</p>\n<p># Comments: 141</p>",
+            "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+            "published": "Mon, 28 Dec 2026 07:39:31 +0000",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I'm Exhausted",
+            "description": "<p>I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.<p>It's not just software. Life is changing too. We now talk to AI about everything and ask it for advice. If the baby runs a fever at night, we ask it what to do. We consult it for recipes. We tell it about the problems we have with our friends and get its opinion.<p>But all of this is very tiring, because it isn't natural.<p>I'll have a post on 2026 next week. I don't want to talk about AI and 2026 here, but if I can give a mini spoiler: it completely threw me off.<p>As if the loneliness of remote work wasn't enough, now AI has been added to the mix. We used to ask a coworker, and maybe spend hours looking at the problem together, trying to understand it, racking our brains. Now it's done in seconds. That's perfect, but it isn't natural. It ends relationships. At least I think so.<p>On top of all this, because of the dopamine we release in this speed, we've started working more. And not just me. I see it, I read it, everyone is worn out and bent out of shape. The industry wants this, what can we do. Everyone is shipping apps. Everyone is building something. In this environment, I can't close the computer, take a novel and a coffee, and just sit down. Even while watching a movie, I have app ideas in my head. Even while reading a book, I think maybe I should build a competitor to Goodreads. While eating, a diet app idea; while working out, a fitness app idea.<p>Ugh!<p>I'm very tired. Maybe this chaos and speed make me look productive from the outside. I have projects, ideas, products, but I'm tired. And the absurd part is that this isn't a well-earned kind of tiredness. You know, the kind where you feel satisfied and the fatigue feels sweet? It's not like that. It's plain exhaustion. Really strange. All I can say is that I'm tired. I pointed to AI as the cause, but I don't think it is. The cause is people. Our hunger, and the way we accept everything right away and rush at it as a herd. No creature other than humans is in a hurry. They have no concern other than living. We have plenty of concerns. While AI tries to soothe our troubles, it keeps producing new ones. In short, I'm very tired.<p>How are you?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51083345\">https://news.ycombinator.com/item?id=51083345</a></p>\n<p>Points: 21</p>\n<p># Comments: 6</p>",
+            "url": "https://news.ycombinator.com/item?id=51083345",
+            "published": "Mon, 28 Dec 2026 07:38:47 +0000",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "FM Radio Cartridge for Game Boy",
+            "description": "<p>Article URL: <a href=\"https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html\">https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51081936\">https://news.ycombinator.com/item?id=51081936</a></p>\n<p>Points: 76</p>\n<p># Comments: 3</p>",
+            "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+            "published": "Mon, 28 Dec 2026 04:39:26 +0000",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+            "description": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+            "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 05:25:21 GMT",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 08:29:23 GMT",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+            "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+            "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 23:05:52 GMT",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Political earthquake: Serbia elects student-backed professor as president",
+            "description": "Anticorruption candidate Radomir Saicic elected Serbia&#039;s president, ending Aleksandar Vucic’s long grip on power.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 07:51:47 +0000",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why Netanyahu needs chaos",
+            "description": "The goal is to bring down the new government but not hold new elections.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 07:21:08 +0000",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+            "description": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 07:20:59 +0000",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-28T12:02:48+03:30"
+        }
+    ]
+}
