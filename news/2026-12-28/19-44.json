@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-28T19:44:31+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Magic the Gathering and D&D staff have unionized",
+            "description": "<p>Article URL: <a href=\"https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory\">https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51089303\">https://news.ycombinator.com/item?id=51089303</a></p>\n<p>Points: 10</p>\n<p># Comments: 0</p>",
+            "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+            "published": "Mon, 28 Dec 2026 15:43:25 +0000",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "QBasically",
+            "description": "<p>Article URL: <a href=\"https://www.qbasically.com/\">https://www.qbasically.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51089265\">https://news.ycombinator.com/item?id=51089265</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://www.qbasically.com/",
+            "published": "Mon, 28 Dec 2026 15:40:59 +0000",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "OpenSSH 10.7 Released",
+            "description": "<p>Article URL: <a href=\"https://www.openssh.org/releasenotes.html\">https://www.openssh.org/releasenotes.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087429\">https://news.ycombinator.com/item?id=51087429</a></p>\n<p>Points: 234</p>\n<p># Comments: 41</p>",
+            "url": "https://www.openssh.org/releasenotes.html",
+            "published": "Mon, 28 Dec 2026 13:41:43 +0000",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know so far about US attack on Cuba",
+            "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 14:23:43 GMT",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK 'concerned' after US military strike on Cuba",
+            "description": "US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
+            "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 15:34:05 GMT",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+            "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+            "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 10:58:53 GMT",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
+            "description": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 15:34:24 +0000",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US launches strike on Cuba: What we know",
+            "description": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 15:22:57 +0000",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Indian students detained during protest against US strike on Cuba",
+            "description": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
+            "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 15:04:43 +0000",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-28T19:44:31+03:30"
+        }
+    ]
+}
