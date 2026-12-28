@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-28T23:42:35+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Read more \"noob\" stories and comments",
+            "description": "<p>Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them.<p>Stories from new accounts (\"<i>noobs</i>\"):<p>https://news.ycombinator.com/noobstories<p>Comments from new accounts:<p>https://news.ycombinator.com/noobcomments</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093184\">https://news.ycombinator.com/item?id=51093184</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://news.ycombinator.com/item?id=51093184",
+            "published": "Mon, 28 Dec 2026 19:55:10 +0000",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "What Will Enter the Public Domain in 2027?",
+            "description": "<p>Article URL: <a href=\"https://publicdomainreview.org/features/entering-the-public-domain/2027/\">https://publicdomainreview.org/features/entering-the-public-domain/2027/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092981\">https://news.ycombinator.com/item?id=51092981</a></p>\n<p>Points: 33</p>\n<p># Comments: 2</p>",
+            "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+            "published": "Mon, 28 Dec 2026 19:39:32 +0000",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Blood, sweat, and beers: Mosquito biting preferences at a large music festival",
+            "description": "<p>Article URL: <a href=\"https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875\">https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092939\">https://news.ycombinator.com/item?id=51092939</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
+            "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+            "published": "Mon, 28 Dec 2026 19:36:56 +0000",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+            "description": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+            "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:08:11 GMT",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+            "description": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+            "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 16:53:59 GMT",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know so far about US attack on Cuba",
+            "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 16:36:02 GMT",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+            "description": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 18:41:07 +0000",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+            "description": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 18:40:56 +0000",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Damage and destruction at Cuban site after US strikes",
+            "description": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 18:20:01 +0000",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-28T23:42:35+03:30"
+        }
+    ]
+}
