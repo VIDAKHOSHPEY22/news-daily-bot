@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-28T04:58:46+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+            "description": "<p>Article URL: <a href=\"https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934\">https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080089\">https://news.ycombinator.com/item?id=51080089</a></p>\n<p>Points: 36</p>\n<p># Comments: 21</p>",
+            "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+            "published": "Mon, 28 Dec 2026 01:04:18 +0000",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "M4 Max on Linux: up to 2.8× the battery life",
+            "description": "<p>Article URL: <a href=\"https://axxzywastaken.github.io/aurora-feed/\">https://axxzywastaken.github.io/aurora-feed/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080048\">https://news.ycombinator.com/item?id=51080048</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
+            "url": "https://axxzywastaken.github.io/aurora-feed/",
+            "published": "Mon, 28 Dec 2026 00:56:44 +0000",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+            "description": "<p>Article URL: <a href=\"https://status.ansible.community\">https://status.ansible.community</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079983\">https://news.ycombinator.com/item?id=51079983</a></p>\n<p>Points: 4</p>\n<p># Comments: 0</p>",
+            "url": "https://status.ansible.community",
+            "published": "Mon, 28 Dec 2026 00:46:43 +0000",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+            "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 17:51:10 GMT",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 22:57:46 GMT",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+            "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+            "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+            "published": "Sun, 27 Dec 2026 23:05:52 GMT",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+            "description": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 00:52:59 +0000",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Serbia’s Saicic set to win presidential vote",
+            "description": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 00:37:14 +0000",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "After France, who will shape the Sahel?",
+            "description": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+            "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+            "published": "Mon, 28 Dec 2026 00:33:07 +0000",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-28T04:58:46+03:30"
+        }
+    ]
+}

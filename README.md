@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 03:09:43
+**Last Update:** 2026-12-28 04:58:46
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, NASA, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic engineer argues Claude should have conditional lethal authority
+### 1. Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20">https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&amp;s=20</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51079241">https://news.ycombinator.com/item?id=51079241</a></p>
-<p>Points: 43</p>
-<p># Comments: 18</p>
+<p>Article URL: <a href="https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934">https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080089">https://news.ycombinator.com/item?id=51080089</a></p>
+<p>Points: 36</p>
+<p># Comments: 21</p>
 
-🔗 **Read more:** [https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20)
+🔗 **Read more:** [https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934)
 
 ---
 
-### 2. Everything Wrong With Anubis('s default configuration)
+### 2. M4 Max on Linux: up to 2.8× the battery life
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://hackerdude.tech/vault/Anubis/">https://hackerdude.tech/vault/Anubis/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51078422">https://news.ycombinator.com/item?id=51078422</a></p>
-<p>Points: 28</p>
-<p># Comments: 4</p>
+<p>Article URL: <a href="https://axxzywastaken.github.io/aurora-feed/">https://axxzywastaken.github.io/aurora-feed/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080048">https://news.ycombinator.com/item?id=51080048</a></p>
+<p>Points: 9</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://hackerdude.tech/vault/Anubis/](https://hackerdude.tech/vault/Anubis/)
+🔗 **Read more:** [https://axxzywastaken.github.io/aurora-feed/](https://axxzywastaken.github.io/aurora-feed/)
 
 ---
 
-### 3. US AI Compute to More Than Quintuple by 2028
+### 3. Ansible Galaxy down over 24 hours, no ETA for recovery
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51078365">https://news.ycombinator.com/item?id=51078365</a></p>
-<p>Points: 42</p>
-<p># Comments: 37</p>
+<p>Article URL: <a href="https://status.ansible.community">https://status.ansible.community</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51079983">https://news.ycombinator.com/item?id=51079983</a></p>
+<p>Points: 4</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
+🔗 **Read more:** [https://status.ansible.community](https://status.ansible.community)
 
 ---
 
@@ -84,55 +84,55 @@ Donald Trump said the bill will damage the US relationship with China, but that 
 
 ---
 
-### 6. Beau Greaves makes history as first woman to reach last 16 of World Darts Championship
+### 6. Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.
+Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
 
-🔗 **Read more:** [https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Boat accident in Ecuador kills at least six during El Nino-fuelled storms
+### 7. Key Malaysian political coalition heeds king, agrees to stay in government
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.
+The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss](https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss)
 
 ---
 
-### 8. Arsenal draw at relegation-threated Crystal Palace as Disasi levels late
+### 8. Serbia’s Saicic set to win presidential vote
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Kai Havertz opener cancelled out by Axel Disasi&#039;s dramatic equaliser as Premier League leaders and holders frustrated.
+Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss)
 
 ---
 
-### 9. Gaza doctor Hussam Abu Safia enters third year in Israeli detention
+### 9. After France, who will shape the Sahel?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.
+Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss)
 
 ---
 
