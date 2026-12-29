@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 20:34:57
+**Last Update:** 2026-12-29 22:27:25
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Hacker News, NASA, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Building language models from scratch [video]
+### 1. Anthropic: The Terrible, Horrible, No Good, Bad Company
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106023">https://news.ycombinator.com/item?id=51106023</a></p>
-<p>Points: 9</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://osano.ai/words/anthropic-is-evil">https://osano.ai/words/anthropic-is-evil</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51107845">https://news.ycombinator.com/item?id=51107845</a></p>
+<p>Points: 20</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
+🔗 **Read more:** [https://osano.ai/words/anthropic-is-evil](https://osano.ai/words/anthropic-is-evil)
 
 ---
 
-### 2. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
+### 2. The First Collisions for MD5 + SHA-1 and MD5 + SHA-0
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/simeronAI/marlin">https://github.com/simeronAI/marlin</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51105330">https://news.ycombinator.com/item?id=51105330</a></p>
-<p>Points: 108</p>
-<p># Comments: 30</p>
+<p>Article URL: <a href="https://github.com/kpdyer/dualcoll">https://github.com/kpdyer/dualcoll</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51107070">https://news.ycombinator.com/item?id=51107070</a></p>
+<p>Points: 37</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://github.com/simeronAI/marlin](https://github.com/simeronAI/marlin)
+🔗 **Read more:** [https://github.com/kpdyer/dualcoll](https://github.com/kpdyer/dualcoll)
 
 ---
 
-### 3. In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.
+### 3. Europe's Electricity, Live
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/">https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104987">https://news.ycombinator.com/item?id=51104987</a></p>
-<p>Points: 44</p>
-<p># Comments: 34</p>
+<p>Article URL: <a href="https://380kv.eu/">https://380kv.eu/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106419">https://news.ycombinator.com/item?id=51106419</a></p>
+<p>Points: 199</p>
+<p># Comments: 54</p>
 
-🔗 **Read more:** [https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)
+🔗 **Read more:** [https://380kv.eu/](https://380kv.eu/)
 
 ---
 
@@ -97,42 +97,42 @@ Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apol
 
 ---
 
-### 7. Why is Trump doubling down on the Monroe Doctrine now?
+### 7. Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump imposed the presidential policy in justifying US strikes on Cuba.
+The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss)
 
 ---
 
-### 8. Russian attack on Ukraine kills three people
+### 8. UK PM ‘can’t support’ but avoids condemning US attack on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.
+Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss)
 
 ---
 
-### 9. 10-year-old Palestinian girl killed by Israeli gunfire in Gaza
+### 9. Why has Trump accused Cuba of funding Black Lives Matter?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.
+The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss)
 
 ---
 

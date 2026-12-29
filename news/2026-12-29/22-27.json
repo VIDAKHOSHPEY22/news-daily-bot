@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-29T22:27:25+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+            "description": "<p>Article URL: <a href=\"https://osano.ai/words/anthropic-is-evil\">https://osano.ai/words/anthropic-is-evil</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51107845\">https://news.ycombinator.com/item?id=51107845</a></p>\n<p>Points: 20</p>\n<p># Comments: 3</p>",
+            "url": "https://osano.ai/words/anthropic-is-evil",
+            "published": "Tue, 29 Dec 2026 18:35:08 +0000",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+            "description": "<p>Article URL: <a href=\"https://github.com/kpdyer/dualcoll\">https://github.com/kpdyer/dualcoll</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51107070\">https://news.ycombinator.com/item?id=51107070</a></p>\n<p>Points: 37</p>\n<p># Comments: 8</p>",
+            "url": "https://github.com/kpdyer/dualcoll",
+            "published": "Tue, 29 Dec 2026 17:38:47 +0000",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Europe's Electricity, Live",
+            "description": "<p>Article URL: <a href=\"https://380kv.eu/\">https://380kv.eu/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51106419\">https://news.ycombinator.com/item?id=51106419</a></p>\n<p>Points: 199</p>\n<p># Comments: 54</p>",
+            "url": "https://380kv.eu/",
+            "published": "Tue, 29 Dec 2026 16:56:17 +0000",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+            "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+            "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 15:51:58 GMT",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+            "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+            "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 16:09:29 GMT",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+            "description": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+            "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 16:44:33 GMT",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+            "description": "The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 18:01:22 +0000",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+            "description": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 17:43:02 +0000",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+            "description": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 17:04:51 +0000",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-29T22:27:25+03:30"
+        }
+    ]
+}
