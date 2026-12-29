@@ -1,0 +1,103 @@
+{
+    "update_time": "2026-12-29T11:33:23+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 10,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Building a joyful and extensive font-testing machine",
+            "description": "<p>Article URL: <a href=\"https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/\">https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51100388\">https://news.ycombinator.com/item?id=51100388</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+            "published": "Tue, 29 Dec 2026 07:39:35 +0000",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "rm -rf /usr (2011)",
+            "description": "<p>Article URL: <a href=\"https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123\">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51099356\">https://news.ycombinator.com/item?id=51099356</a></p>\n<p>Points: 55</p>\n<p># Comments: 10</p>",
+            "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+            "published": "Tue, 29 Dec 2026 05:28:12 +0000",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+            "description": "<p>Article URL: <a href=\"https://github.com/JacksonDam/32Silicon\">https://github.com/JacksonDam/32Silicon</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51099304\">https://news.ycombinator.com/item?id=51099304</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
+            "url": "https://github.com/JacksonDam/32Silicon",
+            "published": "Tue, 29 Dec 2026 05:21:30 +0000",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+            "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 02:49:28 GMT",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+            "description": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+            "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 01:01:47 GMT",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+            "description": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+            "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 05:48:49 GMT",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+            "description": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister&#039;s Department, Anwar says.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 07:52:57 +0000",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Children in Yemen’s Sanaa live in fear of going to school",
+            "description": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children&#039;s lives.",
+            "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 07:42:50 +0000",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+            "description": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 07:39:20 +0000",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-29T11:33:23+03:30"
+        }
+    ]
+}
