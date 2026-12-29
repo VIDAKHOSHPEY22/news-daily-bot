@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 11:33:23
+**Last Update:** 2026-12-29 14:52:40
 
-**Total News:** 10
+**Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Building a joyful and extensive font-testing machine
+### 1. UK jobs being 'devoured' by AI
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/">https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51100388">https://news.ycombinator.com/item?id=51100388</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed">https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101734">https://news.ycombinator.com/item?id=51101734</a></p>
+<p>Points: 17</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)
+🔗 **Read more:** [https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed)
 
 ---
 
-### 2. rm -rf /usr (2011)
+### 2. Weight-loss drugs could slow ageing process, say scientists
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099356">https://news.ycombinator.com/item?id=51099356</a></p>
-<p>Points: 55</p>
-<p># Comments: 10</p>
+<p>Article URL: <a href="https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists">https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101638">https://news.ycombinator.com/item?id=51101638</a></p>
+<p>Points: 12</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+🔗 **Read more:** [https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists](https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists)
 
 ---
 
-### 3. 32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
+### 3. LinkedIn is increasingly being used as a dating site
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/JacksonDam/32Silicon">https://github.com/JacksonDam/32Silicon</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51099304">https://news.ycombinator.com/item?id=51099304</a></p>
-<p>Points: 9</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site">https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51100778">https://news.ycombinator.com/item?id=51100778</a></p>
+<p>Points: 42</p>
+<p># Comments: 30</p>
 
-🔗 **Read more:** [https://github.com/JacksonDam/32Silicon](https://github.com/JacksonDam/32Silicon)
+🔗 **Read more:** [https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site](https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site)
 
 ---
 
@@ -97,42 +97,42 @@ The government says its strategy of going after people smugglers is working - op
 
 ---
 
-### 7. Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role
+### 7. Gaza tents flooded as officials warn storm poses ‘extreme danger’
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister&#039;s Department, Anwar says.
+Gaza&#039;s Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss)
 
 ---
 
-### 8. Children in Yemen’s Sanaa live in fear of going to school
+### 8. The Cuba attack: A desperate attempt to distract
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children&#039;s lives.
+Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss](https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss)
 
 ---
 
-### 9. Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t
+### 9. Fight, submit or rise up? What are Cuba’s options after US attack?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.
+Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss)
 
 ---
 
@@ -146,6 +146,32 @@ On the ground in the West Bank and Gaza, reality is already diverging from the n
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

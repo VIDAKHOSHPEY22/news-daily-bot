@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-29T14:52:40+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "UK jobs being 'devoured' by AI",
+            "description": "<p>Article URL: <a href=\"https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed\">https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51101734\">https://news.ycombinator.com/item?id=51101734</a></p>\n<p>Points: 17</p>\n<p># Comments: 11</p>",
+            "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+            "published": "Tue, 29 Dec 2026 10:41:16 +0000",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Weight-loss drugs could slow ageing process, say scientists",
+            "description": "<p>Article URL: <a href=\"https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists\">https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51101638\">https://news.ycombinator.com/item?id=51101638</a></p>\n<p>Points: 12</p>\n<p># Comments: 1</p>",
+            "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+            "published": "Tue, 29 Dec 2026 10:28:33 +0000",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "LinkedIn is increasingly being used as a dating site",
+            "description": "<p>Article URL: <a href=\"https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site\">https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51100778\">https://news.ycombinator.com/item?id=51100778</a></p>\n<p>Points: 42</p>\n<p># Comments: 30</p>",
+            "url": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+            "published": "Tue, 29 Dec 2026 08:28:10 +0000",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+            "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 02:49:28 GMT",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+            "description": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+            "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 01:01:47 GMT",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+            "description": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+            "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 05:48:49 GMT",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+            "description": "Gaza&#039;s Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 10:59:24 +0000",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "The Cuba attack: A desperate attempt to distract",
+            "description": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
+            "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 10:53:42 +0000",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+            "description": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 10:41:31 +0000",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-29T14:52:40+03:30"
+        }
+    ]
+}
