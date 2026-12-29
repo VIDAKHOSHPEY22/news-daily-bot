@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 14:52:40
+**Last Update:** 2026-12-29 20:34:57
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. UK jobs being 'devoured' by AI
+### 1. Building language models from scratch [video]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed">https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101734">https://news.ycombinator.com/item?id=51101734</a></p>
-<p>Points: 17</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106023">https://news.ycombinator.com/item?id=51106023</a></p>
+<p>Points: 9</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed)
+🔗 **Read more:** [https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 
 ---
 
-### 2. Weight-loss drugs could slow ageing process, say scientists
+### 2. Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists">https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51101638">https://news.ycombinator.com/item?id=51101638</a></p>
-<p>Points: 12</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists](https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists)
-
----
-
-### 3. LinkedIn is increasingly being used as a dating site
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site">https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51100778">https://news.ycombinator.com/item?id=51100778</a></p>
-<p>Points: 42</p>
+<p>Article URL: <a href="https://github.com/simeronAI/marlin">https://github.com/simeronAI/marlin</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51105330">https://news.ycombinator.com/item?id=51105330</a></p>
+<p>Points: 108</p>
 <p># Comments: 30</p>
 
-🔗 **Read more:** [https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site](https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site)
+🔗 **Read more:** [https://github.com/simeronAI/marlin](https://github.com/simeronAI/marlin)
 
 ---
 
-### 4. Trump said Cuba's drones and weapons were a threat - what do analysts believe?
+### 3. In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/">https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51104987">https://news.ycombinator.com/item?id=51104987</a></p>
+<p>Points: 44</p>
+<p># Comments: 34</p>
+
+🔗 **Read more:** [https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/](https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/)
+
+---
+
+### 4. UK 'can't support' US strikes on Cuba, says Burnham
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
+The prime minister says the UK government has not seen evidence that would justify the US's military action.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Bombs and severed ties: What's next after US strikes on Cuba?
+### 5. Snow and ice warnings for parts of UK as colder weather set to arrive
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.
+Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Small boat arrivals fell in 2026 - what might be behind the drop?
+### 6. Finland's president tells BBC how Putin apologised for downed Russian missile
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to "smash the gangs".
+Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Gaza tents flooded as officials warn storm poses ‘extreme danger’
+### 7. Why is Trump doubling down on the Monroe Doctrine now?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gaza&#039;s Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.
+Trump imposed the presidential policy in justifying US strikes on Cuba.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss)
 
 ---
 
-### 8. The Cuba attack: A desperate attempt to distract
+### 8. Russian attack on Ukraine kills three people
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.
+At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.
 
-🔗 **Read more:** [https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss](https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss)
 
 ---
 
-### 9. Fight, submit or rise up? What are Cuba’s options after US attack?
+### 9. 10-year-old Palestinian girl killed by Israeli gunfire in Gaza
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.
+A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss)
 
 ---
 

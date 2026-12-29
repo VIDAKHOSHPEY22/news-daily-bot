@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-29T20:34:57+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Building language models from scratch [video]",
+            "description": "<p>Article URL: <a href=\"https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch\">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51106023\">https://news.ycombinator.com/item?id=51106023</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
+            "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+            "published": "Tue, 29 Dec 2026 16:30:26 +0000",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+            "description": "<p>Article URL: <a href=\"https://github.com/simeronAI/marlin\">https://github.com/simeronAI/marlin</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51105330\">https://news.ycombinator.com/item?id=51105330</a></p>\n<p>Points: 108</p>\n<p># Comments: 30</p>",
+            "url": "https://github.com/simeronAI/marlin",
+            "published": "Tue, 29 Dec 2026 15:45:09 +0000",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
+            "description": "<p>Article URL: <a href=\"https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/\">https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51104987\">https://news.ycombinator.com/item?id=51104987</a></p>\n<p>Points: 44</p>\n<p># Comments: 34</p>",
+            "url": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
+            "published": "Tue, 29 Dec 2026 15:23:27 +0000",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+            "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+            "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 15:51:58 GMT",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+            "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+            "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 16:09:29 GMT",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+            "description": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+            "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 16:44:33 GMT",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+            "description": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 16:47:17 +0000",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russian attack on Ukraine kills three people",
+            "description": "At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 16:44:59 +0000",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+            "description": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 16:39:01 +0000",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-29T20:34:57+03:30"
+        }
+    ]
+}
