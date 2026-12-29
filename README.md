@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 22:27:25
+**Last Update:** 2026-12-30 02:54:15
 
-**Total News:** 12
+**Total News:** 10
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Anthropic: The Terrible, Horrible, No Good, Bad Company
+### 1. Why is everyone making the same game?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://osano.ai/words/anthropic-is-evil">https://osano.ai/words/anthropic-is-evil</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51107845">https://news.ycombinator.com/item?id=51107845</a></p>
-<p>Points: 20</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51110905">https://news.ycombinator.com/item?id=51110905</a></p>
+<p>Points: 85</p>
+<p># Comments: 20</p>
 
-🔗 **Read more:** [https://osano.ai/words/anthropic-is-evil](https://osano.ai/words/anthropic-is-evil)
+🔗 **Read more:** [https://hkattelu.com/blog/why-is-everyone-making-the-same-game/](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
 
 ---
 
-### 2. The First Collisions for MD5 + SHA-1 and MD5 + SHA-0
+### 2. String operations are evil, pick a better data structure instead
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/kpdyer/dualcoll">https://github.com/kpdyer/dualcoll</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51107070">https://news.ycombinator.com/item?id=51107070</a></p>
-<p>Points: 37</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://boppreh.com/strings">https://boppreh.com/strings</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51110347">https://news.ycombinator.com/item?id=51110347</a></p>
+<p>Points: 32</p>
+<p># Comments: 10</p>
 
-🔗 **Read more:** [https://github.com/kpdyer/dualcoll](https://github.com/kpdyer/dualcoll)
+🔗 **Read more:** [https://boppreh.com/strings](https://boppreh.com/strings)
 
 ---
 
-### 3. Europe's Electricity, Live
+### 3. Simulation of Gravitation
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://380kv.eu/">https://380kv.eu/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51106419">https://news.ycombinator.com/item?id=51106419</a></p>
-<p>Points: 199</p>
-<p># Comments: 54</p>
+<p>Article URL: <a href="https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/">https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109911">https://news.ycombinator.com/item?id=51109911</a></p>
+<p>Points: 14</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://380kv.eu/](https://380kv.eu/)
+🔗 **Read more:** [https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
 
 ---
 
-### 4. UK 'can't support' US strikes on Cuba, says Burnham
+### 4. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+UN Secretary General António Guterres accused the US of breaching international law with the strike.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. UK 'can't support' US strikes on Cuba, says Burnham
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ The prime minister says the UK government has not seen evidence that would justi
 
 ---
 
-### 5. Snow and ice warnings for parts of UK as colder weather set to arrive
+### 6. Snow and ice warnings for parts of UK as colder weather set to arrive
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 ---
 
-### 6. Finland's president tells BBC how Putin apologised for downed Russian missile
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba
+### 7. Palestinian-American father held in Israel’s Ofer prison without charge
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.
+Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss)
 
 ---
 
-### 8. UK PM ‘can’t support’ but avoids condemning US attack on Cuba
+### 8. Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.
+After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss)
 
 ---
 
-### 9. Why has Trump accused Cuba of funding Black Lives Matter?
+### 9. Hezbollah supporters block Beirut roads over push to disarm group
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say.
+Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss)
 
 ---
 
@@ -146,32 +146,6 @@ The allegations hark back to Cold War-era accusations linking civil rights group
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
-
----
-
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

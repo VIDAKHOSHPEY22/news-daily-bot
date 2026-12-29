@@ -1,0 +1,103 @@
+{
+    "update_time": "2026-12-30T02:54:15+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 10,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Why is everyone making the same game?",
+            "description": "<p>Article URL: <a href=\"https://hkattelu.com/blog/why-is-everyone-making-the-same-game/\">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51110905\">https://news.ycombinator.com/item?id=51110905</a></p>\n<p>Points: 85</p>\n<p># Comments: 20</p>",
+            "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+            "published": "Tue, 29 Dec 2026 22:09:08 +0000",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "String operations are evil, pick a better data structure instead",
+            "description": "<p>Article URL: <a href=\"https://boppreh.com/strings\">https://boppreh.com/strings</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51110347\">https://news.ycombinator.com/item?id=51110347</a></p>\n<p>Points: 32</p>\n<p># Comments: 10</p>",
+            "url": "https://boppreh.com/strings",
+            "published": "Tue, 29 Dec 2026 21:29:12 +0000",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Simulation of Gravitation",
+            "description": "<p>Article URL: <a href=\"https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/\">https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51109911\">https://news.ycombinator.com/item?id=51109911</a></p>\n<p>Points: 14</p>\n<p># Comments: 0</p>",
+            "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+            "published": "Tue, 29 Dec 2026 21:01:40 +0000",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+            "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 20:40:58 GMT",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+            "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+            "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 15:51:58 GMT",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+            "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+            "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 16:09:29 GMT",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+            "description": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 23:12:08 +0000",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+            "description": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 21:44:57 +0000",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+            "description": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 21:39:58 +0000",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-30T02:54:15+03:30"
+        }
+    ]
+}
