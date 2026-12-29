@@ -1,74 +1,74 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-28 23:42:35
+**Last Update:** 2026-12-29 04:25:30
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Tell HN: Read more "noob" stories and comments
+### 1. Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them.<p>Stories from new accounts ("<i>noobs</i>"):<p>https://news.ycombinator.com/noobstories<p>Comments from new accounts:<p>https://news.ycombinator.com/noobcomments</p>
+<p>I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.<p>You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and this model doesn't work universally. If you find a painting where it doesn't do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.</p>
 <hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51093184">https://news.ycombinator.com/item?id=51093184</a></p>
-<p>Points: 4</p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51096951">https://news.ycombinator.com/item?id=51096951</a></p>
+<p>Points: 3</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51093184](https://news.ycombinator.com/item?id=51093184)
+🔗 **Read more:** [https://omalled.com/projects/apps/uncraq/](https://omalled.com/projects/apps/uncraq/)
 
 ---
 
-### 2. What Will Enter the Public Domain in 2027?
+### 2. Inference Cooperative
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/">https://publicdomainreview.org/features/entering-the-public-domain/2027/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51092981">https://news.ycombinator.com/item?id=51092981</a></p>
-<p>Points: 33</p>
+<p>Article URL: <a href="https://inference.coop/">https://inference.coop/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51096845">https://news.ycombinator.com/item?id=51096845</a></p>
+<p>Points: 3</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://publicdomainreview.org/features/entering-the-public-domain/2027/](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+🔗 **Read more:** [https://inference.coop/](https://inference.coop/)
 
 ---
 
-### 3. Blood, sweat, and beers: Mosquito biting preferences at a large music festival
+### 3. Progress in the slow removal of high memory
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875">https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51092939">https://news.ycombinator.com/item?id=51092939</a></p>
-<p>Points: 3</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://lwn.net/Articles/1111617/">https://lwn.net/Articles/1111617/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51096046">https://news.ycombinator.com/item?id=51096046</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875](https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875)
+🔗 **Read more:** [https://lwn.net/Articles/1111617/](https://lwn.net/Articles/1111617/)
 
 ---
 
-### 4. Trump chose a limited strike on Cuba - but what comes next is unclear
+### 4. Trump said Cuba's drones and weapons were a threat - what do analysts believe?
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
+Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -85,94 +85,55 @@ The Cuban government told its citizens to prepare for a possible US attack for y
 
 ---
 
-### 6. What we know so far about US attack on Cuba
+### 6. Trump chose a limited strike on Cuba - but what comes next is unclear
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
+The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case
+### 7. Trump blames Cuba for funding Black Lives Matter protests
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.
+US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss](https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss)
 
 ---
 
-### 8. ‘Treacherous attack’: Cuba severs diplomatic ties with US
+### 8. Morocco’s Israel ties face public opposition over Gaza war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.
+Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss)
 
 ---
 
-### 9. Damage and destruction at Cuban site after US strikes
+### 9. Why did the US attack Cuba?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.
+Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone 08P
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
-
----
-
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss)
 
 ---
 

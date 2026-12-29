@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-29T04:25:30+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "BBC",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+            "description": "<p>I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.<p>You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and this model doesn't work universally. If you find a painting where it doesn't do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51096951\">https://news.ycombinator.com/item?id=51096951</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://omalled.com/projects/apps/uncraq/",
+            "published": "Tue, 29 Dec 2026 00:28:19 +0000",
+            "fetched": "2026-12-29T04:25:30+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Inference Cooperative",
+            "description": "<p>Article URL: <a href=\"https://inference.coop/\">https://inference.coop/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51096845\">https://news.ycombinator.com/item?id=51096845</a></p>\n<p>Points: 3</p>\n<p># Comments: 2</p>",
+            "url": "https://inference.coop/",
+            "published": "Tue, 29 Dec 2026 00:18:46 +0000",
+            "fetched": "2026-12-29T04:25:30+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Progress in the slow removal of high memory",
+            "description": "<p>Article URL: <a href=\"https://lwn.net/Articles/1111617/\">https://lwn.net/Articles/1111617/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51096046\">https://news.ycombinator.com/item?id=51096046</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://lwn.net/Articles/1111617/",
+            "published": "Mon, 28 Dec 2026 23:09:32 +0000",
+            "fetched": "2026-12-29T04:25:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+            "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 21:15:46 GMT",
+            "fetched": "2026-12-29T04:25:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+            "description": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+            "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:14:24 GMT",
+            "fetched": "2026-12-29T04:25:30+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+            "description": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+            "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:12:48 GMT",
+            "fetched": "2026-12-29T04:25:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump blames Cuba for funding Black Lives Matter protests",
+            "description": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 00:18:06 +0000",
+            "fetched": "2026-12-29T04:25:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Morocco’s Israel ties face public opposition over Gaza war",
+            "description": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 00:11:14 +0000",
+            "fetched": "2026-12-29T04:25:30+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why did the US attack Cuba?",
+            "description": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 00:09:28 +0000",
+            "fetched": "2026-12-29T04:25:30+03:30"
+        }
+    ]
+}
