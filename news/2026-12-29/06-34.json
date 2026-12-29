@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-29T06:34:50+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Removing a fraud prevention test from Claude",
+            "description": "<p>Article URL: <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097445\">https://news.ycombinator.com/item?id=51097445</a></p>\n<p>Points: 91</p>\n<p># Comments: 73</p>",
+            "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+            "published": "Tue, 29 Dec 2026 01:18:53 +0000",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Humane",
+            "description": "<p>Article URL: <a href=\"https://www.yanirnulman.com/humane\">https://www.yanirnulman.com/humane</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097400\">https://news.ycombinator.com/item?id=51097400</a></p>\n<p>Points: 24</p>\n<p># Comments: 2</p>",
+            "url": "https://www.yanirnulman.com/humane",
+            "published": "Tue, 29 Dec 2026 01:13:50 +0000",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+            "description": "<p>Article URL: <a href=\"https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg\">https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097384\">https://news.ycombinator.com/item?id=51097384</a></p>\n<p>Points: 29</p>\n<p># Comments: 15</p>",
+            "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+            "published": "Tue, 29 Dec 2026 01:12:08 +0000",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+            "description": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 02:49:28 GMT",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+            "description": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+            "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+            "published": "Mon, 28 Dec 2026 20:14:24 GMT",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+            "description": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+            "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 02:51:30 GMT",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+            "description": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+            "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 02:30:44 +0000",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+            "description": "UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.",
+            "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 02:11:39 +0000",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+            "description": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 01:57:06 +0000",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-29T06:34:50+03:30"
+        }
+    ]
+}

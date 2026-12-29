@@ -1,61 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-29 04:25:30
+**Last Update:** 2026-12-29 06:34:50
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** BBC, Al Jazeera, Hacker News
+**Sources:** NASA, Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser
+### 1. Removing a fraud prevention test from Claude
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave the rest of the painting untouched.<p>You can try it with WebGPU in your browser -- it's pretty quick even on a phone. There's a lot of variety in crack patterns and this model doesn't work universally. If you find a painting where it doesn't do well, please let me know. I want to add more training data and improve the model. Images where it fails are really helpful for this.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51096951">https://news.ycombinator.com/item?id=51096951</a></p>
-<p>Points: 3</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097445">https://news.ycombinator.com/item?id=51097445</a></p>
+<p>Points: 91</p>
+<p># Comments: 73</p>
 
-🔗 **Read more:** [https://omalled.com/projects/apps/uncraq/](https://omalled.com/projects/apps/uncraq/)
+🔗 **Read more:** [https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
 
 ---
 
-### 2. Inference Cooperative
+### 2. Humane
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://inference.coop/">https://inference.coop/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51096845">https://news.ycombinator.com/item?id=51096845</a></p>
-<p>Points: 3</p>
+<p>Article URL: <a href="https://www.yanirnulman.com/humane">https://www.yanirnulman.com/humane</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097400">https://news.ycombinator.com/item?id=51097400</a></p>
+<p>Points: 24</p>
 <p># Comments: 2</p>
 
-🔗 **Read more:** [https://inference.coop/](https://inference.coop/)
+🔗 **Read more:** [https://www.yanirnulman.com/humane](https://www.yanirnulman.com/humane)
 
 ---
 
-### 3. Progress in the slow removal of high memory
+### 3. The future of electronics is European: A sovereign factory in Hamburg [video]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://lwn.net/Articles/1111617/">https://lwn.net/Articles/1111617/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51096046">https://news.ycombinator.com/item?id=51096046</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg">https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51097384">https://news.ycombinator.com/item?id=51097384</a></p>
+<p>Points: 29</p>
+<p># Comments: 15</p>
 
-🔗 **Read more:** [https://lwn.net/Articles/1111617/](https://lwn.net/Articles/1111617/)
+🔗 **Read more:** [https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg)
 
 ---
 
@@ -98,42 +97,81 @@ The US president's rationale for the attack will be tested in the weeks ahead, w
 
 ---
 
-### 7. Trump blames Cuba for funding Black Lives Matter protests
+### 7. Asia’s stock markets climb, shrugging off US strikes on Cuba
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.
+Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss)
 
 ---
 
-### 8. Morocco’s Israel ties face public opposition over Gaza war
+### 8. Thousands flee Sudan border fighting as Ethiopia tensions rise
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.
+UN chief warns of &#039;devastating consequences&#039; if Sudan, Ethiopia and regional powers fail to end hostilities.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss)
 
 ---
 
-### 9. Why did the US attack Cuba?
+### 9. Eastern Libya’s new military commander Saddam Haftar takes oath
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.
+Eastern Libya’s new military commander Saddam Haftar takes oath
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss)
+
+---
+
+### 10. Tropical Cyclone 08P
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Severe Storms
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 
