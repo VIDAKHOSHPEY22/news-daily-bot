@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-31T00:41:41+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Nobody asked for this AI future",
+            "description": "<p>Article URL: <a href=\"https://www.natesilver.net/p/nobody-asked-for-this-ai-future\">https://www.natesilver.net/p/nobody-asked-for-this-ai-future</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51123733\">https://news.ycombinator.com/item?id=51123733</a></p>\n<p>Points: 29</p>\n<p># Comments: 6</p>",
+            "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+            "published": "Wed, 30 Dec 2026 20:14:05 +0000",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "RSS is the best social media network/platform/protocol",
+            "description": "<p>Article URL: <a href=\"https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html\">https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51123718\">https://news.ycombinator.com/item?id=51123718</a></p>\n<p>Points: 100</p>\n<p># Comments: 29</p>",
+            "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+            "published": "Wed, 30 Dec 2026 20:12:23 +0000",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Terminal Graphics Kit",
+            "description": "<p>Article URL: <a href=\"https://www.tgk.dev/\">https://www.tgk.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51123381\">https://news.ycombinator.com/item?id=51123381</a></p>\n<p>Points: 14</p>\n<p># Comments: 8</p>",
+            "url": "https://www.tgk.dev/",
+            "published": "Wed, 30 Dec 2026 19:51:05 +0000",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+            "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+            "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 16:12:12 GMT",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+            "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+            "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 18:49:24 GMT",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+            "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 21:03:27 GMT",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+            "description": "The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 21:02:50 +0000",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+            "description": "Trump seems to have thrown his weight behind Beijing on the issue.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 21:00:10 +0000",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+            "description": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 20:55:39 +0000",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-31T00:41:41+03:30"
+        }
+    ]
+}

@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 19:48:52
+**Last Update:** 2026-12-31 00:41:41
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, BBC, Al Jazeera
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Who Gets the Moon's Radio Spectrum?
+### 1. Nobody asked for this AI future
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://spectrum.ieee.org/moon-radio-spectrum">https://spectrum.ieee.org/moon-radio-spectrum</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51119713">https://news.ycombinator.com/item?id=51119713</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future">https://www.natesilver.net/p/nobody-asked-for-this-ai-future</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123733">https://news.ycombinator.com/item?id=51123733</a></p>
+<p>Points: 29</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://spectrum.ieee.org/moon-radio-spectrum](https://spectrum.ieee.org/moon-radio-spectrum)
+🔗 **Read more:** [https://www.natesilver.net/p/nobody-asked-for-this-ai-future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
 
 ---
 
-### 2. Debunking the cats vs. snakes response time myth
+### 2. RSS is the best social media network/platform/protocol
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/">https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51119282">https://news.ycombinator.com/item?id=51119282</a></p>
-<p>Points: 35</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123718">https://news.ycombinator.com/item?id=51123718</a></p>
+<p>Points: 100</p>
+<p># Comments: 29</p>
 
-🔗 **Read more:** [https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
+🔗 **Read more:** [https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
 
 ---
 
-### 3. 'I'd like to speak to a human.' In California, that will soon be a right
+### 3. Terminal Graphics Kit
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/">https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51119124">https://news.ycombinator.com/item?id=51119124</a></p>
-<p>Points: 45</p>
-<p># Comments: 32</p>
+<p>Article URL: <a href="https://www.tgk.dev/">https://www.tgk.dev/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123381">https://news.ycombinator.com/item?id=51123381</a></p>
+<p>Points: 14</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/)
+🔗 **Read more:** [https://www.tgk.dev/](https://www.tgk.dev/)
 
 ---
 
-### 4. Trump says US talking to Cuba 'on daily basis' after strikes
+### 4. Cuba 'will not kneel before the empire', President Díaz-Canel says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
+The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
+### 5. Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
+The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Watch: Combining life on Kyiv's front line and backstage at the ballet
+### 6. Second 48-hour ceasefire between Ukraine and Russia takes effect
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
+The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire
+### 7. ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.
+The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss)
 
 ---
 
-### 8. Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups
+### 8. Will the US strike on Cuba bolster China’s claim on Taiwan?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.
+Trump seems to have thrown his weight behind Beijing on the issue.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss)
 
 ---
 
-### 9. Indian airline SpiceJet extends flight suspensions as financial woes deepen
+### 9. Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.
+Democratic representatives say that Israel must release US citizen detained without charge while visiting family.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss)
 
 ---
 
