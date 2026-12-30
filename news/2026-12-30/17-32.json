@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-30T17:32:25+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "The end of coding, and the beginning of doing",
+            "description": "<p>Article URL: <a href=\"https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/\">https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51118354\">https://news.ycombinator.com/item?id=51118354</a></p>\n<p>Points: 32</p>\n<p># Comments: 34</p>",
+            "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+            "published": "Wed, 30 Dec 2026 12:57:39 +0000",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives",
+            "description": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=JqJ159pngY8\">https://www.youtube.com/watch?v=JqJ159pngY8</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51118309\">https://news.ycombinator.com/item?id=51118309</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+            "url": "https://www.youtube.com/watch?v=JqJ159pngY8",
+            "published": "Wed, 30 Dec 2026 12:53:45 +0000",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: Websites that closed for the holidays for security reasons",
+            "description": "<p>Article URL: <a href=\"https://www.adriankrebs.ch/blog/holiday-shutdowns/\">https://www.adriankrebs.ch/blog/holiday-shutdowns/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51117176\">https://news.ycombinator.com/item?id=51117176</a></p>\n<p>Points: 117</p>\n<p># Comments: 77</p>",
+            "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+            "published": "Wed, 30 Dec 2026 10:37:45 +0000",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+            "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 07:34:28 GMT",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+            "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 13:14:06 GMT",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+            "description": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+            "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 13:02:34 GMT",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Train crashes into SUV stuck on railway tracks in New York",
+            "description": "Footage captures the moment a train slams into an SUV stuck on a railway track in New York.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 13:13:07 +0000",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+            "description": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
+            "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 13:10:22 +0000",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+            "description": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 12:53:38 +0000",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-30T17:32:25+03:30"
+        }
+    ]
+}

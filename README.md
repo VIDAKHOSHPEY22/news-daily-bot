@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 11:33:16
+**Last Update:** 2026-12-30 17:32:25
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Beating Neural Nets with Code
+### 1. The end of coding, and the beginning of doing
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://trinkle23897.github.io/beating-neural-nets/">https://trinkle23897.github.io/beating-neural-nets/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51115249">https://news.ycombinator.com/item?id=51115249</a></p>
-<p>Points: 43</p>
-<p># Comments: 8</p>
+<p>Article URL: <a href="https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/">https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51118354">https://news.ycombinator.com/item?id=51118354</a></p>
+<p>Points: 32</p>
+<p># Comments: 34</p>
 
-🔗 **Read more:** [https://trinkle23897.github.io/beating-neural-nets/](https://trinkle23897.github.io/beating-neural-nets/)
+🔗 **Read more:** [https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/)
 
 ---
 
-### 2. Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+### 2. 1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51114459">https://news.ycombinator.com/item?id=51114459</a></p>
-<p>Points: 271</p>
-<p># Comments: 121</p>
+<p>Article URL: <a href="https://www.youtube.com/watch?v=JqJ159pngY8">https://www.youtube.com/watch?v=JqJ159pngY8</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51118309">https://news.ycombinator.com/item?id=51118309</a></p>
+<p>Points: 8</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://twitter.com/GeorgeLubaretsi/status/2138044288638337072](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+🔗 **Read more:** [https://www.youtube.com/watch?v=JqJ159pngY8](https://www.youtube.com/watch?v=JqJ159pngY8)
 
 ---
 
-### 3. France's National Assembly website defaced
+### 3. Show HN: Websites that closed for the holidays for security reasons
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.assemblee-nationale.fr/">https://www.assemblee-nationale.fr/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51114179">https://news.ycombinator.com/item?id=51114179</a></p>
-<p>Points: 124</p>
-<p># Comments: 23</p>
+<p>Article URL: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">https://www.adriankrebs.ch/blog/holiday-shutdowns/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51117176">https://news.ycombinator.com/item?id=51117176</a></p>
+<p>Points: 117</p>
+<p># Comments: 77</p>
 
-🔗 **Read more:** [https://www.assemblee-nationale.fr/](https://www.assemblee-nationale.fr/)
+🔗 **Read more:** [https://www.adriankrebs.ch/blog/holiday-shutdowns/](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
 
 ---
 
@@ -65,91 +65,78 @@
 **Category:** world
 
 **Description:**
-Trump says Marco Rubio is having "extremely good talks" with Cuban figures, but warns Washington's patience is not unlimited.
+The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Cuba backlash at UN meeting puts distance between US and European allies
+### 5. Russia and Ukraine carry out deadly strikes ahead of new year ceasefire
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
+The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Cubans tell of anxiety and fears over what could follow US strikes
+### 6. Watch: Combining life on Kyiv's front line and backstage at the ballet
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
+Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US mother arrested for leaving baby alone in car while shopping
+### 7. Train crashes into SUV stuck on railway tracks in New York
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.
+Footage captures the moment a train slams into an SUV stuck on a railway track in New York.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss)
 
 ---
 
-### 8. As a crypto millionaire eyes its coast, Nevis debates its future
+### 8. Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.
+Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss](https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss)
 
 ---
 
-### 9. Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza
+### 9. How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that
+Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss](https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss)
-
----
-
-### 10. Tropical Cyclone 08P
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Severe Storms
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss)
 
 ---
 
-### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
 
 **Source:** NASA
 
@@ -162,7 +149,7 @@ Natural event: Wildfires
 
 ---
 
-### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
 
 **Source:** NASA
 
@@ -172,6 +159,19 @@ Natural event: Wildfires
 Natural event: Wildfires
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+
+---
+
+### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
 
 ---
 
