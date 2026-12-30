@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 00:41:41
+**Last Update:** 2026-12-31 01:45:06
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Nobody asked for this AI future
+### 1. Cryptography's Main-Character-Syndrome Problem
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html">https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125003">https://news.ycombinator.com/item?id=51125003</a></p>
+<p>Points: 3</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
+
+---
+
+### 2. Grace: a systems language that proves its own code
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://grace.egoist.dev/">https://grace.egoist.dev/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51124433">https://news.ycombinator.com/item?id=51124433</a></p>
+<p>Points: 8</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://grace.egoist.dev/](https://grace.egoist.dev/)
+
+---
+
+### 3. Nobody asked for this AI future
 
 **Source:** Hacker News
 
@@ -19,72 +51,14 @@
 **Description:**
 <p>Article URL: <a href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future">https://www.natesilver.net/p/nobody-asked-for-this-ai-future</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123733">https://news.ycombinator.com/item?id=51123733</a></p>
-<p>Points: 29</p>
-<p># Comments: 6</p>
+<p>Points: 126</p>
+<p># Comments: 93</p>
 
 🔗 **Read more:** [https://www.natesilver.net/p/nobody-asked-for-this-ai-future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
 
 ---
 
-### 2. RSS is the best social media network/platform/protocol
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html">https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123718">https://news.ycombinator.com/item?id=51123718</a></p>
-<p>Points: 100</p>
-<p># Comments: 29</p>
-
-🔗 **Read more:** [https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
-
----
-
-### 3. Terminal Graphics Kit
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.tgk.dev/">https://www.tgk.dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123381">https://news.ycombinator.com/item?id=51123381</a></p>
-<p>Points: 14</p>
-<p># Comments: 8</p>
-
-🔗 **Read more:** [https://www.tgk.dev/](https://www.tgk.dev/)
-
----
-
-### 4. Cuba 'will not kneel before the empire', President Díaz-Canel says
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Second 48-hour ceasefire between Ukraine and Russia takes effect
+### 4. Second 48-hour ceasefire between Ukraine and Russia takes effect
 
 **Source:** BBC
 
@@ -97,7 +71,46 @@ The New Year truce, which is due to remain in place until the evening of 1 Janua
 
 ---
 
-### 7. ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel
+### 5. Watch: Ukrainians hope for respite as two-day ceasefire begins
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Cuba 'will not kneel before the empire', President Díaz-Canel says
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. Sudan presents UN with evidence of drone attacks from Ethiopia
+
+**Source:** Al Jazeera
+
+**Category:** world
+
+**Description:**
+Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.
+
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss)
+
+---
+
+### 8. ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel
 
 **Source:** Al Jazeera
 
@@ -110,7 +123,7 @@ The Democrat&#039;s appointment to the Foreign Relations Committee highlights pa
 
 ---
 
-### 8. Will the US strike on Cuba bolster China’s claim on Taiwan?
+### 9. Will the US strike on Cuba bolster China’s claim on Taiwan?
 
 **Source:** Al Jazeera
 
@@ -120,19 +133,6 @@ The Democrat&#039;s appointment to the Foreign Relations Committee highlights pa
 Trump seems to have thrown his weight behind Beijing on the issue.
 
 🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss)
-
----
-
-### 9. Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb
-
-**Source:** Al Jazeera
-
-**Category:** world
-
-**Description:**
-Democratic representatives say that Israel must release US citizen detained without charge while visiting family.
-
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss)
 
 ---
 

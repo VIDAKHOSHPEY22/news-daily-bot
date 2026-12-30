@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-31T01:45:06+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Cryptography's Main-Character-Syndrome Problem",
+            "description": "<p>Article URL: <a href=\"https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html\">https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125003\">https://news.ycombinator.com/item?id=51125003</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+            "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+            "published": "Wed, 30 Dec 2026 21:55:29 +0000",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Grace: a systems language that proves its own code",
+            "description": "<p>Article URL: <a href=\"https://grace.egoist.dev/\">https://grace.egoist.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51124433\">https://news.ycombinator.com/item?id=51124433</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+            "url": "https://grace.egoist.dev/",
+            "published": "Wed, 30 Dec 2026 21:11:31 +0000",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Nobody asked for this AI future",
+            "description": "<p>Article URL: <a href=\"https://www.natesilver.net/p/nobody-asked-for-this-ai-future\">https://www.natesilver.net/p/nobody-asked-for-this-ai-future</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51123733\">https://news.ycombinator.com/item?id=51123733</a></p>\n<p>Points: 126</p>\n<p># Comments: 93</p>",
+            "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+            "published": "Wed, 30 Dec 2026 20:14:05 +0000",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+            "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 21:03:27 GMT",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+            "description": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+            "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 18:33:47 GMT",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+            "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+            "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 16:12:12 GMT",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+            "description": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 21:48:32 +0000",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+            "description": "The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 21:02:50 +0000",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+            "description": "Trump seems to have thrown his weight behind Beijing on the issue.",
+            "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 21:00:10 +0000",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-31T01:45:06+03:30"
+        }
+    ]
+}
