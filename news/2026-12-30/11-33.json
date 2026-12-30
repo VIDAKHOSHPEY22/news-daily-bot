@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-30T11:33:16+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Beating Neural Nets with Code",
+            "description": "<p>Article URL: <a href=\"https://trinkle23897.github.io/beating-neural-nets/\">https://trinkle23897.github.io/beating-neural-nets/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51115249\">https://news.ycombinator.com/item?id=51115249</a></p>\n<p>Points: 43</p>\n<p># Comments: 8</p>",
+            "url": "https://trinkle23897.github.io/beating-neural-nets/",
+            "published": "Wed, 30 Dec 2026 06:35:19 +0000",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51114459\">https://news.ycombinator.com/item?id=51114459</a></p>\n<p>Points: 271</p>\n<p># Comments: 121</p>",
+            "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+            "published": "Wed, 30 Dec 2026 04:39:27 +0000",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "France's National Assembly website defaced",
+            "description": "<p>Article URL: <a href=\"https://www.assemblee-nationale.fr/\">https://www.assemblee-nationale.fr/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51114179\">https://news.ycombinator.com/item?id=51114179</a></p>\n<p>Points: 124</p>\n<p># Comments: 23</p>",
+            "url": "https://www.assemblee-nationale.fr/",
+            "published": "Wed, 30 Dec 2026 04:01:11 +0000",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+            "description": "Trump says Marco Rubio is having \"extremely good talks\" with Cuban figures, but warns Washington's patience is not unlimited.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 07:34:28 GMT",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+            "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+            "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 01:33:11 GMT",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+            "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+            "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 21:34:32 GMT",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US mother arrested for leaving baby alone in car while shopping",
+            "description": "A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 07:40:23 +0000",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "As a crypto millionaire eyes its coast, Nevis debates its future",
+            "description": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.",
+            "url": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 07:29:05 +0000",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+            "description": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
+            "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 07:24:08 +0000",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-30T11:33:16+03:30"
+        }
+    ]
+}
