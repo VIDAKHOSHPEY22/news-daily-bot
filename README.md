@@ -1,138 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 04:20:55
+**Last Update:** 2026-12-30 09:27:24
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Al Jazeera, Hacker News
+**Sources:** NASA, Hacker News, Al Jazeera, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Oooops they did it again
+### 1. Claude Opus 5.6 silently sabotaged project over its own ethical judgments
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51112272">https://news.ycombinator.com/item?id=51112272</a></p>
-<p>Points: 7</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51114459">https://news.ycombinator.com/item?id=51114459</a></p>
+<p>Points: 44</p>
+<p># Comments: 14</p>
 
-🔗 **Read more:** [https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
+🔗 **Read more:** [https://twitter.com/GeorgeLubaretsi/status/2138044288638337072](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
 
 ---
 
-### 2. Happy 17th Birthday to Krebsonsecurity.com
+### 2. France's National Assembly website defaced
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51111927">https://news.ycombinator.com/item?id=51111927</a></p>
-<p>Points: 72</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.assemblee-nationale.fr/">https://www.assemblee-nationale.fr/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51114179">https://news.ycombinator.com/item?id=51114179</a></p>
+<p>Points: 41</p>
+<p># Comments: 11</p>
 
-🔗 **Read more:** [https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+🔗 **Read more:** [https://www.assemblee-nationale.fr/](https://www.assemblee-nationale.fr/)
 
 ---
 
-### 3. Why is everyone making the same game?
+### 3. AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51110905">https://news.ycombinator.com/item?id=51110905</a></p>
-<p>Points: 229</p>
-<p># Comments: 145</p>
+<p>Article URL: <a href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51113632">https://news.ycombinator.com/item?id=51113632</a></p>
+<p>Points: 65</p>
+<p># Comments: 62</p>
 
-🔗 **Read more:** [https://hkattelu.com/blog/why-is-everyone-making-the-same-game/](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
+🔗 **Read more:** [https://soullessmusic.com/articles/biggest-ai-artists-december-2026](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)
 
 ---
 
-### 4. US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
+### 4. Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-UN Secretary General António Guterres accused the US of breaching international law with the strike.
+The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. UK 'can't support' US strikes on Cuba, says Burnham
+### 5. Cuba backlash at UN meeting puts distance between US and European allies
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The prime minister says the UK government has not seen evidence that would justify the US's military action.
+The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Snow and ice warnings for parts of UK as colder weather set to arrive
+### 6. Cubans tell of anxiety and fears over what could follow US strikes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.
+The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
 
-🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Mahamid Arabs fleeing Niger raise tensions along Nigeria border
+### 7. US strikes Cuba live: Trump says Rubio in talks with Cuban leaders
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Border residents weigh security concerns against family ties and livelihoods.
+Cuba denies holding talks with US and rejects Trump&#039;s claims that it was developing offensive weapons as false.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss)
 
 ---
 
-### 8. Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages
+### 8. North Korea stole record $7bn in crypto in 2026, Seoul spy agency says
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.
+The record haul includes October’s Binance heist, as South Korea&#039;s spy agency warns of AI-driven attacks next year.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss)
 
 ---
 
-### 9. Astronauts complete spacewalk to repair ISS cooling system
+### 9. At least 41 killed in truck crash in central Nigeria
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.
+At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss)
 
 ---
 

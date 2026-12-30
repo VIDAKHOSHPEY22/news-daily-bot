@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-30T09:27:24+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Hacker News",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/GeorgeLubaretsi/status/2138044288638337072\">https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51114459\">https://news.ycombinator.com/item?id=51114459</a></p>\n<p>Points: 44</p>\n<p># Comments: 14</p>",
+            "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+            "published": "Wed, 30 Dec 2026 04:39:27 +0000",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "France's National Assembly website defaced",
+            "description": "<p>Article URL: <a href=\"https://www.assemblee-nationale.fr/\">https://www.assemblee-nationale.fr/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51114179\">https://news.ycombinator.com/item?id=51114179</a></p>\n<p>Points: 41</p>\n<p># Comments: 11</p>",
+            "url": "https://www.assemblee-nationale.fr/",
+            "published": "Wed, 30 Dec 2026 04:01:11 +0000",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+            "description": "<p>Article URL: <a href=\"https://soullessmusic.com/articles/biggest-ai-artists-december-2026\">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51113632\">https://news.ycombinator.com/item?id=51113632</a></p>\n<p>Points: 65</p>\n<p># Comments: 62</p>",
+            "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+            "published": "Wed, 30 Dec 2026 02:47:06 +0000",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+            "description": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 05:08:30 GMT",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+            "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+            "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 01:33:11 GMT",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+            "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+            "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 21:34:32 GMT",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders",
+            "description": "Cuba denies holding talks with US and rejects Trump&#039;s claims that it was developing offensive weapons as false.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 05:30:00 +0000",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+            "description": "The record haul includes October’s Binance heist, as South Korea&#039;s spy agency warns of AI-driven attacks next year.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 04:59:25 +0000",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "At least 41 killed in truck crash in central Nigeria",
+            "description": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 04:05:12 +0000",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-30T09:27:24+03:30"
+        }
+    ]
+}
