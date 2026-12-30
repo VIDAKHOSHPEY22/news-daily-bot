@@ -1,16 +1,48 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 02:54:15
+**Last Update:** 2026-12-30 04:20:55
 
-**Total News:** 10
+**Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** BBC, NASA, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Why is everyone making the same game?
+### 1. Oooops they did it again
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51112272">https://news.ycombinator.com/item?id=51112272</a></p>
+<p>Points: 7</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
+
+---
+
+### 2. Happy 17th Birthday to Krebsonsecurity.com
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51111927">https://news.ycombinator.com/item?id=51111927</a></p>
+<p>Points: 72</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+
+---
+
+### 3. Why is everyone making the same game?
 
 **Source:** Hacker News
 
@@ -19,42 +51,10 @@
 **Description:**
 <p>Article URL: <a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51110905">https://news.ycombinator.com/item?id=51110905</a></p>
-<p>Points: 85</p>
-<p># Comments: 20</p>
+<p>Points: 229</p>
+<p># Comments: 145</p>
 
 🔗 **Read more:** [https://hkattelu.com/blog/why-is-everyone-making-the-same-game/](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
-
----
-
-### 2. String operations are evil, pick a better data structure instead
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://boppreh.com/strings">https://boppreh.com/strings</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51110347">https://news.ycombinator.com/item?id=51110347</a></p>
-<p>Points: 32</p>
-<p># Comments: 10</p>
-
-🔗 **Read more:** [https://boppreh.com/strings](https://boppreh.com/strings)
-
----
-
-### 3. Simulation of Gravitation
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/">https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51109911">https://news.ycombinator.com/item?id=51109911</a></p>
-<p>Points: 14</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)
 
 ---
 
@@ -97,42 +97,42 @@ Cold weather returns to the UK with a risk of ice and snow over the next few day
 
 ---
 
-### 7. Palestinian-American father held in Israel’s Ofer prison without charge
+### 7. Mahamid Arabs fleeing Niger raise tensions along Nigeria border
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.
+Border residents weigh security concerns against family ties and livelihoods.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss)
 
 ---
 
-### 8. Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?
+### 8. Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.
+US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss](https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss)
 
 ---
 
-### 9. Hezbollah supporters block Beirut roads over push to disarm group
+### 9. Astronauts complete spacewalk to repair ISS cooling system
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.
+NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss)
 
 ---
 
@@ -146,6 +146,32 @@ Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carryin
 Natural event: Severe Storms
 
 🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376)
+
+---
+
+### 11. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 12. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
 
 ---
 

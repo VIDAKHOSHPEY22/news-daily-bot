@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-30T04:20:55+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "NASA",
+        "Al Jazeera",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Oooops they did it again",
+            "description": "<p>Article URL: <a href=\"https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6\">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51112272\">https://news.ycombinator.com/item?id=51112272</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+            "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+            "published": "Wed, 30 Dec 2026 00:04:58 +0000",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Happy 17th Birthday to Krebsonsecurity.com",
+            "description": "<p>Article URL: <a href=\"https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/\">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51111927\">https://news.ycombinator.com/item?id=51111927</a></p>\n<p>Points: 72</p>\n<p># Comments: 1</p>",
+            "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+            "published": "Tue, 29 Dec 2026 23:33:38 +0000",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Why is everyone making the same game?",
+            "description": "<p>Article URL: <a href=\"https://hkattelu.com/blog/why-is-everyone-making-the-same-game/\">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51110905\">https://news.ycombinator.com/item?id=51110905</a></p>\n<p>Points: 229</p>\n<p># Comments: 145</p>",
+            "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+            "published": "Tue, 29 Dec 2026 22:09:08 +0000",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+            "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 20:40:58 GMT",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+            "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+            "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 15:51:58 GMT",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+            "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+            "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+            "published": "Tue, 29 Dec 2026 16:09:29 GMT",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+            "description": "Border residents weigh security concerns against family ties and livelihoods.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 00:01:08 +0000",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+            "description": "US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 00:00:00 +0000",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Astronauts complete spacewalk to repair ISS cooling system",
+            "description": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+            "published": "Tue, 29 Dec 2026 23:58:34 +0000",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Tropical Cyclone 08P",
+            "description": "Natural event: Severe Storms",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
+            "published": "2026-12-22T06:00:00Z",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-30T04:20:55+03:30"
+        }
+    ]
+}
