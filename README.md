@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-30 17:32:25
+**Last Update:** 2026-12-30 19:48:52
 
 **Total News:** 12
 
-**Sources:** NASA, Hacker News, BBC, Al Jazeera
+**Sources:** Hacker News, NASA, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. The end of coding, and the beginning of doing
+### 1. Who Gets the Moon's Radio Spectrum?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/">https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51118354">https://news.ycombinator.com/item?id=51118354</a></p>
-<p>Points: 32</p>
-<p># Comments: 34</p>
+<p>Article URL: <a href="https://spectrum.ieee.org/moon-radio-spectrum">https://spectrum.ieee.org/moon-radio-spectrum</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51119713">https://news.ycombinator.com/item?id=51119713</a></p>
+<p>Points: 11</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/)
+🔗 **Read more:** [https://spectrum.ieee.org/moon-radio-spectrum](https://spectrum.ieee.org/moon-radio-spectrum)
 
 ---
 
-### 2. 1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives
+### 2. Debunking the cats vs. snakes response time myth
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.youtube.com/watch?v=JqJ159pngY8">https://www.youtube.com/watch?v=JqJ159pngY8</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51118309">https://news.ycombinator.com/item?id=51118309</a></p>
-<p>Points: 8</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/">https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51119282">https://news.ycombinator.com/item?id=51119282</a></p>
+<p>Points: 35</p>
+<p># Comments: 23</p>
 
-🔗 **Read more:** [https://www.youtube.com/watch?v=JqJ159pngY8](https://www.youtube.com/watch?v=JqJ159pngY8)
+🔗 **Read more:** [https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
 
 ---
 
-### 3. Show HN: Websites that closed for the holidays for security reasons
+### 3. 'I'd like to speak to a human.' In California, that will soon be a right
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/">https://www.adriankrebs.ch/blog/holiday-shutdowns/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51117176">https://news.ycombinator.com/item?id=51117176</a></p>
-<p>Points: 117</p>
-<p># Comments: 77</p>
+<p>Article URL: <a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/">https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51119124">https://news.ycombinator.com/item?id=51119124</a></p>
+<p>Points: 45</p>
+<p># Comments: 32</p>
 
-🔗 **Read more:** [https://www.adriankrebs.ch/blog/holiday-shutdowns/](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+🔗 **Read more:** [https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/)
 
 ---
 
@@ -97,42 +97,42 @@ Oleh Tokar divides his days and nights between working backstage and hunting dow
 
 ---
 
-### 7. Train crashes into SUV stuck on railway tracks in New York
+### 7. Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Footage captures the moment a train slams into an SUV stuck on a railway track in New York.
+Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss)
 
 ---
 
-### 8. Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil
+### 8. Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.
+Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss](https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss)
 
 ---
 
-### 9. How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report
+### 9. Indian airline SpiceJet extends flight suspensions as financial woes deepen
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.
+SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss)
 
 ---
 

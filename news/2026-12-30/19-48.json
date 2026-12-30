@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-30T19:48:52+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Who Gets the Moon's Radio Spectrum?",
+            "description": "<p>Article URL: <a href=\"https://spectrum.ieee.org/moon-radio-spectrum\">https://spectrum.ieee.org/moon-radio-spectrum</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51119713\">https://news.ycombinator.com/item?id=51119713</a></p>\n<p>Points: 11</p>\n<p># Comments: 0</p>",
+            "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+            "published": "Wed, 30 Dec 2026 15:06:49 +0000",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Debunking the cats vs. snakes response time myth",
+            "description": "<p>Article URL: <a href=\"https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/\">https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51119282\">https://news.ycombinator.com/item?id=51119282</a></p>\n<p>Points: 35</p>\n<p># Comments: 23</p>",
+            "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+            "published": "Wed, 30 Dec 2026 14:28:52 +0000",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+            "description": "<p>Article URL: <a href=\"https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/\">https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51119124\">https://news.ycombinator.com/item?id=51119124</a></p>\n<p>Points: 45</p>\n<p># Comments: 32</p>",
+            "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+            "published": "Wed, 30 Dec 2026 14:15:09 +0000",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+            "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 07:34:28 GMT",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+            "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 13:14:06 GMT",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+            "description": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+            "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 13:02:34 GMT",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+            "description": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 15:31:35 +0000",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+            "description": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 15:25:56 +0000",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+            "description": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
+            "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+            "published": "Wed, 30 Dec 2026 15:08:04 +0000",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-30T19:48:52+03:30"
+        }
+    ]
+}
