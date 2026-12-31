@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-31T22:23:52+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+            "description": "<p>Article URL: <a href=\"https://packages.ubuntu.com/\">https://packages.ubuntu.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51136376\">https://news.ycombinator.com/item?id=51136376</a></p>\n<p>Points: 27</p>\n<p># Comments: 9</p>",
+            "url": "https://packages.ubuntu.com/",
+            "published": "Thu, 31 Dec 2026 18:04:40 +0000",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Most frontier labs are tracking you, and you cannot stop them",
+            "description": "<p>Article URL: <a href=\"https://awfulaitools.com/blog\">https://awfulaitools.com/blog</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51135759\">https://news.ycombinator.com/item?id=51135759</a></p>\n<p>Points: 225</p>\n<p># Comments: 99</p>",
+            "url": "https://awfulaitools.com/blog",
+            "published": "Thu, 31 Dec 2026 17:22:05 +0000",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "US National Debt Reaches $40.86T",
+            "description": "<p>Article URL: <a href=\"https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708\">https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51135704\">https://news.ycombinator.com/item?id=51135704</a></p>\n<p>Points: 31</p>\n<p># Comments: 20</p>",
+            "url": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
+            "published": "Thu, 31 Dec 2026 17:18:23 +0000",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+            "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 17:53:40 GMT",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 07:20:23 GMT",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+            "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+            "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 08:35:33 GMT",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+            "description": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+            "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 18:20:35 +0000",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Cuba deploys military vehicle in Havana after US strike",
+            "description": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 18:16:35 +0000",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+            "description": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 18:13:52 +0000",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-31T22:23:52+03:30"
+        }
+    ]
+}

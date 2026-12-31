@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 22:04:14
+**Last Update:** 2026-12-31 22:23:52
 
 **Total News:** 12
 
-**Sources:** Hacker News, NASA, Al Jazeera, BBC
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
@@ -19,42 +19,42 @@
 **Description:**
 <p>Article URL: <a href="https://packages.ubuntu.com/">https://packages.ubuntu.com/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51136376">https://news.ycombinator.com/item?id=51136376</a></p>
-<p>Points: 17</p>
-<p># Comments: 6</p>
+<p>Points: 27</p>
+<p># Comments: 9</p>
 
 🔗 **Read more:** [https://packages.ubuntu.com/](https://packages.ubuntu.com/)
 
 ---
 
-### 2. Anthropic is f***ing done
+### 2. Most frontier labs are tracking you, and you cannot stop them
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://twitter.com/atmoio/status/2138267028167467154">https://twitter.com/atmoio/status/2138267028167467154</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51136327">https://news.ycombinator.com/item?id=51136327</a></p>
-<p>Points: 11</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://awfulaitools.com/blog">https://awfulaitools.com/blog</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51135759">https://news.ycombinator.com/item?id=51135759</a></p>
+<p>Points: 225</p>
+<p># Comments: 99</p>
 
-🔗 **Read more:** [https://twitter.com/atmoio/status/2138267028167467154](https://twitter.com/atmoio/status/2138267028167467154)
+🔗 **Read more:** [https://awfulaitools.com/blog](https://awfulaitools.com/blog)
 
 ---
 
-### 3. Google Glasses
+### 3. US National Debt Reaches $40.86T
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://glasses.google/">https://glasses.google/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51136215">https://news.ycombinator.com/item?id=51136215</a></p>
-<p>Points: 57</p>
-<p># Comments: 54</p>
+<p>Article URL: <a href="https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708">https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51135704">https://news.ycombinator.com/item?id=51135704</a></p>
+<p>Points: 31</p>
+<p># Comments: 20</p>
 
-🔗 **Read more:** [https://glasses.google/](https://glasses.google/)
+🔗 **Read more:** [https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708](https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708)
 
 ---
 
@@ -97,42 +97,42 @@ Following the US airstrikes on Cuba, people on the island worry about what may l
 
 ---
 
-### 7. World welcomes 2027 with fireworks, music and traditional ceremonies
+### 7. Trump signs law targeting Chinese vehicle technology over US security fears
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.
+The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss)
 
 ---
 
-### 8. 2026 in review: Wars, elections and the year’s biggest stories
+### 8. Cuba deploys military vehicle in Havana after US strike
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.
+Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss)
 
 ---
 
-### 9. What’s next for the global economy in 2027?
+### 9. Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.
+US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss](https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss)
 
 ---
 
