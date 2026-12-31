@@ -1,0 +1,93 @@
+{
+    "update_time": "2026-12-31T14:49:08+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Hacker News",
+        "BBC",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tell HN: Happy New Year",
+            "description": "<p>from sympy import nextprime<p>print(nextprime(2017))</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130763\">https://news.ycombinator.com/item?id=51130763</a></p>\n<p>Points: 71</p>\n<p># Comments: 21</p>",
+            "url": "https://news.ycombinator.com/item?id=51130763",
+            "published": "Thu, 31 Dec 2026 10:11:24 +0000",
+            "fetched": "2026-12-31T14:49:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+            "description": "<p>Article URL: <a href=\"https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite\">https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130327\">https://news.ycombinator.com/item?id=51130327</a></p>\n<p>Points: 104</p>\n<p># Comments: 66</p>",
+            "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+            "published": "Thu, 31 Dec 2026 09:16:33 +0000",
+            "fetched": "2026-12-31T14:49:08+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Claude Sift Beacon Evidence",
+            "description": "<p>Article URL: <a href=\"https://github.com/DavidBellamy/claude-sift-beacon-evidence\">https://github.com/DavidBellamy/claude-sift-beacon-evidence</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130170\">https://news.ycombinator.com/item?id=51130170</a></p>\n<p>Points: 294</p>\n<p># Comments: 108</p>",
+            "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+            "published": "Thu, 31 Dec 2026 08:50:46 +0000",
+            "fetched": "2026-12-31T14:49:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+            "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 23:56:58 GMT",
+            "fetched": "2026-12-31T14:49:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+            "description": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 10:56:55 GMT",
+            "fetched": "2026-12-31T14:49:08+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 07:20:23 GMT",
+            "fetched": "2026-12-31T14:49:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Photos: New Year 2027 celebrations around the world",
+            "description": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+            "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 10:38:07 +0000",
+            "fetched": "2026-12-31T14:49:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+            "description": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 10:37:01 +0000",
+            "fetched": "2026-12-31T14:49:08+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+            "description": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 09:56:24 +0000",
+            "fetched": "2026-12-31T14:49:08+03:30"
+        }
+    ]
+}
