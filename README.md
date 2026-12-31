@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 01:45:06
+**Last Update:** 2026-12-31 05:53:52
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** NASA, BBC, Al Jazeera, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Cryptography's Main-Character-Syndrome Problem
+### 1. Tactical Lessons of the Gaza War: 2023-2026 [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html">https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125003">https://news.ycombinator.com/item?id=51125003</a></p>
-<p>Points: 3</p>
+<p>Article URL: <a href="https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf">https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127563">https://news.ycombinator.com/item?id=51127563</a></p>
+<p>Points: 4</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
+🔗 **Read more:** [https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf](https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf)
 
 ---
 
-### 2. Grace: a systems language that proves its own code
+### 2. Computer, Please
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://grace.egoist.dev/">https://grace.egoist.dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51124433">https://news.ycombinator.com/item?id=51124433</a></p>
-<p>Points: 8</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://computerplease.dev/">https://computerplease.dev/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127216">https://news.ycombinator.com/item?id=51127216</a></p>
+<p>Points: 11</p>
+<p># Comments: 8</p>
 
-🔗 **Read more:** [https://grace.egoist.dev/](https://grace.egoist.dev/)
+🔗 **Read more:** [https://computerplease.dev/](https://computerplease.dev/)
 
 ---
 
-### 3. Nobody asked for this AI future
+### 3. How to install Anubis on SteamOS
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future">https://www.natesilver.net/p/nobody-asked-for-this-ai-future</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51123733">https://news.ycombinator.com/item?id=51123733</a></p>
-<p>Points: 126</p>
-<p># Comments: 93</p>
+<p>Article URL: <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125868">https://news.ycombinator.com/item?id=51125868</a></p>
+<p>Points: 60</p>
+<p># Comments: 25</p>
 
-🔗 **Read more:** [https://www.natesilver.net/p/nobody-asked-for-this-ai-future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
+🔗 **Read more:** [https://xeiaso.net/blog/2026/anubis-steam-deck/](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 
 ---
 
-### 4. Second 48-hour ceasefire between Ukraine and Russia takes effect
+### 4. Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Mums who pushed for online safety changes get New Year Honours
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Second 48-hour ceasefire between Ukraine and Russia takes effect
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ The New Year truce, which is due to remain in place until the evening of 1 Janua
 
 ---
 
-### 5. Watch: Ukrainians hope for respite as two-day ceasefire begins
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Cuba 'will not kneel before the empire', President Díaz-Canel says
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Sudan presents UN with evidence of drone attacks from Ethiopia
+### 7. UN calls for ‘urgent action’ over Cuba opposition leader’s detention
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.
+Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss)
 
 ---
 
-### 8. ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel
+### 8. Israeli drone strikes Syrian passenger bus in north Lebanon
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.
+An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss](https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss)
 
 ---
 
-### 9. Will the US strike on Cuba bolster China’s claim on Taiwan?
+### 9. Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Trump seems to have thrown his weight behind Beijing on the issue.
+Al Jazeera&#039;s Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss](https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss)
 
 ---
 
