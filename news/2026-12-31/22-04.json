@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-31T22:04:14+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Hacker News",
+        "NASA",
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+            "description": "<p>Article URL: <a href=\"https://packages.ubuntu.com/\">https://packages.ubuntu.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51136376\">https://news.ycombinator.com/item?id=51136376</a></p>\n<p>Points: 17</p>\n<p># Comments: 6</p>",
+            "url": "https://packages.ubuntu.com/",
+            "published": "Thu, 31 Dec 2026 18:04:40 +0000",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic is f***ing done",
+            "description": "<p>Article URL: <a href=\"https://twitter.com/atmoio/status/2138267028167467154\">https://twitter.com/atmoio/status/2138267028167467154</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51136327\">https://news.ycombinator.com/item?id=51136327</a></p>\n<p>Points: 11</p>\n<p># Comments: 1</p>",
+            "url": "https://twitter.com/atmoio/status/2138267028167467154",
+            "published": "Thu, 31 Dec 2026 18:00:35 +0000",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Google Glasses",
+            "description": "<p>Article URL: <a href=\"https://glasses.google/\">https://glasses.google/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51136215\">https://news.ycombinator.com/item?id=51136215</a></p>\n<p>Points: 57</p>\n<p># Comments: 54</p>",
+            "url": "https://glasses.google/",
+            "published": "Thu, 31 Dec 2026 17:52:21 +0000",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+            "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 17:53:40 GMT",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 07:20:23 GMT",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+            "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+            "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 08:35:33 GMT",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+            "description": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 18:01:29 +0000",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "2026 in review: Wars, elections and the year’s biggest stories",
+            "description": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 17:06:28 +0000",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "What’s next for the global economy in 2027?",
+            "description": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+            "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 17:00:00 +0000",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-31T22:04:14+03:30"
+        }
+    ]
+}
