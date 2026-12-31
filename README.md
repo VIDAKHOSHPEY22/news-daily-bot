@@ -1,32 +1,16 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 05:53:52
+**Last Update:** 2026-12-31 06:21:25
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Al Jazeera, Hacker News
+**Sources:** Al Jazeera, BBC, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Tactical Lessons of the Gaza War: 2023-2026 [pdf]
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf">https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127563">https://news.ycombinator.com/item?id=51127563</a></p>
-<p>Points: 4</p>
-<p># Comments: 0</p>
-
-🔗 **Read more:** [https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf](https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf)
-
----
-
-### 2. Computer, Please
+### 1. Computer, Please
 
 **Source:** Hacker News
 
@@ -35,10 +19,26 @@
 **Description:**
 <p>Article URL: <a href="https://computerplease.dev/">https://computerplease.dev/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127216">https://news.ycombinator.com/item?id=51127216</a></p>
-<p>Points: 11</p>
-<p># Comments: 8</p>
+<p>Points: 20</p>
+<p># Comments: 11</p>
 
 🔗 **Read more:** [https://computerplease.dev/](https://computerplease.dev/)
+
+---
+
+### 2. Anthropic replaced the spyware Umber Finch with another: Glistening Summit
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/">https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127182">https://news.ycombinator.com/item?id=51127182</a></p>
+<p>Points: 56</p>
+<p># Comments: 9</p>
+
+🔗 **Read more:** [https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)
 
 ---
 
@@ -51,7 +51,7 @@
 **Description:**
 <p>Article URL: <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125868">https://news.ycombinator.com/item?id=51125868</a></p>
-<p>Points: 60</p>
+<p>Points: 62</p>
 <p># Comments: 25</p>
 
 🔗 **Read more:** [https://xeiaso.net/blog/2026/anubis-steam-deck/](https://xeiaso.net/blog/2026/anubis-steam-deck/)
@@ -97,42 +97,42 @@ The New Year truce, which is due to remain in place until the evening of 1 Janua
 
 ---
 
-### 7. UN calls for ‘urgent action’ over Cuba opposition leader’s detention
+### 7. Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.
+Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss)
 
 ---
 
-### 8. Israeli drone strikes Syrian passenger bus in north Lebanon
+### 8. Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.
+Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss)
 
 ---
 
-### 9. Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan
+### 9. New report sheds light on Epstein abuses at Zorro Ranch in New Mexico
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera&#039;s Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.
+The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss)
 
 ---
 

@@ -1,0 +1,121 @@
+{
+    "update_time": "2026-12-31T06:21:25+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "Hacker News",
+        "NASA"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Computer, Please",
+            "description": "<p>Article URL: <a href=\"https://computerplease.dev/\">https://computerplease.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51127216\">https://news.ycombinator.com/item?id=51127216</a></p>\n<p>Points: 20</p>\n<p># Comments: 11</p>",
+            "url": "https://computerplease.dev/",
+            "published": "Thu, 31 Dec 2026 01:19:32 +0000",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+            "description": "<p>Article URL: <a href=\"https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/\">https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51127182\">https://news.ycombinator.com/item?id=51127182</a></p>\n<p>Points: 56</p>\n<p># Comments: 9</p>",
+            "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+            "published": "Thu, 31 Dec 2026 01:14:32 +0000",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "How to install Anubis on SteamOS",
+            "description": "<p>Article URL: <a href=\"https://xeiaso.net/blog/2026/anubis-steam-deck/\">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125868\">https://news.ycombinator.com/item?id=51125868</a></p>\n<p>Points: 62</p>\n<p># Comments: 25</p>",
+            "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+            "published": "Wed, 30 Dec 2026 23:00:52 +0000",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+            "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+            "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 23:56:58 GMT",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Mums who pushed for online safety changes get New Year Honours",
+            "description": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+            "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 22:32:39 GMT",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+            "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "published": "Wed, 30 Dec 2026 21:03:27 GMT",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+            "description": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 02:33:12 +0000",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+            "description": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 02:27:02 +0000",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+            "description": "The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 02:26:07 +0000",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2026-12-31T06:21:25+03:30"
+        }
+    ]
+}
