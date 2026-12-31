@@ -1,60 +1,61 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 06:21:25
+**Last Update:** 2026-12-31 14:00:19
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** Al Jazeera, BBC, Hacker News, NASA
+**Sources:** BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Computer, Please
+### 1. Tell HN: Happy New Year
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://computerplease.dev/">https://computerplease.dev/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127216">https://news.ycombinator.com/item?id=51127216</a></p>
-<p>Points: 20</p>
-<p># Comments: 11</p>
+<p>from sympy import nextprime<p>print(nextprime(2017))</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51130763">https://news.ycombinator.com/item?id=51130763</a></p>
+<p>Points: 6</p>
+<p># Comments: 2</p>
 
-🔗 **Read more:** [https://computerplease.dev/](https://computerplease.dev/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51130763](https://news.ycombinator.com/item?id=51130763)
 
 ---
 
-### 2. Anthropic replaced the spyware Umber Finch with another: Glistening Summit
+### 2. ARTEX attacks and how to stop them
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/">https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51127182">https://news.ycombinator.com/item?id=51127182</a></p>
-<p>Points: 56</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://stopartex.com/ttps">https://stopartex.com/ttps</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51130541">https://news.ycombinator.com/item?id=51130541</a></p>
+<p>Points: 15</p>
+<p># Comments: 17</p>
 
-🔗 **Read more:** [https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)
+🔗 **Read more:** [https://stopartex.com/ttps](https://stopartex.com/ttps)
 
 ---
 
-### 3. How to install Anubis on SteamOS
+### 3. Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">https://xeiaso.net/blog/2026/anubis-steam-deck/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51125868">https://news.ycombinator.com/item?id=51125868</a></p>
-<p>Points: 62</p>
-<p># Comments: 25</p>
+<p>Article URL: <a href="https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite">https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51130327">https://news.ycombinator.com/item?id=51130327</a></p>
+<p>Points: 29</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://xeiaso.net/blog/2026/anubis-steam-deck/](https://xeiaso.net/blog/2026/anubis-steam-deck/)
+🔗 **Read more:** [https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
 
 ---
 
@@ -65,113 +66,74 @@
 **Category:** world
 
 **Description:**
-Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.
+Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 5. Mums who pushed for online safety changes get New Year Honours
+### 5. Dozens feared dead after avalanche buries Kashmir village
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.
+Rescue teams are trying to reach the area and the death toll has not yet been confirmed.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Second 48-hour ceasefire between Ukraine and Russia takes effect
+### 6. Trump signs legislation to ban Chinese cars from US market
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.
+The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule
+### 7. Handala rises over Istanbul ahead of New Year’s Day Palestine march
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.
+An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss)
 
 ---
 
-### 8. Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request
+### 8. What’s next for the global economy in 2027?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.
+A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss](https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss)
 
 ---
 
-### 9. New report sheds light on Epstein abuses at Zorro Ranch in New Mexico
+### 9. Palestinians hope 2027 finally brings peace after years of Israel’s war
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The New Mexico Survivors Truth Commission blasts law enforcement for failures that helped Epstein evade scrutiny.
+After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss)
-
----
-
-### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
-
----
-
-### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss)
 
 ---
 
