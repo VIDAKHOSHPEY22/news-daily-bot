@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-01 21:07:15
+**Last Update:** 2027-01-02 02:57:12
 
 **Total News:** 12
 
-**Sources:** NASA, BBC, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. I Built an Image Forensics Tool. Then It Lost a Boat
+### 1. Is there anything left in the dream of cold fusion?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/">https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51149053">https://news.ycombinator.com/item?id=51149053</a></p>
-<p>Points: 3</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/">https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153027">https://news.ycombinator.com/item?id=51153027</a></p>
+<p>Points: 20</p>
+<p># Comments: 10</p>
 
-🔗 **Read more:** [https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/](https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/)
+🔗 **Read more:** [https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
 
 ---
 
-### 2. TRELLIS.3
+### 2. Weirdstuff Warehouse Reopens
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://microsoft.github.io/TRELLIS.3/">https://microsoft.github.io/TRELLIS.3/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148915">https://news.ycombinator.com/item?id=51148915</a></p>
-<p>Points: 25</p>
-<p># Comments: 9</p>
-
-🔗 **Read more:** [https://microsoft.github.io/TRELLIS.3/](https://microsoft.github.io/TRELLIS.3/)
-
----
-
-### 3. A list of disposable email domains
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://github.com/disposable-email-domains/disposable-email-domains">https://github.com/disposable-email-domains/disposable-email-domains</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148908">https://news.ycombinator.com/item?id=51148908</a></p>
-<p>Points: 8</p>
+<p>Article URL: <a href="https://weirdstuff.com/">https://weirdstuff.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51152947">https://news.ycombinator.com/item?id=51152947</a></p>
+<p>Points: 20</p>
 <p># Comments: 4</p>
 
-🔗 **Read more:** [https://github.com/disposable-email-domains/disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains)
+🔗 **Read more:** [https://weirdstuff.com/](https://weirdstuff.com/)
 
 ---
 
-### 4. Energy bills rise for millions as price cap jumps by 26%
+### 3. Helios (YC F26) Is Hiring a Founding Engineer in Boston
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.heliosinc.ai/engineer">https://www.heliosinc.ai/engineer</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51152127">https://news.ycombinator.com/item?id=51152127</a></p>
+<p>Points: 0</p>
+<p># Comments: 0</p>
+
+🔗 **Read more:** [https://www.heliosinc.ai/engineer](https://www.heliosinc.ai/engineer)
+
+---
+
+### 4. Staff temporarily pulled out of UK embassy in Iran, says Foreign Office
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The move came before reports in Iran of explosions in cities across the country on Friday night.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Storm Eric brings snow and ice for parts of the UK
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Energy bills rise for millions as price cap jumps by 26%
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 
 ---
 
-### 5. Watch: BBC reports from inside Havana shipyard targeted by US strikes
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Kashmir villagers tell BBC they dug for avalanche survivors for days
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Israeli tanks advance in southern Syria on first day of 2027
+### 7. UK migrant crossings fall to lowest level in six years in 2026
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027
+About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss)
 
 ---
 
-### 8. Chinese astronauts ring in 2027 from orbit
+### 8. Did Iran supply Cuba with drones? What we know about US claims
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.
+The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss](https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss)
 
 ---
 
-### 9. Franklin expedition wreck dives paused: What it means for the mystery
+### 9. Several injured after truck explodes in New York
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.
+At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.
 
-🔗 **Read more:** [https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss](https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss)
 
 ---
 

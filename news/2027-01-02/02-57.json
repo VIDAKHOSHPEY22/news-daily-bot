@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-02T02:57:12+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "NASA",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Is there anything left in the dream of cold fusion?",
+            "description": "<p>Article URL: <a href=\"https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/\">https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51153027\">https://news.ycombinator.com/item?id=51153027</a></p>\n<p>Points: 20</p>\n<p># Comments: 10</p>",
+            "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+            "published": "Fri, 01 Jan 2027 22:25:11 +0000",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Weirdstuff Warehouse Reopens",
+            "description": "<p>Article URL: <a href=\"https://weirdstuff.com/\">https://weirdstuff.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51152947\">https://news.ycombinator.com/item?id=51152947</a></p>\n<p>Points: 20</p>\n<p># Comments: 4</p>",
+            "url": "https://weirdstuff.com/",
+            "published": "Fri, 01 Jan 2027 22:17:40 +0000",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+            "description": "<p>Article URL: <a href=\"https://www.heliosinc.ai/engineer\">https://www.heliosinc.ai/engineer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51152127\">https://news.ycombinator.com/item?id=51152127</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+            "url": "https://www.heliosinc.ai/engineer",
+            "published": "Fri, 01 Jan 2027 21:00:50 +0000",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+            "description": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+            "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 23:06:33 GMT",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Storm Eric brings snow and ice for parts of the UK",
+            "description": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+            "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 19:31:21 GMT",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "description": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 10:43:50 GMT",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "UK migrant crossings fall to lowest level in six years in 2026",
+            "description": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 22:52:42 +0000",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Did Iran supply Cuba with drones? What we know about US claims",
+            "description": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+            "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 22:32:50 +0000",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Several injured after truck explodes in New York",
+            "description": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 21:49:52 +0000",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-02T02:57:12+03:30"
+        }
+    ]
+}
