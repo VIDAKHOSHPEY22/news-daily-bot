@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-01T12:05:02+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "BBC",
+        "Hacker News",
+        "NASA",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+            "description": "<p>Article URL: <a href=\"https://github.com/openai/codex/issues/71902\">https://github.com/openai/codex/issues/71902</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51143884\">https://news.ycombinator.com/item?id=51143884</a></p>\n<p>Points: 37</p>\n<p># Comments: 9</p>",
+            "url": "https://github.com/openai/codex/issues/71902",
+            "published": "Fri, 01 Jan 2027 07:21:10 +0000",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+            "description": "<p>Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.<p>Try me here: <a href=\"https://henrygetz.github.io/PhotoBomb3D/\" rel=\"nofollow\">https://henrygetz.github.io/PhotoBomb3D/</a><p>I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution.<p>I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique.<p>I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added Minecraft block and head integration for fun, along with some folding animations in case you've never made one of these before, so it's really easy. In addition, I added the ability for it to project out from HDRIs and textures of things like planets. It easily supports visualizing texture changes and seeing how they will look on the final folded model, which I found incredibly helpful for my own use case.<p>I'm really happy with how it turned out on both desktop and mobile. I hope it's helpful and interesting to you, and I would love any comments or feedback you guys have!<p>Happy folding!<p>(yes this is a new account post, sorry! I've read a lot of posts and things in the past years, just never had a reason to create an account)</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51143447\">https://news.ycombinator.com/item?id=51143447</a></p>\n<p>Points: 24</p>\n<p># Comments: 1</p>",
+            "url": "https://henrygetz.github.io/PhotoBomb3D/",
+            "published": "Fri, 01 Jan 2027 06:00:27 +0000",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+            "description": "<p>Article URL: <a href=\"https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/\">https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51143406\">https://news.ycombinator.com/item?id=51143406</a></p>\n<p>Points: 81</p>\n<p># Comments: 16</p>",
+            "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+            "published": "Fri, 01 Jan 2027 05:54:22 +0000",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+            "description": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 22:01:34 GMT",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as new price cap kicks in",
+            "description": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 00:03:35 GMT",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+            "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+            "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 08:26:42 GMT",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "From Havana: Cuba on edge amid fears of another US attack",
+            "description": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 08:12:45 +0000",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran to host foreign ministers of five nations for regional security talks",
+            "description": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 08:07:19 +0000",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+            "description": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
+            "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 07:19:03 +0000",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-01T12:05:02+03:30"
+        }
+    ]
+}
