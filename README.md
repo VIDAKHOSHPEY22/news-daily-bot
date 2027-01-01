@@ -1,64 +1,92 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2026-12-31 22:23:52
+**Last Update:** 2027-01-01 03:43:31
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** Al Jazeera, BBC, NASA, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. Packages.ubuntu.com certificate expired on 12/30/2026
+### 1. Ask HN: What explains Anthropic's recent string of unpopular decisions?
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://packages.ubuntu.com/">https://packages.ubuntu.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51136376">https://news.ycombinator.com/item?id=51136376</a></p>
-<p>Points: 27</p>
-<p># Comments: 9</p>
+<p>Over the past month, many Anthropic decisions have completely changed how I see the company:<p>- An Anthropic RL researcher wrote in a since-deleted personal post that "Claude should be allowed to kill in some circumstances," and later that "The elite who are in control do not need to be human" (https://x.com/mgrczyk/status/2136614860826067238). Anthropic's communications head said the first post was not OK (https://x.com/edwinarbus/status/2137292865768436062).<p>- Anthropic ran an undisclosed test in Claude Desktop (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it (https://x.com/WildVariable01/status/2137028909870858703), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary.<p>- Anthropic expanded its safeguards (https://www.anthropic.com/news/claude-opus-5-6). This blocks legitimate work (https://news.ycombinator.com/item?id=50968353), and a preprint (https://arxiv.org/abs/2612.42575) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5.<p>- Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research (https://www.anthropic.com/news/expanding-safeguards-ai-research), but Anthropic's internal research models have no such limit.<p>Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs.<p>What do you think is driving this? Is it a change in direction?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51140488">https://news.ycombinator.com/item?id=51140488</a></p>
+<p>Points: 8</p>
+<p># Comments: 6</p>
 
-🔗 **Read more:** [https://packages.ubuntu.com/](https://packages.ubuntu.com/)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51140488](https://news.ycombinator.com/item?id=51140488)
 
 ---
 
-### 2. Most frontier labs are tracking you, and you cannot stop them
+### 2. Plaud – Cybersecurity Incident
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://awfulaitools.com/blog">https://awfulaitools.com/blog</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51135759">https://news.ycombinator.com/item?id=51135759</a></p>
-<p>Points: 225</p>
-<p># Comments: 99</p>
+<p>Article URL: <a href="https://security.plaud.ai/notice">https://security.plaud.ai/notice</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51140232">https://news.ycombinator.com/item?id=51140232</a></p>
+<p>Points: 12</p>
+<p># Comments: 5</p>
 
-🔗 **Read more:** [https://awfulaitools.com/blog](https://awfulaitools.com/blog)
+🔗 **Read more:** [https://security.plaud.ai/notice](https://security.plaud.ai/notice)
 
 ---
 
-### 3. US National Debt Reaches $40.86T
+### 3. Tattle HN: Opus 5.5 is aggressivly checking licenses
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708">https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51135704">https://news.ycombinator.com/item?id=51135704</a></p>
-<p>Points: 31</p>
-<p># Comments: 20</p>
+<p>Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.<p>I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<p>Pretty much untrustable now... Maybe I'll switch to codex.</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51139671">https://news.ycombinator.com/item?id=51139671</a></p>
+<p>Points: 128</p>
+<p># Comments: 82</p>
 
-🔗 **Read more:** [https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708](https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708)
+🔗 **Read more:** [https://news.ycombinator.com/item?id=51139671](https://news.ycombinator.com/item?id=51139671)
 
 ---
 
-### 4. At least 31 dead and dozens missing after avalanche buries Kashmir village
+### 4. Watch: Fireworks, drones and bell tolling at new year celebrations across the world
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Asia, Middle East, Africa and large parts of Europe have welcomed 2027.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Energy bills rise for millions as new price cap kicks in
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. At least 31 dead and dozens missing after avalanche buries Kashmir village
 
 **Source:** BBC
 
@@ -71,68 +99,42 @@ Search and rescue operations are continuing after a massive avalanche struck a r
 
 ---
 
-### 5. Trump signs legislation to ban Chinese cars from US market
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Following the US airstrikes on Cuba, people on the island worry about what may lie in store.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Trump signs law targeting Chinese vehicle technology over US security fears
+### 7. Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.
+Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.
 
-🔗 **Read more:** [https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss](https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss)
 
 ---
 
-### 8. Cuba deploys military vehicle in Havana after US strike
+### 8. China’s Xi urges Taiwanese to support ‘reunification’ in New Year address
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.
+Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss)
 
 ---
 
-### 9. Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace
+### 9. DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.
+Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss)
 
 ---
 

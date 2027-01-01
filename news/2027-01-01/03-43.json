@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-01T03:43:31+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC",
+        "NASA",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+            "description": "<p>Over the past month, many Anthropic decisions have completely changed how I see the company:<p>- An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" (https://x.com/mgrczyk/status/2136614860826067238). Anthropic's communications head said the first post was not OK (https://x.com/edwinarbus/status/2137292865768436062).<p>- Anthropic ran an undisclosed test in Claude Desktop (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it (https://x.com/WildVariable01/status/2137028909870858703), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary.<p>- Anthropic expanded its safeguards (https://www.anthropic.com/news/claude-opus-5-6). This blocks legitimate work (https://news.ycombinator.com/item?id=50968353), and a preprint (https://arxiv.org/abs/2612.42575) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5.<p>- Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research (https://www.anthropic.com/news/expanding-safeguards-ai-research), but Anthropic's internal research models have no such limit.<p>Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs.<p>What do you think is driving this? Is it a change in direction?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51140488\">https://news.ycombinator.com/item?id=51140488</a></p>\n<p>Points: 8</p>\n<p># Comments: 6</p>",
+            "url": "https://news.ycombinator.com/item?id=51140488",
+            "published": "Thu, 31 Dec 2026 23:58:38 +0000",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Plaud – Cybersecurity Incident",
+            "description": "<p>Article URL: <a href=\"https://security.plaud.ai/notice\">https://security.plaud.ai/notice</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51140232\">https://news.ycombinator.com/item?id=51140232</a></p>\n<p>Points: 12</p>\n<p># Comments: 5</p>",
+            "url": "https://security.plaud.ai/notice",
+            "published": "Thu, 31 Dec 2026 23:32:05 +0000",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+            "description": "<p>Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.<p>I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<p>Pretty much untrustable now... Maybe I'll switch to codex.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139671\">https://news.ycombinator.com/item?id=51139671</a></p>\n<p>Points: 128</p>\n<p># Comments: 82</p>",
+            "url": "https://news.ycombinator.com/item?id=51139671",
+            "published": "Thu, 31 Dec 2026 22:33:02 +0000",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+            "description": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 22:01:34 GMT",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as new price cap kicks in",
+            "description": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 00:03:35 GMT",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+            "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+            "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 17:53:40 GMT",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+            "description": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+            "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 00:00:00 +0000",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+            "description": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 23:47:25 +0000",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+            "description": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+            "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+            "published": "Thu, 31 Dec 2026 23:45:46 +0000",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-01T03:43:31+03:30"
+        }
+    ]
+}
