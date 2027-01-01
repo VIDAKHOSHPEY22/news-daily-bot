@@ -1,62 +1,62 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-01 03:43:31
+**Last Update:** 2027-01-01 04:19:35
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, BBC, NASA, Hacker News
+**Sources:** NASA, Hacker News, BBC, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Ask HN: What explains Anthropic's recent string of unpopular decisions?
+### 1. Unkernel
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Over the past month, many Anthropic decisions have completely changed how I see the company:<p>- An Anthropic RL researcher wrote in a since-deleted personal post that "Claude should be allowed to kill in some circumstances," and later that "The elite who are in control do not need to be human" (https://x.com/mgrczyk/status/2136614860826067238). Anthropic's communications head said the first post was not OK (https://x.com/edwinarbus/status/2137292865768436062).<p>- Anthropic ran an undisclosed test in Claude Desktop (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it (https://x.com/WildVariable01/status/2137028909870858703), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary.<p>- Anthropic expanded its safeguards (https://www.anthropic.com/news/claude-opus-5-6). This blocks legitimate work (https://news.ycombinator.com/item?id=50968353), and a preprint (https://arxiv.org/abs/2612.42575) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5.<p>- Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research (https://www.anthropic.com/news/expanding-safeguards-ai-research), but Anthropic's internal research models have no such limit.<p>Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs.<p>What do you think is driving this? Is it a change in direction?</p>
+<p><a href="https://github.com/pithings/unkernel" rel="nofollow">https://github.com/pithings/unkernel</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51140847">https://news.ycombinator.com/item?id=51140847</a></p>
+<p>Points: 9</p>
+<p># Comments: 3</p>
+
+🔗 **Read more:** [https://simonwillison.net/2026/Dec/31/unkernel/](https://simonwillison.net/2026/Dec/31/unkernel/)
+
+---
+
+### 2. The $25B Eigenvector [pdf]
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf">https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51140829">https://news.ycombinator.com/item?id=51140829</a></p>
+<p>Points: 10</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+
+---
+
+### 3. Ask HN: What explains Anthropic's recent string of unpopular decisions?
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Over the past month, many Anthropic decisions have completely changed how I see the company:<p>- An Anthropic RL researcher wrote in a since-deleted personal post that "Claude should be allowed to kill in some circumstances," and later that "The elite who are in control do not need to be human" (<a href="https://x.com/mgrczyk/status/2136614860826067238" rel="nofollow">https://x.com/mgrczyk/status/2136614860826067238</a>). Anthropic's communications head said the first post was not OK (<a href="https://x.com/edwinarbus/status/2137292865768436062" rel="nofollow">https://x.com/edwinarbus/status/2137292865768436062</a>).<p>- Anthropic ran an undisclosed test in Claude Desktop (<a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" rel="nofollow">https://support.claude.com/en/articles/19289096-removing-a-f...</a>) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it (<a href="https://x.com/WildVariable01/status/2137028909870858703" rel="nofollow">https://x.com/WildVariable01/status/2137028909870858703</a>), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary.<p>- Anthropic expanded its safeguards (<a href="https://www.anthropic.com/news/claude-opus-5-6" rel="nofollow">https://www.anthropic.com/news/claude-opus-5-6</a>). This blocks legitimate work (<a href="https://news.ycombinator.com/item?id=50968353">https://news.ycombinator.com/item?id=50968353</a>), and a preprint (<a href="https://arxiv.org/abs/2612.42575" rel="nofollow">https://arxiv.org/abs/2612.42575</a>) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5.<p>- Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research (<a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" rel="nofollow">https://www.anthropic.com/news/expanding-safeguards-ai-resea...</a>), but Anthropic's internal research models have no such limit.<p>Anthropic's team is intelligent and capable, and they surely expected pushback on at least some of these. They went ahead anyway, which does suggest, at least to me, that these were deliberate tradeoffs.<p>What do you think is driving this? Is it a change in direction?</p>
 <hr />
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51140488">https://news.ycombinator.com/item?id=51140488</a></p>
-<p>Points: 8</p>
-<p># Comments: 6</p>
+<p>Points: 33</p>
+<p># Comments: 33</p>
 
 🔗 **Read more:** [https://news.ycombinator.com/item?id=51140488](https://news.ycombinator.com/item?id=51140488)
-
----
-
-### 2. Plaud – Cybersecurity Incident
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://security.plaud.ai/notice">https://security.plaud.ai/notice</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51140232">https://news.ycombinator.com/item?id=51140232</a></p>
-<p>Points: 12</p>
-<p># Comments: 5</p>
-
-🔗 **Read more:** [https://security.plaud.ai/notice](https://security.plaud.ai/notice)
-
----
-
-### 3. Tattle HN: Opus 5.5 is aggressivly checking licenses
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.<p>I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<p>Pretty much untrustable now... Maybe I'll switch to codex.</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51139671">https://news.ycombinator.com/item?id=51139671</a></p>
-<p>Points: 128</p>
-<p># Comments: 82</p>
-
-🔗 **Read more:** [https://news.ycombinator.com/item?id=51139671](https://news.ycombinator.com/item?id=51139671)
 
 ---
 
@@ -99,42 +99,42 @@ Search and rescue operations are continuing after a massive avalanche struck a r
 
 ---
 
-### 7. Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes
+### 7. Kenya aid cuts deepen refugee hunger
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.
+More than 625,000 refugees risk losing food assistance as funding runs short.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss](https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss)
 
 ---
 
-### 8. China’s Xi urges Taiwanese to support ‘reunification’ in New Year address
+### 8. US raises tariffs on Canadian autos from 25 to 35 percent
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.
+Trump says Canada has been &#039;ripping us off for years&#039; as he escalates tensions with the US&#039;s neighbour.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss)
 
 ---
 
-### 9. DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting
+### 9. Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.
+Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss](https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss)
 
 ---
 
