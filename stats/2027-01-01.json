@@ -20,7 +20,15 @@
                 "BBC",
                 "Al Jazeera"
             ]
+        },
+        {
+            "time": "11-30",
+            "news_count": 6,
+            "sources": [
+                "Al Jazeera",
+                "BBC"
+            ]
         }
     ],
-    "total_news": 24
+    "total_news": 30
 }

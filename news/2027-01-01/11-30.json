@@ -1,0 +1,65 @@
+{
+    "update_time": "2027-01-01T11:30:26+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 6,
+    "sources_used": [
+        "Al Jazeera",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+            "description": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+            "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+            "published": "Thu, 31 Dec 2026 22:01:34 GMT",
+            "fetched": "2027-01-01T11:30:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as new price cap kicks in",
+            "description": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 00:03:35 GMT",
+            "fetched": "2027-01-01T11:30:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+            "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+            "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 06:56:01 GMT",
+            "fetched": "2027-01-01T11:30:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+            "description": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
+            "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 07:19:03 +0000",
+            "fetched": "2027-01-01T11:30:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+            "description": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+            "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 07:10:41 +0000",
+            "fetched": "2027-01-01T11:30:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+            "description": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+            "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 07:10:27 +0000",
+            "fetched": "2027-01-01T11:30:26+03:30"
+        }
+    ]
+}
