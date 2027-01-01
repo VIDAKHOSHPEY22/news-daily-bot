@@ -1,178 +1,138 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-01 12:05:02
+**Last Update:** 2027-01-01 20:45:21
 
-**Total News:** 12
+**Total News:** 9
 
-**Sources:** BBC, Hacker News, NASA, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Codex Desktop sends raw Git diffs to analytics with analytics disabled
+### 1. Statular (YC S23) Is Hiring a Founding Legal Engineer
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://github.com/openai/codex/issues/71902">https://github.com/openai/codex/issues/71902</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51143884">https://news.ycombinator.com/item?id=51143884</a></p>
-<p>Points: 37</p>
-<p># Comments: 9</p>
+<p>Article URL: <a href="https://www.workatastartup.com/jobs/130666">https://www.workatastartup.com/jobs/130666</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148842">https://news.ycombinator.com/item?id=51148842</a></p>
+<p>Points: 0</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://github.com/openai/codex/issues/71902](https://github.com/openai/codex/issues/71902)
+🔗 **Read more:** [https://www.workatastartup.com/jobs/130666](https://www.workatastartup.com/jobs/130666)
 
 ---
 
-### 2. Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube
+### 2. Chongqing on Cyberpunk 35mm
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Hey Hacker News community, I just thought I'd share a fun project with you guys that I made for myself.<p>Try me here: <a href="https://henrygetz.github.io/PhotoBomb3D/" rel="nofollow">https://henrygetz.github.io/PhotoBomb3D/</a><p>I've always loved making origami water bombs, and so for Christmas this year at a white elephant gift exchange, I used AI to turn a friend of mine's head into a cube map, and then an origami water bomb. Since nothing online had a high-quality, easy way to do this, I applied agentic engineering to create a solution.<p>I also made this project out of curiosity to see how well AI can do at understanding 3D objects like origami. It took a fair amount of time iterating with Antigravity and Gemini 4 Hydrogen Xhigh, running asynchronously for a combined 30 hours between check-ins. The orchestrator model I used was Gemini 4 Neon High, which also did a very good job giving design feedback and critique.<p>I included the cube map generation prompt in here as well because it actually took a fair amount of iteration to get right. I also added Minecraft block and head integration for fun, along with some folding animations in case you've never made one of these before, so it's really easy. In addition, I added the ability for it to project out from HDRIs and textures of things like planets. It easily supports visualizing texture changes and seeing how they will look on the final folded model, which I found incredibly helpful for my own use case.<p>I'm really happy with how it turned out on both desktop and mobile. I hope it's helpful and interesting to you, and I would love any comments or feedback you guys have!<p>Happy folding!<p>(yes this is a new account post, sorry! I've read a lot of posts and things in the past years, just never had a reason to create an account)</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51143447">https://news.ycombinator.com/item?id=51143447</a></p>
-<p>Points: 24</p>
-<p># Comments: 1</p>
+<p>Article URL: <a href="https://shellzine.net/chongqing-on-cyberpunk-35mm/">https://shellzine.net/chongqing-on-cyberpunk-35mm/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148479">https://news.ycombinator.com/item?id=51148479</a></p>
+<p>Points: 29</p>
+<p># Comments: 3</p>
 
-🔗 **Read more:** [https://henrygetz.github.io/PhotoBomb3D/](https://henrygetz.github.io/PhotoBomb3D/)
+🔗 **Read more:** [https://shellzine.net/chongqing-on-cyberpunk-35mm/](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
 
 ---
 
-### 3. Dow dumped record amount of likely cancer-causing toxin into Mississippi River
+### 3. Crusader Kings III and AI Use
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/">https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51143406">https://news.ycombinator.com/item?id=51143406</a></p>
-<p>Points: 81</p>
-<p># Comments: 16</p>
+<p>Article URL: <a href="https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/">https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148392">https://news.ycombinator.com/item?id=51148392</a></p>
+<p>Points: 15</p>
+<p># Comments: 0</p>
 
-🔗 **Read more:** [https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
+🔗 **Read more:** [https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/](https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/)
 
 ---
 
-### 4. Watch: Fireworks, drones and bell tolling at new year celebrations across the world
+### 4. Energy bills rise for millions as price cap jumps by 26%
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 5. Energy bills rise for millions as new price cap kicks in
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.
+Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 6. Storm Eric brings New Year's Day snow and wind warnings for parts of UK
+### 5. In pictures: World rings in new year with spectacular celebrations
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-Some snow, ice and strong winds are in the forecast as people celebrate the new year.
+People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
 
-🔗 **Read more:** [https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. From Havana: Cuba on edge amid fears of another US attack
+### 6. Kashmir villagers tell BBC they dug for avalanche survivors for days
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+Local people were left to search for survivors on their own as mobile networks were down and roads blocked.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 7. Israeli tanks advance in southern Syria on first day of 2027
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.
+Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss)
 
 ---
 
-### 8. Iran to host foreign ministers of five nations for regional security talks
+### 8. Chinese astronauts ring in 2027 from orbit
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.
+China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss)
 
 ---
 
-### 9. Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets
+### 9. Franklin expedition wreck dives paused: What it means for the mystery
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.
+Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss)
-
----
-
-### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
-
----
-
-### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
-
----
-
-### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
-
-**Source:** NASA
-
-**Category:** nature
-
-**Description:**
-Natural event: Wildfires
-
-🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
+🔗 **Read more:** [https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss](https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss)
 
 ---
 

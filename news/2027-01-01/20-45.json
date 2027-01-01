@@ -1,0 +1,93 @@
+{
+    "update_time": "2027-01-01T20:45:21+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 9,
+    "sources_used": [
+        "Al Jazeera",
+        "Hacker News",
+        "BBC"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+            "description": "<p>Article URL: <a href=\"https://www.workatastartup.com/jobs/130666\">https://www.workatastartup.com/jobs/130666</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148842\">https://news.ycombinator.com/item?id=51148842</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+            "url": "https://www.workatastartup.com/jobs/130666",
+            "published": "Fri, 01 Jan 2027 17:00:54 +0000",
+            "fetched": "2027-01-01T20:45:21+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Chongqing on Cyberpunk 35mm",
+            "description": "<p>Article URL: <a href=\"https://shellzine.net/chongqing-on-cyberpunk-35mm/\">https://shellzine.net/chongqing-on-cyberpunk-35mm/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148479\">https://news.ycombinator.com/item?id=51148479</a></p>\n<p>Points: 29</p>\n<p># Comments: 3</p>",
+            "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+            "published": "Fri, 01 Jan 2027 16:32:13 +0000",
+            "fetched": "2027-01-01T20:45:21+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Crusader Kings III and AI Use",
+            "description": "<p>Article URL: <a href=\"https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/\">https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148392\">https://news.ycombinator.com/item?id=51148392</a></p>\n<p>Points: 15</p>\n<p># Comments: 0</p>",
+            "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+            "published": "Fri, 01 Jan 2027 16:24:32 +0000",
+            "fetched": "2027-01-01T20:45:21+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "description": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 10:43:50 GMT",
+            "fetched": "2027-01-01T20:45:21+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "In pictures: World rings in new year with spectacular celebrations",
+            "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+            "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 11:47:07 GMT",
+            "fetched": "2027-01-01T20:45:21+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+            "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 13:10:09 GMT",
+            "fetched": "2027-01-01T20:45:21+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli tanks advance in southern Syria on first day of 2027",
+            "description": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 16:47:45 +0000",
+            "fetched": "2027-01-01T20:45:21+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Chinese astronauts ring in 2027 from orbit",
+            "description": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 16:30:47 +0000",
+            "fetched": "2027-01-01T20:45:21+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+            "description": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+            "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 16:00:13 +0000",
+            "fetched": "2027-01-01T20:45:21+03:30"
+        }
+    ]
+}
