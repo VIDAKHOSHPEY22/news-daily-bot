@@ -1,10 +1,10 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 02:57:12
+**Last Update:** 2027-01-02 03:23:59
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** BBC, NASA, Hacker News, Al Jazeera
 
 ---
 
@@ -19,8 +19,8 @@
 **Description:**
 <p>Article URL: <a href="https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/">https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153027">https://news.ycombinator.com/item?id=51153027</a></p>
-<p>Points: 20</p>
-<p># Comments: 10</p>
+<p>Points: 33</p>
+<p># Comments: 29</p>
 
 🔗 **Read more:** [https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
 
@@ -35,8 +35,8 @@
 **Description:**
 <p>Article URL: <a href="https://weirdstuff.com/">https://weirdstuff.com/</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51152947">https://news.ycombinator.com/item?id=51152947</a></p>
-<p>Points: 20</p>
-<p># Comments: 4</p>
+<p>Points: 23</p>
+<p># Comments: 6</p>
 
 🔗 **Read more:** [https://weirdstuff.com/](https://weirdstuff.com/)
 
@@ -58,14 +58,14 @@
 
 ---
 
-### 4. Staff temporarily pulled out of UK embassy in Iran, says Foreign Office
+### 4. Burnham urged alternative to Iran strikes in Trump call, No 10 says
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The move came before reports in Iran of explosions in cities across the country on Friday night.
+BBC News has been told British bases were not used in the US strikes on Friday evening.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss)
 
@@ -97,42 +97,42 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 
 ---
 
-### 7. UK migrant crossings fall to lowest level in six years in 2026
+### 7. Missile alerts issued across Ukraine after New Year ceasefire ends
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.
+Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss)
 
 ---
 
-### 8. Did Iran supply Cuba with drones? What we know about US claims
+### 8. Celebration and fear collide on Cuba’s revolutionary anniversary
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.
+Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss](https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss)
 
 ---
 
-### 9. Several injured after truck explodes in New York
+### 9. Blasts heard in Tehran, Mashhad and other Iranian cities
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.
+Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss)
 
 ---
 
