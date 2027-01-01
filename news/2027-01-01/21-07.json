@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-01T21:07:15+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "BBC",
+        "Hacker News",
+        "Al Jazeera"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
+            "description": "<p>Article URL: <a href=\"https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/\">https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51149053\">https://news.ycombinator.com/item?id=51149053</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
+            "url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+            "published": "Fri, 01 Jan 2027 17:17:01 +0000",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "TRELLIS.3",
+            "description": "<p>Article URL: <a href=\"https://microsoft.github.io/TRELLIS.3/\">https://microsoft.github.io/TRELLIS.3/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148915\">https://news.ycombinator.com/item?id=51148915</a></p>\n<p>Points: 25</p>\n<p># Comments: 9</p>",
+            "url": "https://microsoft.github.io/TRELLIS.3/",
+            "published": "Fri, 01 Jan 2027 17:06:58 +0000",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "A list of disposable email domains",
+            "description": "<p>Article URL: <a href=\"https://github.com/disposable-email-domains/disposable-email-domains\">https://github.com/disposable-email-domains/disposable-email-domains</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51148908\">https://news.ycombinator.com/item?id=51148908</a></p>\n<p>Points: 8</p>\n<p># Comments: 4</p>",
+            "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+            "published": "Fri, 01 Jan 2027 17:06:39 +0000",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "description": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+            "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 10:43:50 GMT",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+            "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+            "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+            "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+            "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+            "published": "Fri, 01 Jan 2027 13:10:09 GMT",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Israeli tanks advance in southern Syria on first day of 2027",
+            "description": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 16:47:45 +0000",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Chinese astronauts ring in 2027 from orbit",
+            "description": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 16:30:47 +0000",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+            "description": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+            "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+            "published": "Fri, 01 Jan 2027 16:00:13 +0000",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-01T21:07:15+03:30"
+        }
+    ]
+}

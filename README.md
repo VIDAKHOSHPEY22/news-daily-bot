@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-01 20:45:21
+**Last Update:** 2027-01-01 21:07:15
 
-**Total News:** 9
+**Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC
+**Sources:** NASA, BBC, Hacker News, Al Jazeera
 
 ---
 
 ## 📰 Latest News
 
-### 1. Statular (YC S23) Is Hiring a Founding Legal Engineer
+### 1. I Built an Image Forensics Tool. Then It Lost a Boat
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.workatastartup.com/jobs/130666">https://www.workatastartup.com/jobs/130666</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148842">https://news.ycombinator.com/item?id=51148842</a></p>
-<p>Points: 0</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/">https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51149053">https://news.ycombinator.com/item?id=51149053</a></p>
+<p>Points: 3</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.workatastartup.com/jobs/130666](https://www.workatastartup.com/jobs/130666)
+🔗 **Read more:** [https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/](https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/)
 
 ---
 
-### 2. Chongqing on Cyberpunk 35mm
+### 2. TRELLIS.3
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://shellzine.net/chongqing-on-cyberpunk-35mm/">https://shellzine.net/chongqing-on-cyberpunk-35mm/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148479">https://news.ycombinator.com/item?id=51148479</a></p>
-<p>Points: 29</p>
-<p># Comments: 3</p>
+<p>Article URL: <a href="https://microsoft.github.io/TRELLIS.3/">https://microsoft.github.io/TRELLIS.3/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148915">https://news.ycombinator.com/item?id=51148915</a></p>
+<p>Points: 25</p>
+<p># Comments: 9</p>
 
-🔗 **Read more:** [https://shellzine.net/chongqing-on-cyberpunk-35mm/](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
+🔗 **Read more:** [https://microsoft.github.io/TRELLIS.3/](https://microsoft.github.io/TRELLIS.3/)
 
 ---
 
-### 3. Crusader Kings III and AI Use
+### 3. A list of disposable email domains
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/">https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148392">https://news.ycombinator.com/item?id=51148392</a></p>
-<p>Points: 15</p>
-<p># Comments: 0</p>
+<p>Article URL: <a href="https://github.com/disposable-email-domains/disposable-email-domains">https://github.com/disposable-email-domains/disposable-email-domains</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51148908">https://news.ycombinator.com/item?id=51148908</a></p>
+<p>Points: 8</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/](https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/)
+🔗 **Read more:** [https://github.com/disposable-email-domains/disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains)
 
 ---
 
@@ -71,16 +71,16 @@ Regulator Ofgem's new price cap has now taken effect, pushing up the cost of dom
 
 ---
 
-### 5. In pictures: World rings in new year with spectacular celebrations
+### 5. Watch: BBC reports from inside Havana shipyard targeted by US strikes
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-People around the world ushered in 2027 with a riot of colour - see some of the best pictures.
+BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -133,6 +133,45 @@ China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 
 Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.
 
 🔗 **Read more:** [https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss](https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss)
+
+---
+
+### 10. Prescribed Fire Rx Newton 0510, Newton, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375)
+
+---
+
+### 11. Prescribed Fire TPR Texas Point RX, Jefferson, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297)
+
+---
+
+### 12. Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas
+
+**Source:** NASA
+
+**Category:** nature
+
+**Description:**
+Natural event: Wildfires
+
+🔗 **Read more:** [https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298](https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298)
 
 ---
 
