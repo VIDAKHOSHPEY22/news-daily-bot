@@ -1,64 +1,90 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 03:23:59
+**Last Update:** 2027-01-02 09:19:57
 
 **Total News:** 12
 
-**Sources:** BBC, NASA, Hacker News, Al Jazeera
+**Sources:** Al Jazeera, Hacker News, NASA, BBC
 
 ---
 
 ## 📰 Latest News
 
-### 1. Is there anything left in the dream of cold fusion?
+### 1. Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/">https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51153027">https://news.ycombinator.com/item?id=51153027</a></p>
-<p>Points: 33</p>
-<p># Comments: 29</p>
-
-🔗 **Read more:** [https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
-
----
-
-### 2. Weirdstuff Warehouse Reopens
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://weirdstuff.com/">https://weirdstuff.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51152947">https://news.ycombinator.com/item?id=51152947</a></p>
-<p>Points: 23</p>
-<p># Comments: 6</p>
-
-🔗 **Read more:** [https://weirdstuff.com/](https://weirdstuff.com/)
-
----
-
-### 3. Helios (YC F26) Is Hiring a Founding Engineer in Boston
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.heliosinc.ai/engineer">https://www.heliosinc.ai/engineer</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51152127">https://news.ycombinator.com/item?id=51152127</a></p>
-<p>Points: 0</p>
+<p>Article URL: <a href="https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156396">https://news.ycombinator.com/item?id=51156396</a></p>
+<p>Points: 11</p>
 <p># Comments: 0</p>
 
-🔗 **Read more:** [https://www.heliosinc.ai/engineer](https://www.heliosinc.ai/engineer)
+🔗 **Read more:** [https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
 
 ---
 
-### 4. Burnham urged alternative to Iran strikes in Trump call, No 10 says
+### 2. How Many Units Should Be in the Metric System? Even NIST Experts Disagree
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree">https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156393">https://news.ycombinator.com/item?id=51156393</a></p>
+<p>Points: 6</p>
+<p># Comments: 1</p>
+
+🔗 **Read more:** [https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree](https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree)
+
+---
+
+### 3. StarCraft Ghost Full Game Restored (Mostly)
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://ghost.hack.build">https://ghost.hack.build</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156201">https://news.ycombinator.com/item?id=51156201</a></p>
+<p>Points: 46</p>
+<p># Comments: 7</p>
+
+🔗 **Read more:** [https://ghost.hack.build](https://ghost.hack.build)
+
+---
+
+### 4. Analysis: Trump reignites Iran war and readies for fight with Congress
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. What we know about US and Israel's latest strikes on Iran
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 6. Burnham urged alternative to Iran strikes in Trump call, No 10 says
 
 **Source:** BBC
 
@@ -71,68 +97,42 @@ BBC News has been told British bases were not used in the US strikes on Friday e
 
 ---
 
-### 5. Storm Eric brings snow and ice for parts of the UK
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 6. Energy bills rise for millions as price cap jumps by 26%
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Missile alerts issued across Ukraine after New Year ceasefire ends
+### 7. US and Israel attack Iran again: What we know so far
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.
+Israel reportedly tried to kill Iran&#039;s supreme leader as Tehran fires missiles and Gulf states brace for attacks.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss)
 
 ---
 
-### 8. Celebration and fear collide on Cuba’s revolutionary anniversary
+### 8. Eyewitness captures moment US-Israel strike hits Iran
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.
+Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss)
 
 ---
 
-### 9. Blasts heard in Tehran, Mashhad and other Iranian cities
+### 9. US-Israel strikes target Iran’s supreme leader and other officials
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.
+Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss](https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss)
 
 ---
 
