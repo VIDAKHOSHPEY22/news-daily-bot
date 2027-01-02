@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-02T22:47:26+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "Al Jazeera",
+        "NASA",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "United States involvement in regime change",
+            "description": "<p>Article URL: <a href=\"https://en.wikipedia.org/wiki/United_States_involvement_in_regime_change\">https://en.wikipedia.org/wiki/United_States_involvement_in_regime_change</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51162914\">https://news.ycombinator.com/item?id=51162914</a></p>\n<p>Points: 37</p>\n<p># Comments: 1</p>",
+            "url": "https://en.wikipedia.org/wiki/United_States_involvement_in_regime_change",
+            "published": "Sat, 02 Jan 2027 17:55:28 +0000",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
+            "description": "<p>Article URL: <a href=\"https://elbowsapp.ca/\">https://elbowsapp.ca/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51162751\">https://news.ycombinator.com/item?id=51162751</a></p>\n<p>Points: 29</p>\n<p># Comments: 4</p>",
+            "url": "https://elbowsapp.ca/",
+            "published": "Sat, 02 Jan 2027 17:43:10 +0000",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027",
+            "description": "<p>Article URL: <a href=\"https://www.polygon.com/public-domain-list-2027/\">https://www.polygon.com/public-domain-list-2027/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51162146\">https://news.ycombinator.com/item?id=51162146</a></p>\n<p>Points: 125</p>\n<p># Comments: 33</p>",
+            "url": "https://www.polygon.com/public-domain-list-2027/",
+            "published": "Sat, 02 Jan 2027 17:01:50 +0000",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+            "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+            "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 19:14:51 GMT",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+            "description": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
+            "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 19:12:00 GMT",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know about US and Israel's latest strikes on Iran",
+            "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
+            "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 17:48:09 GMT",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "‘No cessation of fire’: Iran’s Supreme Leader orders troops",
+            "description": "Iran&#039;s Supreme Leader Mojtaba Khamenei has ordered troops to continue fighting after the US and Israel resumed strikes.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 19:01:11 +0000",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Why Iran is targeting Gulf economies and civilians",
+            "description": "Regional analyst Rashid Al-Mohannadi speaks to Al Jazeera on Iran’s attacks on Gulf states.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 18:41:42 +0000",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+            "description": "Iran has yet to confirm the death of Iran&#039;s supreme leader after US President Donald Trump said he was killed in strike.",
+            "url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 18:05:07 +0000",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-02T22:47:26+03:30"
+        }
+    ]
+}

@@ -1,60 +1,60 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 18:11:04
+**Last Update:** 2027-01-02 22:47:26
 
 **Total News:** 12
 
-**Sources:** NASA, Al Jazeera, BBC, Hacker News
+**Sources:** Al Jazeera, NASA, BBC, Hacker News
 
 ---
 
 ## 📰 Latest News
 
-### 1. CoMaps release 2026.12.27 – Indoor maps
+### 1. United States involvement in regime change
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/">https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51159838">https://news.ycombinator.com/item?id=51159838</a></p>
-<p>Points: 73</p>
-<p># Comments: 16</p>
+<p>Article URL: <a href="https://en.wikipedia.org/wiki/United_States_involvement_in_regime_change">https://en.wikipedia.org/wiki/United_States_involvement_in_regime_change</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51162914">https://news.ycombinator.com/item?id=51162914</a></p>
+<p>Points: 37</p>
+<p># Comments: 1</p>
 
-🔗 **Read more:** [https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/](https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/)
+🔗 **Read more:** [https://en.wikipedia.org/wiki/United_States_involvement_in_regime_change](https://en.wikipedia.org/wiki/United_States_involvement_in_regime_change)
 
 ---
 
-### 2. Greece becomes first EU country to ban social media for children under 15
+### 2. ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15">https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51159760">https://news.ycombinator.com/item?id=51159760</a></p>
+<p>Article URL: <a href="https://elbowsapp.ca/">https://elbowsapp.ca/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51162751">https://news.ycombinator.com/item?id=51162751</a></p>
 <p>Points: 29</p>
-<p># Comments: 20</p>
+<p># Comments: 4</p>
 
-🔗 **Read more:** [https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15](https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15)
+🔗 **Read more:** [https://elbowsapp.ca/](https://elbowsapp.ca/)
 
 ---
 
-### 3. Semaglutide linked to 5 kg weight loss but no increase in daily steps
+### 3. 'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://doi.org/10.1001/jamanetworkopen.2026.50838">https://doi.org/10.1001/jamanetworkopen.2026.50838</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51159712">https://news.ycombinator.com/item?id=51159712</a></p>
-<p>Points: 27</p>
-<p># Comments: 31</p>
+<p>Article URL: <a href="https://www.polygon.com/public-domain-list-2027/">https://www.polygon.com/public-domain-list-2027/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51162146">https://news.ycombinator.com/item?id=51162146</a></p>
+<p>Points: 125</p>
+<p># Comments: 33</p>
 
-🔗 **Read more:** [https://doi.org/10.1001/jamanetworkopen.2026.50838](https://doi.org/10.1001/jamanetworkopen.2026.50838)
+🔗 **Read more:** [https://www.polygon.com/public-domain-list-2027/](https://www.polygon.com/public-domain-list-2027/)
 
 ---
 
@@ -71,16 +71,16 @@ The United States and Israel have reignited their war against Iran. But what is 
 
 ---
 
-### 5. Watch: How fresh attacks on Iran by US and Israel have unfolded
+### 5. Military action not the answer when dealing with Iran, Burnham tells BBC
 
 **Source:** BBC
 
 **Category:** world
 
 **Description:**
-The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+The prime minister says he told Trump a "stronger response in terms of economic pressure" is the right way to go.
 
-🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss)
+🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss)
 
 ---
 
@@ -91,48 +91,48 @@ The attacks have sparked a new wave of hostilities across the Gulf, as explosion
 **Category:** world
 
 **Description:**
-US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.
+US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.
 
 🔗 **Read more:** [https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss)
 
 ---
 
-### 7. US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks
+### 7. ‘No cessation of fire’: Iran’s Supreme Leader orders troops
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.
+Iran&#039;s Supreme Leader Mojtaba Khamenei has ordered troops to continue fighting after the US and Israel resumed strikes.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss)
 
 ---
 
-### 8. An old enemy and new war: Israel returns to its decades old fight with Iran
+### 8. Why Iran is targeting Gulf economies and civilians
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Eisenkot pledges to cripple Iran&#039;s nuclear and military capabilities as Israel renews its campaign against Tehran
+Regional analyst Rashid Al-Mohannadi speaks to Al Jazeera on Iran’s attacks on Gulf states.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss)
 
 ---
 
-### 9. Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes
+### 9. Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.
+Iran has yet to confirm the death of Iran&#039;s supreme leader after US President Donald Trump said he was killed in strike.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss)
 
 ---
 
