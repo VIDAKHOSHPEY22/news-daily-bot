@@ -1,0 +1,121 @@
+{
+    "update_time": "2027-01-02T18:11:04+03:30",
+    "timezone": "Asia/Tehran",
+    "total_news": 12,
+    "sources_used": [
+        "NASA",
+        "Al Jazeera",
+        "BBC",
+        "Hacker News"
+    ],
+    "news": [
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "CoMaps release 2026.12.27 – Indoor maps",
+            "description": "<p>Article URL: <a href=\"https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/\">https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51159838\">https://news.ycombinator.com/item?id=51159838</a></p>\n<p>Points: 73</p>\n<p># Comments: 16</p>",
+            "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+            "published": "Sat, 02 Jan 2027 13:29:44 +0000",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Greece becomes first EU country to ban social media for children under 15",
+            "description": "<p>Article URL: <a href=\"https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15\">https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51159760\">https://news.ycombinator.com/item?id=51159760</a></p>\n<p>Points: 29</p>\n<p># Comments: 20</p>",
+            "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+            "published": "Sat, 02 Jan 2027 13:19:07 +0000",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "Hacker News",
+            "category": "technology",
+            "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+            "description": "<p>Article URL: <a href=\"https://doi.org/10.1001/jamanetworkopen.2026.50838\">https://doi.org/10.1001/jamanetworkopen.2026.50838</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51159712\">https://news.ycombinator.com/item?id=51159712</a></p>\n<p>Points: 27</p>\n<p># Comments: 31</p>",
+            "url": "https://doi.org/10.1001/jamanetworkopen.2026.50838",
+            "published": "Sat, 02 Jan 2027 13:12:43 +0000",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+            "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+            "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 13:33:15 GMT",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
+            "description": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+            "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 11:15:04 GMT",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "BBC",
+            "category": "world",
+            "title": "What we know about US and Israel's latest strikes on Iran",
+            "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+            "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+            "published": "Sat, 02 Jan 2027 14:05:09 GMT",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+            "description": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
+            "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 14:03:11 +0000",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+            "description": "Eisenkot pledges to cripple Iran&#039;s nuclear and military capabilities as Israel renews its campaign against Tehran",
+            "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 14:01:19 +0000",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "Al Jazeera",
+            "category": "world",
+            "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+            "description": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+            "published": "Sat, 02 Jan 2027 13:24:32 +0000",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
+            "published": "2026-12-19T11:11:00Z",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297",
+            "published": "2026-12-15T16:30:00Z",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        },
+        {
+            "source": "NASA",
+            "category": "nature",
+            "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+            "description": "Natural event: Wildfires",
+            "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298",
+            "published": "2026-12-15T13:49:00Z",
+            "fetched": "2027-01-02T18:11:04+03:30"
+        }
+    ]
+}
