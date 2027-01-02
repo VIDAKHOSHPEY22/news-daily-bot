@@ -1,64 +1,77 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 10:21:01
+**Last Update:** 2027-01-02 16:57:25
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, BBC, NASA
+**Sources:** BBC, Al Jazeera, Hacker News, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Blood language: More sweat and tears than proper benchmarking
+### 1. 3D cutaway of the USS Enterprise (NCC-1701-D)
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156787">https://news.ycombinator.com/item?id=51156787</a></p>
-<p>Points: 5</p>
+<p>Article URL: <a href="https://42-decks.vercel.app/">https://42-decks.vercel.app/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51159201">https://news.ycombinator.com/item?id=51159201</a></p>
+<p>Points: 13</p>
 <p># Comments: 4</p>
 
-🔗 **Read more:** [https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+🔗 **Read more:** [https://42-decks.vercel.app/](https://42-decks.vercel.app/)
 
 ---
 
-### 2. Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]
+### 2. Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156396">https://news.ycombinator.com/item?id=51156396</a></p>
-<p>Points: 21</p>
-<p># Comments: 11</p>
+<p>Article URL: <a href="https://data.pewdiepie.com/">https://data.pewdiepie.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51159124">https://news.ycombinator.com/item?id=51159124</a></p>
+<p>Points: 88</p>
+<p># Comments: 65</p>
 
-🔗 **Read more:** [https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
+🔗 **Read more:** [https://data.pewdiepie.com/](https://data.pewdiepie.com/)
 
 ---
 
-### 3. StarCraft Ghost Full Game Restored (Mostly)
+### 3. Teaching Novice Computing and Programming in the Agentic AI Era
 
 **Source:** Hacker News
 
 **Category:** technology
 
 **Description:**
-<p>Article URL: <a href="https://ghost.hack.build">https://ghost.hack.build</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156201">https://news.ycombinator.com/item?id=51156201</a></p>
-<p>Points: 85</p>
-<p># Comments: 26</p>
+<p>Article URL: <a href="https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/">https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51159069">https://news.ycombinator.com/item?id=51159069</a></p>
+<p>Points: 26</p>
+<p># Comments: 13</p>
 
-🔗 **Read more:** [https://ghost.hack.build](https://ghost.hack.build)
+🔗 **Read more:** [https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/](https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/)
 
 ---
 
-### 4. Analysis: Trump reignites Iran war and readies for fight with Congress
+### 4. Watch: How fresh attacks on Iran by US and Israel have unfolded
+
+**Source:** BBC
+
+**Category:** world
+
+**Description:**
+The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.
+
+🔗 **Read more:** [https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss)
+
+---
+
+### 5. Analysis: Trump reignites Iran war and readies for fight with Congress
 
 **Source:** BBC
 
@@ -71,7 +84,7 @@ The president has launched major military actions in Cuba and Iran just days bef
 
 ---
 
-### 5. What we know about US and Israel's latest strikes on Iran
+### 6. What we know about US and Israel's latest strikes on Iran
 
 **Source:** BBC
 
@@ -84,55 +97,42 @@ US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most 
 
 ---
 
-### 6. Burnham urged alternative to Iran strikes in Trump call, No 10 says
-
-**Source:** BBC
-
-**Category:** world
-
-**Description:**
-BBC News has been told British bases were not used in the US strikes on Friday evening.
-
-🔗 **Read more:** [https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss)
-
----
-
-### 7. Democrats pledge congressional push against new US-Israeli attacks on Iran
+### 7. How Trump calculated it was time to launch strikes against Iran again
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.
+Trump enters &#039;lame duck&#039; era of his presidency - bringing an anticlimactic end to his last two years in the White House.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss](https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss)
 
 ---
 
-### 8. Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury
+### 8. Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.
+Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.
 
-🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss)
 
 ---
 
-### 9. Why did Trump attack Iran now?
+### 9. Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran
+Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss)
 
 ---
 
