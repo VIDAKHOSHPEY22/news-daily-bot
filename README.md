@@ -1,16 +1,32 @@
 # 📰 Daily News Bot - 48+ Commits Daily
 
-**Last Update:** 2027-01-02 09:19:57
+**Last Update:** 2027-01-02 10:21:01
 
 **Total News:** 12
 
-**Sources:** Al Jazeera, Hacker News, NASA, BBC
+**Sources:** Al Jazeera, Hacker News, BBC, NASA
 
 ---
 
 ## 📰 Latest News
 
-### 1. Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]
+### 1. Blood language: More sweat and tears than proper benchmarking
+
+**Source:** Hacker News
+
+**Category:** technology
+
+**Description:**
+<p>Article URL: <a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156787">https://news.ycombinator.com/item?id=51156787</a></p>
+<p>Points: 5</p>
+<p># Comments: 4</p>
+
+🔗 **Read more:** [https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+
+---
+
+### 2. Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]
 
 **Source:** Hacker News
 
@@ -19,26 +35,10 @@
 **Description:**
 <p>Article URL: <a href="https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf">https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156396">https://news.ycombinator.com/item?id=51156396</a></p>
-<p>Points: 11</p>
-<p># Comments: 0</p>
+<p>Points: 21</p>
+<p># Comments: 11</p>
 
 🔗 **Read more:** [https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
-
----
-
-### 2. How Many Units Should Be in the Metric System? Even NIST Experts Disagree
-
-**Source:** Hacker News
-
-**Category:** technology
-
-**Description:**
-<p>Article URL: <a href="https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree">https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156393">https://news.ycombinator.com/item?id=51156393</a></p>
-<p>Points: 6</p>
-<p># Comments: 1</p>
-
-🔗 **Read more:** [https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree](https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree)
 
 ---
 
@@ -51,8 +51,8 @@
 **Description:**
 <p>Article URL: <a href="https://ghost.hack.build">https://ghost.hack.build</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51156201">https://news.ycombinator.com/item?id=51156201</a></p>
-<p>Points: 46</p>
-<p># Comments: 7</p>
+<p>Points: 85</p>
+<p># Comments: 26</p>
 
 🔗 **Read more:** [https://ghost.hack.build](https://ghost.hack.build)
 
@@ -97,42 +97,42 @@ BBC News has been told British bases were not used in the US strikes on Friday e
 
 ---
 
-### 7. US and Israel attack Iran again: What we know so far
+### 7. Democrats pledge congressional push against new US-Israeli attacks on Iran
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Israel reportedly tried to kill Iran&#039;s supreme leader as Tehran fires missiles and Gulf states brace for attacks.
+Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss)
 
 ---
 
-### 8. Eyewitness captures moment US-Israel strike hits Iran
+### 8. Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.
+Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.
 
-🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss](https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss)
 
 ---
 
-### 9. US-Israel strikes target Iran’s supreme leader and other officials
+### 9. Why did Trump attack Iran now?
 
 **Source:** Al Jazeera
 
 **Category:** world
 
 **Description:**
-Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.
+Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran
 
-🔗 **Read more:** [https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss](https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss)
+🔗 **Read more:** [https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss](https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss)
 
 ---
 
